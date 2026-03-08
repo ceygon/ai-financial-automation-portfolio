@@ -1,0 +1,7 @@
+<h2>Satıcı Paneli</h2>
+{% for txn in txns %}
+  <p>{{ txn.buyer_email }} size ödeme yaptı mı?</p>
+  <form method="POST" action="/confirm/{{ txn.id }}">
+    <button type="submit">Evet, Onaylıyorum</button>
+  </form>
+{% endfor %}

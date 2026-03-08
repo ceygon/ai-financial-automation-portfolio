@@ -1,0 +1,4 @@
+<h2>Alıcı Paneli</h2>
+{% for txn in txns %}
+  <p>Satıcı: {{ txn.seller_email }} – Durum: {{ txn.status }} – Kod: {{ txn.code or 'Henüz yok' }}</p>
+{% endfor %}

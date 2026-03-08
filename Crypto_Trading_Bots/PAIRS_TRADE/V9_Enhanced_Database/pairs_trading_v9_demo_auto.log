@@ -1,0 +1,191 @@
+2025-07-15 16:19:06,546 - INFO - Sanal portföy yüklendi: Bakiye=9138.76 USDT, Açık pozisyonlar=24
+2025-07-15 16:19:08,449 - INFO - Demo Mode: Binance Public API bağlantısı başarılı
+2025-07-15 16:19:08,449 - INFO - Toplam 3762 market bulundu (demo mode)
+2025-07-15 16:19:08,450 - INFO - Bulunan futures sembol sayısı: 0
+2025-07-15 16:19:08,451 - ERROR - Program hatası: name 'fetch_all_historical_data_enhanced' is not defined
+Traceback (most recent call last):
+  File "C:\Users\u2133568\Desktop\VisualCode_Dosyalar\PAIRS TRADE\V9_Enhanced_Pairs_Trading_DEMO.py", line 1620, in main
+    price_data = await fetch_all_historical_data_enhanced(exchange, top_symbols, days=200, mode="demo")
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+NameError: name 'fetch_all_historical_data_enhanced' is not defined. Did you mean: 'fetch_all_historical_data_demo'?
+2025-07-15 16:19:10,012 - INFO - HTTP Request: POST https://api.telegram.org/bot7714520726:AAGGGyZmHQw1rEyss5Lw2hfzD7ILga1Sza0/sendMessage "HTTP/1.1 200 OK"
+2025-07-15 16:19:10,014 - INFO - Telegram bildirimi gönderildi: ⚠️ DEMO MODE HATA: name 'fetch_all_historical_data_enhanced' is not defined
+2025-07-15 16:19:10,281 - INFO - Exchange bağlantısı kapatıldı.
+2025-07-15 16:19:57,158 - INFO - Sanal portföy yüklendi: Bakiye=9138.76 USDT, Açık pozisyonlar=24
+2025-07-15 16:19:59,387 - INFO - Demo Mode: Binance Public API bağlantısı başarılı
+2025-07-15 16:19:59,387 - INFO - Toplam 3762 market bulundu (demo mode)
+2025-07-15 16:19:59,388 - INFO - Bulunan futures sembol sayısı: 0
+2025-07-15 16:19:59,396 - INFO - Cache verisi kullanılıyor (0.4 saat önce güncellenmiş)
+2025-07-15 16:19:59,397 - INFO - Tüm veriler cache'den yüklendi
+2025-07-15 16:19:59,413 - INFO - Sanal portföy kaydedildi
+2025-07-15 16:19:59,414 - INFO - Sanal pozisyon kapatıldı: BNB LONG PnL=-0.09 USDT
+2025-07-15 16:19:59,420 - INFO - Demo pair kaldırıldı: BNB-UNI
+2025-07-15 16:20:00,848 - INFO - HTTP Request: POST https://api.telegram.org/bot7714520726:AAGGGyZmHQw1rEyss5Lw2hfzD7ILga1Sza0/sendMessage "HTTP/1.1 200 OK"
+2025-07-15 16:20:00,850 - INFO - Telegram bildirimi gönderildi: 🤖 DEMO TRADE KAPATILDI
+Pair: BNB-UNI
+Sebep: Zaman limiti: 74.8 saat
+PnL: -0.09 USDT
+Güncel Z-Score: 0.6602
+2025-07-15 16:20:00,851 - INFO - Demo pozisyon kapatıldı: BNB-UNI, PnL: -0.09
+2025-07-15 16:20:00,861 - INFO - Sanal portföy kaydedildi
+2025-07-15 16:20:00,862 - INFO - Sanal pozisyon kapatıldı: ADA SHORT PnL=-0.36 USDT
+2025-07-15 16:20:00,866 - INFO - Demo pair kaldırıldı: ADA-UNI
+2025-07-15 16:20:01,724 - INFO - HTTP Request: POST https://api.telegram.org/bot7714520726:AAGGGyZmHQw1rEyss5Lw2hfzD7ILga1Sza0/sendMessage "HTTP/1.1 200 OK"
+2025-07-15 16:20:01,726 - INFO - Telegram bildirimi gönderildi: 🤖 DEMO TRADE KAPATILDI
+Pair: ADA-UNI
+Sebep: Zaman limiti: 74.8 saat
+PnL: -0.36 USDT
+Güncel Z-Score: 1.6309
+2025-07-15 16:20:01,727 - INFO - Demo pozisyon kapatıldı: ADA-UNI, PnL: -0.36
+2025-07-15 16:20:03,384 - INFO - En iyi çift seçildi: NEAR-FIL (Skor: 10109.04)
+2025-07-15 16:20:03,384 - INFO - En iyi çift seçildi: ADA-DOT (Skor: 10104.39)
+2025-07-15 16:20:03,384 - INFO - En iyi çift seçildi: ATOM-THETA (Skor: 736.16)
+2025-07-15 16:20:03,385 - INFO - En iyi çift seçildi: AVAX-POL (Skor: 602.76)
+2025-07-15 16:20:03,385 - INFO - En iyi çift seçildi: LINK-ALGO (Skor: 455.47)
+2025-07-15 16:20:03,385 - INFO - En iyi çift seçildi: ETH-BNB (Skor: 393.87)
+2025-07-15 16:20:03,386 - INFO - En iyi çift seçildi: XRP-SOL (Skor: 197.67)
+2025-07-15 16:20:03,386 - INFO - En iyi çift seçildi: LTC-ICP (Skor: 109.71)
+2025-07-15 16:20:03,404 - INFO - Sanal portföy kaydedildi
+2025-07-15 16:20:03,404 - INFO - Sanal pozisyon açıldı: NEAR SHORT 97.18 @ 2.5100
+2025-07-15 16:20:03,413 - INFO - Sanal portföy kaydedildi
+2025-07-15 16:20:03,413 - INFO - Sanal pozisyon açıldı: FIL LONG 102.82 @ 2.5180
+2025-07-15 16:20:03,427 - INFO - Demo pair kaydedildi: NEAR-FIL
+2025-07-15 16:20:04,275 - INFO - HTTP Request: POST https://api.telegram.org/bot7714520726:AAGGGyZmHQw1rEyss5Lw2hfzD7ILga1Sza0/sendMessage "HTTP/1.1 200 OK"
+2025-07-15 16:20:04,277 - INFO - Telegram bildirimi gönderildi: 🤖 DEMO TRADE AÇILDI
+Pair: NEAR-FIL
+İşlem: NEAR SHORT, FIL LONG
+📈 FIL: 102.82 USDT LONG
+📉 NEAR: 97.18 USDT SHORT
+Kaldıraç: 2x
+Z-Score: 1.9297
+Hedge Ratio: 1.0580
+2025-07-15 16:20:04,281 - INFO - Demo trade başarılı: NEAR-FIL
+2025-07-15 16:20:04,296 - INFO - Sanal portföy kaydedildi
+2025-07-15 16:20:04,297 - INFO - Sanal pozisyon açıldı: ADA SHORT 179.44 @ 0.7309
+2025-07-15 16:20:04,305 - INFO - Sanal portföy kaydedildi
+2025-07-15 16:20:04,306 - INFO - Sanal pozisyon açıldı: DOT LONG 20.56 @ 3.8930
+2025-07-15 16:20:04,332 - INFO - Demo pair kaydedildi: ADA-DOT
+2025-07-15 16:20:05,207 - INFO - HTTP Request: POST https://api.telegram.org/bot7714520726:AAGGGyZmHQw1rEyss5Lw2hfzD7ILga1Sza0/sendMessage "HTTP/1.1 200 OK"
+2025-07-15 16:20:05,208 - INFO - Telegram bildirimi gönderildi: 🤖 DEMO TRADE AÇILDI
+Pair: ADA-DOT
+İşlem: ADA SHORT, DOT LONG
+📈 DOT: 20.56 USDT LONG
+📉 ADA: 179.44 USDT SHORT
+Kaldıraç: 2x
+Z-Score: 2.4938
+Hedge Ratio: 0.1146
+2025-07-15 16:20:05,211 - INFO - Demo trade başarılı: ADA-DOT
+2025-07-15 16:20:05,226 - INFO - Sanal portföy kaydedildi
+2025-07-15 16:20:05,226 - INFO - Sanal pozisyon açıldı: ATOM SHORT 81.12 @ 4.5120
+2025-07-15 16:20:05,235 - INFO - Sanal portföy kaydedildi
+2025-07-15 16:20:05,236 - INFO - Sanal pozisyon açıldı: THETA LONG 118.88 @ 0.7756
+2025-07-15 16:20:05,264 - INFO - Demo pair kaydedildi: ATOM-THETA
+2025-07-15 16:20:06,087 - INFO - HTTP Request: POST https://api.telegram.org/bot7714520726:AAGGGyZmHQw1rEyss5Lw2hfzD7ILga1Sza0/sendMessage "HTTP/1.1 200 OK"
+2025-07-15 16:20:06,088 - INFO - Telegram bildirimi gönderildi: 🤖 DEMO TRADE AÇILDI
+Pair: ATOM-THETA
+İşlem: ATOM SHORT, THETA LONG
+📈 THETA: 118.88 USDT LONG
+📉 ATOM: 81.12 USDT SHORT
+Kaldıraç: 2x
+Z-Score: 1.5498
+Hedge Ratio: 1.4654
+2025-07-15 16:20:06,091 - INFO - Demo trade başarılı: ATOM-THETA
+2025-07-15 16:20:06,107 - INFO - Sanal portföy kaydedildi
+2025-07-15 16:20:06,108 - INFO - Sanal pozisyon açıldı: AVAX SHORT 2.85 @ 21.0450
+2025-07-15 16:20:06,117 - INFO - Sanal portföy kaydedildi
+2025-07-15 16:20:06,117 - INFO - Sanal pozisyon açıldı: POL LONG 197.15 @ 0.2236
+2025-07-15 16:20:06,146 - INFO - Demo pair kaydedildi: AVAX-POL
+2025-07-15 16:20:07,056 - INFO - HTTP Request: POST https://api.telegram.org/bot7714520726:AAGGGyZmHQw1rEyss5Lw2hfzD7ILga1Sza0/sendMessage "HTTP/1.1 200 OK"
+2025-07-15 16:20:07,057 - INFO - Telegram bildirimi gönderildi: 🤖 DEMO TRADE AÇILDI
+Pair: AVAX-POL
+İşlem: AVAX SHORT, POL LONG
+📈 POL: 197.15 USDT LONG
+📉 AVAX: 2.85 USDT SHORT
+Kaldıraç: 2x
+Z-Score: 1.0387
+Hedge Ratio: 69.1567
+2025-07-15 16:20:07,059 - INFO - Demo trade başarılı: AVAX-POL
+2025-07-15 16:20:07,075 - INFO - Sanal portföy kaydedildi
+2025-07-15 16:20:07,076 - INFO - Sanal pozisyon açıldı: LINK SHORT 4.20 @ 15.4410
+2025-07-15 16:20:07,081 - INFO - Sanal portföy kaydedildi
+2025-07-15 16:20:07,082 - INFO - Sanal pozisyon açıldı: ALGO LONG 195.80 @ 0.2861
+2025-07-15 16:20:07,105 - INFO - Demo pair kaydedildi: LINK-ALGO
+2025-07-15 16:20:07,934 - INFO - HTTP Request: POST https://api.telegram.org/bot7714520726:AAGGGyZmHQw1rEyss5Lw2hfzD7ILga1Sza0/sendMessage "HTTP/1.1 200 OK"
+2025-07-15 16:20:07,936 - INFO - Telegram bildirimi gönderildi: 🤖 DEMO TRADE AÇILDI
+Pair: LINK-ALGO
+İşlem: LINK LONG, ALGO SHORT
+📈 ALGO: 195.80 USDT LONG
+📉 LINK: 4.20 USDT SHORT
+Kaldıraç: 2x
+Z-Score: -3.6835
+Hedge Ratio: 46.6549
+2025-07-15 16:20:07,938 - INFO - Demo trade başarılı: LINK-ALGO
+2025-07-15 16:20:07,953 - INFO - Sanal portföy kaydedildi
+2025-07-15 16:20:07,954 - INFO - Sanal pozisyon açıldı: ETH SHORT 4.06 @ 2999.3000
+2025-07-15 16:20:07,961 - INFO - Sanal portföy kaydedildi
+2025-07-15 16:20:07,962 - INFO - Sanal pozisyon açıldı: BNB LONG 45.94 @ 681.4000
+2025-07-15 16:20:07,985 - INFO - Demo pair kaydedildi: ETH-BNB
+2025-07-15 16:20:08,978 - INFO - HTTP Request: POST https://api.telegram.org/bot7714520726:AAGGGyZmHQw1rEyss5Lw2hfzD7ILga1Sza0/sendMessage "HTTP/1.1 200 OK"
+2025-07-15 16:20:08,979 - INFO - Telegram bildirimi gönderildi: 🤖 DEMO TRADE AÇILDI
+Pair: ETH-BNB
+İşlem: ETH SHORT, BNB LONG
+📈 BNB: 45.94 USDT LONG
+📉 ETH: 4.06 USDT SHORT
+Kaldıraç: 2x
+Z-Score: 2.1871
+Hedge Ratio: 11.3138
+2025-07-15 16:20:08,980 - INFO - Demo trade başarılı: ETH-BNB
+2025-07-15 16:20:08,999 - INFO - Sanal portföy kaydedildi
+2025-07-15 16:20:08,999 - INFO - Sanal pozisyon açıldı: XRP SHORT 49.65 @ 2.9010
+2025-07-15 16:20:09,007 - INFO - Sanal portföy kaydedildi
+2025-07-15 16:20:09,008 - INFO - Sanal pozisyon açıldı: SOL LONG 0.35 @ 159.7700
+2025-07-15 16:20:09,020 - INFO - Demo pair kaydedildi: XRP-SOL
+2025-07-15 16:20:09,858 - INFO - HTTP Request: POST https://api.telegram.org/bot7714520726:AAGGGyZmHQw1rEyss5Lw2hfzD7ILga1Sza0/sendMessage "HTTP/1.1 200 OK"
+2025-07-15 16:20:09,859 - INFO - Telegram bildirimi gönderildi: 🤖 DEMO TRADE AÇILDI
+Pair: XRP-SOL
+İşlem: XRP SHORT, SOL LONG
+📈 SOL: 0.35 USDT LONG
+📉 XRP: 49.65 USDT SHORT
+Kaldıraç: 2x
+Z-Score: 2.6155
+Hedge Ratio: 0.0070
+2025-07-15 16:20:09,860 - INFO - Demo trade başarılı: XRP-SOL
+2025-07-15 16:20:09,872 - INFO - Sanal portföy kaydedildi
+2025-07-15 16:20:09,873 - INFO - Sanal pozisyon açıldı: LTC SHORT 10.35 @ 92.7900
+2025-07-15 16:20:09,880 - INFO - Sanal portföy kaydedildi
+2025-07-15 16:20:09,880 - INFO - Sanal pozisyon açıldı: ICP LONG 54.30 @ 5.3190
+2025-07-15 16:20:09,905 - INFO - Demo pair kaydedildi: LTC-ICP
+2025-07-15 16:20:10,692 - INFO - HTTP Request: POST https://api.telegram.org/bot7714520726:AAGGGyZmHQw1rEyss5Lw2hfzD7ILga1Sza0/sendMessage "HTTP/1.1 200 OK"
+2025-07-15 16:20:10,693 - INFO - Telegram bildirimi gönderildi: 🤖 DEMO TRADE AÇILDI
+Pair: LTC-ICP
+İşlem: LTC SHORT, ICP LONG
+📈 ICP: 54.30 USDT LONG
+📉 LTC: 10.35 USDT SHORT
+Kaldıraç: 2x
+Z-Score: 1.3215
+Hedge Ratio: 5.2490
+2025-07-15 16:20:10,695 - INFO - Demo trade başarılı: LTC-ICP
+2025-07-15 16:20:11,499 - INFO - HTTP Request: POST https://api.telegram.org/bot7714520726:AAGGGyZmHQw1rEyss5Lw2hfzD7ILga1Sza0/sendMessage "HTTP/1.1 200 OK"
+2025-07-15 16:20:11,500 - INFO - Telegram bildirimi gönderildi: 🤖 DEMO MODE TAMAMLANDI (OTOMATİK)
+Analiz edilen pair: 190
+Uygun pair: 8
+Açılan işlem: 8
+2025-07-15 16:20:12,389 - INFO - HTTP Request: POST https://api.telegram.org/bot7714520726:AAGGGyZmHQw1rEyss5Lw2hfzD7ILga1Sza0/sendMessage "HTTP/1.1 200 OK"
+2025-07-15 16:20:12,390 - INFO - Telegram bildirimi gönderildi: 🔄 OTOMATİK MONITORING BAŞLADI
+Açık pozisyonlar takip ediliyor...
+2025-07-15 16:20:12,401 - INFO - Cache verisi kullanılıyor (0.4 saat önce güncellenmiş)
+2025-07-15 16:20:12,402 - INFO - Tüm veriler cache'den yüklendi
+2025-07-15 16:20:12,422 - INFO - Sanal portföy yüklendi: Bakiye=8668.68 USDT, Açık pozisyonlar=38
+2025-07-15 16:20:12,428 - INFO - Sanal portföy yüklendi: Bakiye=8668.68 USDT, Açık pozisyonlar=38
+2025-07-15 16:25:12,443 - INFO - Cache verisi kullanılıyor (0.5 saat önce güncellenmiş)
+2025-07-15 16:25:12,443 - INFO - Tüm veriler cache'den yüklendi
+2025-07-15 16:25:12,463 - INFO - Sanal portföy yüklendi: Bakiye=8668.68 USDT, Açık pozisyonlar=38
+2025-07-15 16:25:12,468 - INFO - Sanal portföy yüklendi: Bakiye=8668.68 USDT, Açık pozisyonlar=38
+2025-07-15 16:30:12,497 - INFO - Cache verisi kullanılıyor (0.6 saat önce güncellenmiş)
+2025-07-15 16:30:12,498 - INFO - Tüm veriler cache'den yüklendi
+2025-07-15 16:30:12,517 - INFO - Sanal portföy yüklendi: Bakiye=8668.68 USDT, Açık pozisyonlar=38
+2025-07-15 16:30:12,522 - INFO - Sanal portföy yüklendi: Bakiye=8668.68 USDT, Açık pozisyonlar=38
+2025-07-15 16:35:12,538 - INFO - Cache verisi kullanılıyor (0.7 saat önce güncellenmiş)
+2025-07-15 16:35:12,538 - INFO - Tüm veriler cache'den yüklendi
+2025-07-15 16:35:12,577 - INFO - Sanal portföy yüklendi: Bakiye=8668.68 USDT, Açık pozisyonlar=38
+2025-07-15 16:35:12,582 - INFO - Sanal portföy yüklendi: Bakiye=8668.68 USDT, Açık pozisyonlar=38

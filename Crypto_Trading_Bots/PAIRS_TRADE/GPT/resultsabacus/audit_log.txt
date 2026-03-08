@@ -1,0 +1,2 @@
+{"timestamp": "2025-04-28T08:48:33.768889+00:00", "action": "open_position", "pair": "ADA-TRX", "hedge_ratio": 4.476724363733047, "position_size_usdt": 10}
+{"timestamp": "2025-04-28T15:20:10.346592+00:00", "action": "open_position", "pair": "WLD-OP", "hedge_ratio": 1.360424333737679, "position_size_usdt": 16.7975771527}

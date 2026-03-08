@@ -1,0 +1,102 @@
+{
+  "initial_balance": 1000,
+  "balance": 24045.75230336763,
+  "positions": [
+    {
+      "id": 1,
+      "symbol": "MYXUSDT",
+      "side": "LONG",
+      "amount": 100.0,
+      "entry_price": 16.14843532,
+      "entry_time": "2025-09-12T17:07:40.893856",
+      "funding_rate": -0.00694577,
+      "status": "OPEN",
+      "funding_collected": 0,
+      "pnl": 0,
+      "current_price": 16.739,
+      "current_pnl": 3.657101559979496
+    },
+    {
+      "id": 4,
+      "symbol": "HOLOUSDT",
+      "side": "LONG",
+      "amount": 100.0,
+      "entry_price": 0.42589929,
+      "entry_time": "2025-09-12T17:36:01.876384",
+      "funding_rate": -0.00562833,
+      "status": "OPEN",
+      "funding_collected": 0,
+      "pnl": 0,
+      "current_price": 0.43278156,
+      "current_pnl": 1.6159383595121806
+    },
+    {
+      "id": 5,
+      "symbol": "NMRUSDT",
+      "side": "LONG",
+      "amount": 100.0,
+      "entry_price": 18.02936611,
+      "entry_time": "2025-09-12T17:56:37.230164",
+      "funding_rate": -0.00150684,
+      "status": "OPEN",
+      "funding_collected": 0,
+      "pnl": 0,
+      "current_price": 18.03663513,
+      "current_pnl": 0.04031766816231655
+    },
+    {
+      "id": 6,
+      "symbol": "UBUSDT",
+      "side": "SHORT",
+      "amount": 100.0,
+      "position_size": 100.0,
+      "margin_used": 10.0,
+      "leverage": 10,
+      "entry_price": 0.04811961,
+      "entry_time": "2025-09-13T13:25:27.217883",
+      "funding_rate": 0.00238459,
+      "status": "OPEN",
+      "funding_collected": 0,
+      "pnl": 0,
+      "current_price": 0.05224625,
+      "current_pnl": -8.575796852883888
+    }
+  ],
+  "trade_history": [
+    {
+      "id": 2,
+      "symbol": "HOLOUSDT",
+      "side": "LONG",
+      "amount": 100.0,
+      "entry_price": 0.43,
+      "entry_time": "2025-09-12T17:09:22.256016",
+      "funding_rate": -0.00424956,
+      "status": "CLOSED",
+      "funding_collected": 100.0,
+      "pnl": 0,
+      "exit_price": 100.0,
+      "exit_time": "2025-09-12T17:12:17.352249",
+      "price_pnl": 23155.81395348837,
+      "total_pnl": 23255.81395348837
+    },
+    {
+      "id": 3,
+      "symbol": "AIOTUSDT",
+      "side": "LONG",
+      "amount": 100.0,
+      "entry_price": 1.4908,
+      "entry_time": "2025-09-12T17:22:04.964648",
+      "funding_rate": -0.00400045,
+      "status": "CLOSED",
+      "funding_collected": 0,
+      "pnl": 0,
+      "current_price": 1.48988092,
+      "current_pnl": -0.06165012074053194,
+      "exit_price": 1.48988092,
+      "exit_time": "2025-09-12T17:35:41.358809",
+      "price_pnl": -0.06165012074053194,
+      "total_pnl": -0.06165012074053194
+    }
+  ],
+  "total_pnl": 23255.75230336763
+}

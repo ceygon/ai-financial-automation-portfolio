@@ -1,0 +1,98 @@
+{
+  "ADA-DOT": {
+    "symbol1": "ADA",
+    "symbol2": "DOT",
+    "action": "ADA SHORT, DOT LONG",
+    "hedge_ratio": 0.11597861197971768,
+    "z_score": 2.1238435335817014,
+    "leverage": 2,
+    "position_size": 195.49500163200352,
+    "timestamp": "2025-07-16T14:41:14.108789",
+    "thread_id": null,
+    "mode": "DEMO"
+  },
+  "NEAR-FIL": {
+    "symbol1": "NEAR",
+    "symbol2": "FIL",
+    "action": "NEAR SHORT, FIL LONG",
+    "hedge_ratio": 1.055805036233168,
+    "z_score": 2.332827436243089,
+    "leverage": 2,
+    "position_size": 191.58510159936344,
+    "timestamp": "2025-07-16T14:41:14.199998",
+    "thread_id": null,
+    "mode": "DEMO"
+  },
+  "AVAX-POL": {
+    "symbol1": "AVAX",
+    "symbol2": "POL",
+    "action": "AVAX SHORT, POL LONG",
+    "hedge_ratio": 69.28786225041074,
+    "z_score": 1.966203080224498,
+    "leverage": 2,
+    "position_size": 187.7533995673762,
+    "timestamp": "2025-07-16T14:41:14.286727",
+    "thread_id": null,
+    "mode": "DEMO"
+  },
+  "LINK-ALGO": {
+    "symbol1": "LINK",
+    "symbol2": "ALGO",
+    "action": "LINK LONG, ALGO SHORT",
+    "hedge_ratio": 46.528484527522366,
+    "z_score": -2.380406204452478,
+    "leverage": 2,
+    "position_size": 183.99833157602865,
+    "timestamp": "2025-07-16T14:41:14.372689",
+    "thread_id": null,
+    "mode": "DEMO"
+  },
+  "ETH-BNB": {
+    "symbol1": "ETH",
+    "symbol2": "BNB",
+    "action": "ETH SHORT, BNB LONG",
+    "hedge_ratio": 11.331547873646194,
+    "z_score": 2.1153546400409917,
+    "leverage": 2,
+    "position_size": 180.3183649445081,
+    "timestamp": "2025-07-16T14:41:14.460664",
+    "thread_id": null,
+    "mode": "DEMO"
+  },
+  "UNI-XRP": {
+    "symbol1": "UNI",
+    "symbol2": "XRP",
+    "action": "UNI LONG, XRP SHORT",
+    "hedge_ratio": 5.9158183610612465,
+    "z_score": -2.243734385084237,
+    "leverage": 2,
+    "position_size": 179.41677311978555,
+    "timestamp": "2025-07-16T14:41:14.540756",
+    "thread_id": null,
+    "mode": "DEMO"
+  },
+  "ATOM-THETA": {
+    "symbol1": "ATOM",
+    "symbol2": "THETA",
+    "action": "ATOM SHORT, THETA LONG",
+    "hedge_ratio": 1.4652276943544897,
+    "z_score": 1.8350954240327626,
+    "leverage": 2,
+    "position_size": 175.82843765738983,
+    "timestamp": "2025-07-16T14:41:14.625767",
+    "thread_id": null,
+    "mode": "DEMO"
+  },
+  "LTC-ICP": {
+    "symbol1": "LTC",
+    "symbol2": "ICP",
+    "action": "LTC SHORT, ICP LONG",
+    "hedge_ratio": 5.354646627406791,
+    "z_score": 1.9157862656246407,
+    "leverage": 2,
+    "position_size": 172.31186890424203,
+    "timestamp": "2025-07-16T14:41:14.703141",
+    "thread_id": null,
+    "mode": "DEMO"
+  }
+}

@@ -1,0 +1,1179 @@
+{% extends "base.html" %}
+
+{% block title %}Ana Sayfa - Funding Fee Scanner{% endblock %}
+
+{% block content %}
+<div class="row">
+    <!-- Portfolio Summary -->
+    <div class="col-12 mb-4">
+        <div class="row">
+            <div class="col-md-3">
+                <div class="card stats-card bg-primary text-white">
+                    <div class="stats-value">${{ "%.2f"|format(portfolio.balance) }}</div>
+                    <div class="stats-label">Bakiye</div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card stats-card bg-info text-white">
+                    <div class="stats-value">{{ portfolio.open_positions }}</div>
+                    <div class="stats-label">Açık Pozisyonlar</div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card stats-card text-white" id="total-pnl-card">
+                    <div class="stats-value" id="total-pnl-value">${{ "%.2f"|format(portfolio.total_pnl) }}</div>
+                    <div class="stats-label">Toplam P&L</div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card stats-card text-white bg-warning">
+                    <div class="stats-value" id="funding-countdown">
+                        <span id="countdown-timer">--:--</span>
+                    </div>
+                    <div class="stats-label">
+                        <i class="fas fa-clock"></i> Sonraki Funding
+                        {% if mode == 'demo' %}
+                        <div class="mt-2">
+                            <button class="btn btn-success btn-sm d-block mb-1" onclick="triggerAutoTrade()" id="auto-trade-btn">
+                                <i class="fas fa-robot"></i> Manuel Aç (10 Coin)
+                        </button>
+                            <button class="btn btn-warning btn-sm d-block mb-1" onclick="closeAllPositions()" id="close-all-btn">
+                                <i class="fas fa-times-circle"></i> Hepsini Kapat
+                            </button>
+                            <button class="btn btn-danger btn-sm d-block mb-1" onclick="resetPortfolio()" id="reset-btn">
+                                <i class="fas fa-undo"></i> Fabrika Ayarı
+                            </button>
+                        <button class="btn btn-dark btn-sm d-block" onclick="stopAutoTrading()" id="stop-auto-btn">
+                            <i class="fas fa-stop"></i> Otomatik Durdur
+                        </button>
+                        
+                        <!-- Error Status Display -->
+                        <div class="mt-2">
+                            <button class="btn btn-outline-secondary btn-sm d-block" onclick="toggleErrorDashboard()" id="error-status-btn">
+                                <i class="fas fa-heartbeat"></i> <span id="error-status-text">Sistem: Sağlıklı</span>
+                            </button>
+                        </div>
+                        </div>
+                        {% endif %}
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Funding Rates Table -->
+    <div class="col-12">
+        <div class="card">
+            <div class="card-header bg-primary text-white d-flex justify-content-between align-items-center">
+                <h5 class="mb-0">
+                    <i class="fas fa-fire me-2"></i>
+                    En İyi Funding Fee Fırsatları
+                </h5>
+                <div>
+                    <button class="btn btn-light btn-sm" onclick="refreshData()">
+                        <i class="fas fa-sync-alt me-1"></i>Yenile
+                    </button>
+                    <span class="badge bg-light text-dark ms-2">
+                        <i class="fas fa-clock me-1"></i>
+                        <span id="last-update">Az önce</span>
+                    </span>
+                </div>
+            </div>
+            
+            <div class="card-body p-0">
+                <div class="loading text-center p-4 d-none">
+                    <div class="spinner-border text-primary" role="status">
+                        <span class="visually-hidden">Yükleniyor...</span>
+                    </div>
+                    <p class="mt-2 text-muted">Veriler güncelleniyor...</p>
+                </div>
+                
+                <div class="table-responsive">
+                    <table class="table table-hover mb-0" id="funding-table">
+                        <thead class="table-dark">
+                            <tr>
+                                <th><i class="fas fa-hashtag me-1"></i>Sıra</th>
+                                <th class="sortable" onclick="sortTable(1)">
+                                    <i class="fas fa-coins me-1"></i>Parite 
+                                    <i class="fas fa-sort ms-1"></i>
+                                </th>
+                                <th class="sortable" onclick="sortTable(2)">
+                                    <i class="fas fa-percentage me-1"></i>Fonlama Oranı 
+                                    <i class="fas fa-sort ms-1"></i>
+                                </th>
+                                <th class="sortable" onclick="sortTable(3)">
+                                    <i class="fas fa-dollar-sign me-1"></i>Fiyat 
+                                    <i class="fas fa-sort ms-1"></i>
+                                </th>
+                                <th><i class="fas fa-clock me-1"></i>Kalan Süre</th>
+                                <th><i class="fas fa-repeat me-1"></i>Döngü</th>
+                                <th><i class="fas fa-money-bill me-1"></i>$1000 Kazanç</th>
+                                <th><i class="fas fa-lightbulb me-1"></i>Önerilen</th>
+                                <th><i class="fas fa-rocket me-1"></i>İşlem</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for pair in pairs %}
+                            <tr class="{% if loop.index <= 3 %}table-warning{% endif %}" data-symbol="{{ pair.symbol }}">
+                                <td>
+                                    <span class="badge {% if loop.index <= 3 %}bg-warning text-dark{% else %}bg-secondary{% endif %}">
+                                        #{{ loop.index }}
+                                    </span>
+                                </td>
+                                <td>
+                                    <strong class="text-primary">{{ pair.symbol }}</strong>
+                                    <span class="position-warning d-none">
+                                        <br><small class="text-warning blink-animation">
+                                            <i class="fas fa-exclamation-triangle me-1"></i>Açık Pozisyon!
+                                            <br><span class="position-pnl fw-bold text-info">P&L: $0.00</span>
+                                        </small>
+                                    </span>
+                                </td>
+                                <td data-sort="{{ pair.funding_rate }}">
+                                    <span class="{% if pair.funding_rate < 0 %}funding-negative{% else %}funding-positive{% endif %}">
+                                        {% if pair.funding_rate < 0 %}
+                                            <i class="fas fa-arrow-down me-1"></i>
+                                        {% else %}
+                                            <i class="fas fa-arrow-up me-1"></i>
+                                        {% endif %}
+                                        {{ pair.funding_rate_percent }}
+                                    </span>
+                                </td>
+                                <td data-sort="{{ pair.mark_price }}">
+                                    <code>${{ "%.4f"|format(pair.mark_price) }}</code>
+                                </td>
+                                <td>
+                                    <span class="countdown text-info fw-bold" data-funding-time="{{ pair.next_funding_time }}">
+                                        <i class="fas fa-clock me-1"></i>
+                                        <span class="countdown-time">--:--:--</span>
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="badge bg-info">{{ pair.get('funding_interval', '8h') }}</span>
+                                </td>
+                                <td>
+                                    <span class="text-success fw-bold">
+                                        ${{ "%.2f"|format((pair.funding_rate|abs * 1000)) }}
+                                        <br><small class="text-muted">tahmini kazanç</small>
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="badge bg-{{ pair.action_color }}">
+                                        {% if pair.suggested_action == 'LONG' %}
+                                            <i class="fas fa-arrow-up me-1"></i>LONG
+                                        {% else %}
+                                            <i class="fas fa-arrow-down me-1"></i>SHORT
+                                        {% endif %}
+                                    </span>
+                                </td>
+                                <td>
+                                    <button class="btn btn-{{ pair.action_color }} btn-sm position-btn" 
+                                            data-symbol="{{ pair.symbol }}"
+                                            onclick="openPositionModal('{{ pair.symbol }}', '{{ pair.suggested_action }}', {{ pair.mark_price }}, {{ pair.funding_rate }})">
+                                        <i class="fas fa-plus me-1"></i>
+                                        Pozisyon Aç
+                                    </button>
+                                </td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Error Dashboard Modal -->
+<div class="modal fade" id="errorDashboardModal" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">🛡️ Sistem Durumu ve Hata Raporu</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <!-- Health Status -->
+                <div class="row mb-3">
+                    <div class="col-md-6">
+                        <div class="card">
+                            <div class="card-body text-center">
+                                <h6 class="card-title">Frontend Durumu</h6>
+                                <div id="frontend-status" class="badge bg-success">HEALTHY</div>
+                                <div id="frontend-details" class="mt-2 small text-muted"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card">
+                            <div class="card-body text-center">
+                                <h6 class="card-title">Backend Durumu</h6>
+                                <div id="backend-status" class="badge bg-success">HEALTHY</div>
+                                <div id="backend-details" class="mt-2 small text-muted"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Recent Errors -->
+                <div class="row">
+                    <div class="col-12">
+                        <h6>Son Hatalar</h6>
+                        <div id="recent-errors" class="table-responsive" style="max-height: 300px; overflow-y: auto;">
+                            <table class="table table-sm">
+                                <thead>
+                                    <tr>
+                                        <th>Zaman</th>
+                                        <th>Tip</th>
+                                        <th>Mesaj</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="error-table-body">
+                                    <tr><td colspan="3" class="text-center text-muted">Hata bulunamadı</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Performance Issues -->
+                <div class="row mt-3">
+                    <div class="col-12">
+                        <h6>Performans Sorunları</h6>
+                        <div id="performance-issues" class="table-responsive" style="max-height: 200px; overflow-y: auto;">
+                            <table class="table table-sm">
+                                <thead>
+                                    <tr>
+                                        <th>Zaman</th>
+                                        <th>İşlem</th>
+                                        <th>Süre</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="performance-table-body">
+                                    <tr><td colspan="3" class="text-center text-muted">Performans sorunu bulunamadı</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-warning" onclick="clearAllErrors()">
+                    <i class="fas fa-trash"></i> Hataları Temizle
+                </button>
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Kapat</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Quick Position Modal -->
+<div class="modal fade" id="quickPositionModal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">
+                    <i class="fas fa-rocket me-2"></i>
+                    Hızlı Pozisyon Aç
+                </h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <form id="quickPositionForm">
+                    <div class="mb-3">
+                        <label class="form-label">Parite</label>
+                        <input type="text" class="form-control" id="modal-symbol" readonly>
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label class="form-label">İşlem Yönü</label>
+                        <input type="text" class="form-control" id="modal-side" readonly>
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label class="form-label">Güncel Fiyat</label>
+                        <input type="number" class="form-control" id="modal-price" step="0.0001" readonly>
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label class="form-label">Kaldıraç</label>
+                        <select class="form-select" id="modal-leverage">
+                            <option value="1" data-color="primary">1x (Güvenli)</option>
+                            <option value="2" data-color="warning">2x (Orta Risk)</option>
+                            <option value="3" data-color="warning">3x (Orta Risk)</option>
+                            <option value="5" data-color="danger">5x (Yüksek Risk)</option>
+                            <option value="10" data-color="danger">10x (Çok Yüksek Risk)</option>
+                        </select>
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label class="form-label">Pozisyon Büyüklüğü (USDT)</label>
+                        <input type="number" class="form-control" id="modal-amount" 
+                               value="100" min="10" step="10">
+                        <div class="form-text">
+                            Mevcut bakiye: ${{ "%.2f"|format(portfolio.balance) }}
+                        </div>
+                    </div>
+                    
+                    <div class="mb-3">
+                        <div class="card bg-light">
+                            <div class="card-body">
+                                <h6>İşlem Detayları:</h6>
+                                <p class="mb-1">Gerekli Margin: <span id="required-margin">$0.00</span></p>
+                                <p class="mb-1">Fonlama Oranı: <span id="funding-rate-display">0.0000%</span></p>
+                                <p class="mb-0">Tahmini Fonlama Geliri: <span id="estimated-funding">$0.00</span></p>
+                            </div>
+                        </div>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                    <i class="fas fa-times me-1"></i>İptal
+                </button>
+                <button type="button" class="btn btn-primary" onclick="submitQuickPosition()">
+                    <i class="fas fa-check me-1"></i>Pozisyon Aç
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+// Global değişkenler
+let currentFundingRate = 0;
+let openPositions = [];
+let openPositionsData = [];
+let sortDirection = 1;  // 1 = artan, -1 = azalan
+const PORTFOLIO_BALANCE = {{ portfolio.balance }};
+
+// Auto refresh every 60 seconds (1 minute)
+setInterval(refreshData, 60000);
+
+// Geri sayım her saniye güncelle
+setInterval(updateCountdowns, 1000);
+
+// Açık pozisyonları kontrol et
+loadOpenPositions();
+
+function loadOpenPositions() {
+    fetch('/api/portfolio_positions')
+        .then(response => response.json())
+        .then(data => {
+            if (data.success) {
+                openPositions = data.positions.map(p => p.symbol);
+                openPositionsData = data.positions; // P&L bilgileriyle
+                markOpenPositions();
+                updateTotalPnL(); // Toplam P&L'ı güncelle
+            }
+        })
+        .catch(error => console.log('Pozisyon kontrol hatası:', error));
+}
+
+function updateTotalPnL() {
+    try {
+            const pnlCard = document.getElementById('total-pnl-card');
+            const pnlValue = document.getElementById('total-pnl-value');
+            
+        if (!pnlCard || !pnlValue) {
+            console.warn('PnL card veya value elementi bulunamadı');
+            return;
+        }
+        
+        if (openPositionsData && openPositionsData.length > 0) {
+            const totalPnL = openPositionsData.reduce((sum, pos) => sum + (pos.total_pnl || 0), 0);
+            
+                // Renk güncellemesi
+                pnlCard.className = 'card stats-card text-white ' + (totalPnL >= 0 ? 'bg-success' : 'bg-danger');
+                pnlValue.textContent = `$${totalPnL.toFixed(2)}`;
+        } else {
+            // Pozisyon yoksa 0 göster
+                pnlCard.className = 'card stats-card text-white bg-secondary';
+                pnlValue.textContent = '$0.00';
+        }
+    } catch (error) {
+        console.error('updateTotalPnL hatası:', error);
+    }
+}
+
+function markOpenPositions() {
+    openPositions.forEach(symbol => {
+        const row = document.querySelector(`tr[data-symbol="${symbol}"]`);
+        if (row) {
+            const warning = row.querySelector('.position-warning');
+            if (warning) {
+                warning.classList.remove('d-none');
+                
+                // P&L bilgisini güncelle
+                const pnlElement = warning.querySelector('.position-pnl');
+                if (pnlElement && openPositionsData) {
+                    const positionData = openPositionsData.find(p => p.symbol === symbol);
+                    if (positionData && positionData.total_pnl !== undefined) {
+                        const pnlColor = positionData.total_pnl >= 0 ? 'text-success' : 'text-danger';
+                        pnlElement.className = `position-pnl fw-bold ${pnlColor}`;
+                        pnlElement.textContent = `P&L: $${positionData.total_pnl.toFixed(2)}`;
+                    }
+                }
+            }
+            
+            const btn = row.querySelector('.position-btn');
+            if (btn) {
+                btn.innerHTML = '<i class="fas fa-exclamation-triangle me-1"></i>Açık Pozisyon';
+                btn.classList.remove('btn-success', 'btn-danger');
+                btn.classList.add('btn-warning');
+            }
+        }
+    });
+}
+
+function updateCountdowns() {
+    document.querySelectorAll('.countdown').forEach(element => {
+        const fundingTime = parseInt(element.dataset.fundingTime);
+        const now = Date.now();
+        const timeLeft = fundingTime - now;
+        
+        const countdownTimeElement = element.querySelector('.countdown-time');
+        if (!countdownTimeElement) {
+            console.warn('Countdown time elementi bulunamadı');
+            return;
+        }
+        
+        if (timeLeft <= 0) {
+            countdownTimeElement.textContent = '00:00:00';
+            element.className = 'countdown text-danger fw-bold';
+        } else {
+            const hours = Math.floor(timeLeft / (1000 * 60 * 60));
+            const minutes = Math.floor((timeLeft % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((timeLeft % (1000 * 60)) / 1000);
+            
+            const timeString = 
+                String(hours).padStart(2, '0') + ':' +
+                String(minutes).padStart(2, '0') + ':' +
+                String(seconds).padStart(2, '0');
+                
+            countdownTimeElement.textContent = timeString;
+            
+            // Renk kodlama
+            if (timeLeft < 5 * 60 * 1000) { // 5 dakikadan az
+                element.className = 'countdown text-danger fw-bold';
+            } else if (timeLeft < 30 * 60 * 1000) { // 30 dakikadan az
+                element.className = 'countdown text-warning fw-bold';
+            } else {
+                element.className = 'countdown text-info fw-bold';
+            }
+        }
+    });
+}
+
+function sortTable(columnIndex) {
+    const table = document.getElementById('funding-table');
+    const tbody = table.querySelector('tbody');
+    const rows = Array.from(tbody.querySelectorAll('tr'));
+    
+    sortDirection *= -1; // Sıralama yönünü değiştir
+    
+    rows.sort((a, b) => {
+        let aVal, bVal;
+        
+        if (columnIndex === 1) { // Parite
+            aVal = a.children[columnIndex].textContent.trim();
+            bVal = b.children[columnIndex].textContent.trim();
+            return sortDirection * aVal.localeCompare(bVal);
+        } else if (columnIndex === 2) { // Fonlama Oranı
+            aVal = parseFloat(a.children[columnIndex].dataset.sort);
+            bVal = parseFloat(b.children[columnIndex].dataset.sort);
+        } else if (columnIndex === 3) { // Fiyat
+            aVal = parseFloat(a.children[columnIndex].dataset.sort);
+            bVal = parseFloat(b.children[columnIndex].dataset.sort);
+        }
+        
+        return sortDirection * (aVal - bVal);
+    });
+    
+    // Satırları yeniden ekle
+    rows.forEach(row => tbody.appendChild(row));
+    
+    // Sıra numaralarını güncelle
+    rows.forEach((row, index) => {
+        const badge = row.querySelector('.badge');
+        badge.textContent = '#' + (index + 1);
+        
+        // İlk 3'ü vurgula
+        row.classList.remove('table-warning');
+        if (index < 3) {
+            row.classList.add('table-warning');
+            badge.classList.remove('bg-secondary');
+            badge.classList.add('bg-warning', 'text-dark');
+        } else {
+            badge.classList.remove('bg-warning', 'text-dark');
+            badge.classList.add('bg-secondary');
+        }
+    });
+    
+    showToast('Tablo sıralandı!', 'info');
+}
+
+function refreshData() {
+    const loading = document.querySelector('.loading');
+    
+    if (loading) {
+    loading.classList.remove('d-none');
+    }
+    
+    fetch('/api/funding_rates')
+        .then(response => response.json())
+        .then(data => {
+            if (data.success) {
+                const lastUpdateElement = document.getElementById('last-update');
+                if (lastUpdateElement) {
+                    lastUpdateElement.textContent = 'Az önce';
+                }
+                showToast('Veriler güncellendi!', 'success');
+                
+                // Pozisyon bilgilerini yeniden yükle
+                loadOpenPositions();
+            } else {
+                showToast('Veri güncellenemedi: ' + data.error, 'danger');
+            }
+        })
+        .catch(error => {
+            showToast('Bağlantı hatası: ' + error.message, 'danger');
+        })
+        .finally(() => {
+            if (loading) {
+            loading.classList.add('d-none');
+            }
+        });
+}
+
+function updateTable(pairs) {
+    // AJAX ile tabloyu güncellemek için kullanılacak
+    location.reload();
+}
+
+function openPositionModal(symbol, side, price, fundingRate) {
+    document.getElementById('modal-symbol').value = symbol;
+    document.getElementById('modal-side').value = side;
+    document.getElementById('modal-price').value = price.toFixed(4);
+    currentFundingRate = fundingRate;
+    
+    // Update calculations
+    updateCalculations();
+    
+    const modal = new bootstrap.Modal(document.getElementById('quickPositionModal'));
+    modal.show();
+}
+
+function updateCalculations() {
+    const amountElement = document.getElementById('modal-amount');
+    const leverageElement = document.getElementById('modal-leverage');
+    
+    if (!amountElement || !leverageElement) {
+        console.warn('Modal elementleri bulunamadı');
+        return;
+    }
+    
+    const amount = parseFloat(amountElement.value) || 0;
+    const leverage = parseInt(leverageElement.value) || 1;
+    
+    const requiredMargin = amount / leverage;
+    const estimatedFunding = Math.abs(currentFundingRate * amount);
+    
+    const requiredMarginElement = document.getElementById('required-margin');
+    const fundingRateDisplayElement = document.getElementById('funding-rate-display');
+    const estimatedFundingElement = document.getElementById('estimated-funding');
+    
+    if (requiredMarginElement) {
+        requiredMarginElement.textContent = '$' + requiredMargin.toFixed(2);
+    }
+    if (fundingRateDisplayElement) {
+        fundingRateDisplayElement.textContent = (currentFundingRate * 100).toFixed(4) + '%';
+    }
+    if (estimatedFundingElement) {
+        estimatedFundingElement.textContent = '$' + estimatedFunding.toFixed(4);
+    }
+    
+    // Check if sufficient balance
+    const submitBtn = document.querySelector('#quickPositionModal .btn-primary');
+    
+    if (submitBtn) {
+        if (requiredMargin > PORTFOLIO_BALANCE) {
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = '<i class="fas fa-exclamation-triangle me-1"></i>Yetersiz Bakiye';
+        submitBtn.className = 'btn btn-danger';
+    } else {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = '<i class="fas fa-check me-1"></i>Pozisyon Aç';
+        submitBtn.className = 'btn btn-primary';
+        }
+    }
+}
+
+// Update calculations when inputs change
+document.addEventListener('DOMContentLoaded', function() {
+    const modalAmountElement = document.getElementById('modal-amount');
+    const modalLeverageElement = document.getElementById('modal-leverage');
+    
+    if (modalAmountElement) {
+        modalAmountElement.addEventListener('input', updateCalculations);
+    }
+    if (modalLeverageElement) {
+        modalLeverageElement.addEventListener('change', updateCalculations);
+    }
+});
+
+// Geliştirilmiş funding countdown - saniye desteği (rate limited)
+function updateFundingCountdown() {
+    // Rate limiting - en fazla 2 saniyede bir API çağrısı
+    const now = Date.now();
+    if (window.lastCountdownCall && (now - window.lastCountdownCall) < 2000) { // 2000ms minimum arası
+        return;
+    }
+    window.lastCountdownCall = now;
+    
+    fetch('/api/funding_countdown')
+        .then(response => response.json())
+        .then(data => {
+            const totalMinutes = data.minutes_until_funding || 0;
+            const minutes = data.minutes || 0;
+            const seconds = data.seconds || 0;
+            const urgent = data.urgent || false;
+            
+            const hours = Math.floor(totalMinutes / 60);
+            const mins = totalMinutes % 60;
+            
+            const countdownElement = document.getElementById('countdown-timer');
+            if (countdownElement) {
+                // Saat:Dakika:Saniye formatında göster
+                const timeStr = `${hours}:${mins.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
+                countdownElement.textContent = timeStr;
+                
+                // 10 dakika altında yanıp sönme efekti
+                const countdownCard = countdownElement.closest('.card');
+                if (urgent && totalMinutes <= 10) {
+                    if (!countdownCard.classList.contains('urgent-funding')) {
+                        countdownCard.classList.add('urgent-funding');
+                        console.log('⚠️ Urgent funding modu aktif - ' + totalMinutes + 'dk kaldı');
+                    }
+                } else {
+                    countdownCard.classList.remove('urgent-funding');
+                }
+                
+                // Debug log
+                if (totalMinutes <= 2) {
+                    console.log('⏰ Funding zamanı yakın: ' + totalMinutes + ':' + seconds.toString().padStart(2, '0'));
+                }
+                
+                {% if mode == 'demo' %}
+                // Otomatik işlem butonları kontrolü
+                    const autoButton = document.querySelector('button[onclick="triggerAutoTrade()"]');
+                if (autoButton) {
+                    if (totalMinutes <= 5 && totalMinutes > 0) {
+                        if (!autoButton.classList.contains('btn-warning')) {
+                            autoButton.className = 'btn btn-warning btn-sm d-block mb-1 pulse-button';
+                            autoButton.innerHTML = '<i class="fas fa-robot"></i> ÇOK YAKIN! (' + totalMinutes + 'dk)';
+                        }
+                    } else if (totalMinutes === 0 && seconds <= 10) {
+                        // Funding zamanı geldi - otomatik aç! (sadece ilk 10 saniye)
+                        autoButton.className = 'btn btn-danger btn-sm d-block mb-1';
+                        autoButton.innerHTML = '<i class="fas fa-fire"></i> OTOMATİK AÇILIYOR!';
+                        
+                        // Otomatik açılma tetikle (kesin bir kez, daha sıkı kontrol)
+                        const currentTimestamp = Date.now();
+                        if (!window.lastAutoTradeTime || (currentTimestamp - window.lastAutoTradeTime) > 300000) { // 5 dakika arası
+                            window.lastAutoTradeTime = currentTimestamp;
+                            console.log('🚀 Funding zamanı geldi - otomatik açılma başlatılıyor...');
+                            
+                            // Hemen otomatik aç
+                            triggerAutoTradeAutomatic();
+                        }
+                    } else if (totalMinutes === 0) {
+                        // Funding zamanı geçti - bekleme moduna geç
+                        autoButton.className = 'btn btn-secondary btn-sm d-block mb-1';
+                        autoButton.innerHTML = '<i class="fas fa-clock"></i> Sonraki Funding Bekleniyor';
+                    } else {
+                        // Normal durum
+                        autoButton.className = 'btn btn-success btn-sm d-block mb-1';
+                        autoButton.innerHTML = '<i class="fas fa-robot"></i> Manuel Aç (10 Coin)';
+                        
+                        // Otomatik modu reset et
+                        if (window.lastAutoTradeTime && (Date.now() - window.lastAutoTradeTime) > 600000) { // 10 dakika sonra reset
+                            window.lastAutoTradeTime = null;
+                        }
+                    }
+                }
+                {% endif %}
+            }
+        })
+        .catch(error => console.log('Countdown güncelleme hatası:', error));
+}
+
+// Otomatik açılma fonksiyonu (confirm olmadan)
+function triggerAutoTradeAutomatic() {
+    {% if mode == 'demo' %}
+    
+    // Çift kontrol - çok yakın zamanda açılma yapılmış mı?
+    if (window.lastAutoTradeTime && (Date.now() - window.lastAutoTradeTime) < 180000) { // 3 dakika
+        console.log('⏭️ Çok yakın zamanda otomatik açılma yapıldı, atlanıyor...');
+        return;
+    }
+    
+    console.log('🤖 Otomatik açılma başlatılıyor...');
+    
+    const autoButton = document.querySelector('button[onclick="triggerAutoTrade()"]');
+    if (autoButton) {
+        // Eğer buton disabled ise işlem yapma
+        if (autoButton.disabled) {
+            console.log('⏭️ Buton zaten disabled, otomatik açılma atlanıyor...');
+            return;
+        }
+        
+        autoButton.disabled = true;
+        autoButton.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Otomatik Açılıyor...';
+        autoButton.className = 'btn btn-primary btn-sm d-block mb-1';
+    }
+    
+    fetch('/api/auto_trade', {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json',
+        }
+    })
+    .then(response => response.json())
+    .then(data => {
+        if (data.success) {
+            showToast('🤖 ' + data.message, 'success');
+            // Sayfayı 3 saniye sonra yenile
+            setTimeout(() => location.reload(), 3000);
+        } else {
+            showToast('❌ ' + data.error, 'danger');
+        }
+    })
+    .catch(error => {
+        showToast('Otomatik açılma hatası: ' + error.message, 'danger');
+    })
+    .finally(() => {
+        if (autoButton) {
+            autoButton.disabled = false;
+            autoButton.innerHTML = '<i class="fas fa-robot"></i> Manuel Aç (10 Coin)';
+            autoButton.className = 'btn btn-success btn-sm d-block mb-1';
+        }
+    });
+    {% else %}
+    console.log('Otomatik açılma sadece demo modunda çalışır');
+    {% endif %}
+}
+
+// Manuel otomatik işlem tetikleme
+function triggerAutoTrade() {
+    {% if mode == 'demo' %}
+    if (!confirm('🚀 MANUEL TRADİNG BAŞLATILIYOR!\n\n📊 En yüksek funding rate\'li 10 parite\n💰 100 USD teminat × 10x kaldıraç\n🎯 Her parite için optimal yön (LONG/SHORT)\n\nDevam edilsin mi?')) {
+        return;
+    }
+    
+    const autoButton = document.getElementById('auto-trade-btn');
+    if (autoButton) {
+        autoButton.disabled = true;
+        autoButton.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Açılıyor...';
+        autoButton.className = 'btn btn-primary btn-sm d-block mb-1';
+    }
+    
+    fetch('/api/auto_trade', {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json',
+        }
+    })
+    .then(response => response.json())
+    .then(data => {
+        if (data.success) {
+            showToast('🎉 ' + data.message, 'success');
+            // Sayfayı 3 saniye sonra yenile
+            setTimeout(() => location.reload(), 3000);
+        } else {
+            showToast('❌ ' + data.error, 'danger');
+        }
+    })
+    .catch(error => {
+        showToast('Otomatik işlem hatası: ' + error.message, 'danger');
+    })
+    .finally(() => {
+        if (autoButton) {
+            autoButton.disabled = false;
+            autoButton.innerHTML = '<i class="fas fa-robot"></i> Manuel Aç (10 Coin)';
+            autoButton.className = 'btn btn-success btn-sm d-block mb-1';
+        }
+    });
+    {% else %}
+    showToast('Otomatik işlem sadece demo modunda çalışır', 'warning');
+    {% endif %}
+}
+
+// Tüm pozisyonları kapat
+function closeAllPositions() {
+    {% if mode == 'demo' %}
+    if (!confirm('🚨 TÜM POZİSYONLARI KAPAT\n\nTüm açık pozisyonlar market fiyatından kapatılacak.\nBu işlem geri alınamaz!\n\nDevam edilsin mi?')) {
+        return;
+    }
+    
+    const closeButton = document.getElementById('close-all-btn');
+    if (closeButton) {
+        closeButton.disabled = true;
+        closeButton.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Kapatılıyor...';
+        closeButton.className = 'btn btn-secondary btn-sm d-block mb-1';
+    }
+    
+    fetch('/api/close_all_positions', {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json',
+        }
+    })
+    .then(response => response.json())
+    .then(data => {
+        if (data.success) {
+            showToast('🎯 ' + data.message, 'success');
+            // Sayfayı 2 saniye sonra yenile
+            setTimeout(() => location.reload(), 2000);
+        } else {
+            showToast('❌ ' + data.error, 'danger');
+        }
+    })
+    .catch(error => {
+        showToast('Hepsini kapatma hatası: ' + error.message, 'danger');
+    })
+    .finally(() => {
+        if (closeButton) {
+            closeButton.disabled = false;
+            closeButton.innerHTML = '<i class="fas fa-times-circle"></i> Hepsini Kapat';
+            closeButton.className = 'btn btn-warning btn-sm d-block mb-1';
+        }
+    });
+    {% else %}
+    showToast('Bu özellik sadece demo modunda çalışır', 'warning');
+    {% endif %}
+}
+
+// Portföyü fabrika ayarına döndür
+function resetPortfolio() {
+    {% if mode == 'demo' %}
+    if (!confirm('⚠️ FABRİKA AYARLARINA DÖN\n\n🔄 Tüm pozisyonlar kapatılacak\n💰 Bakiye 10,000 USDT\'ye sıfırlanacak\n📊 İşlem geçmişi silinecek\n\nBu işlem geri alınamaz! Devam edilsin mi?')) {
+        return;
+    }
+    
+    const resetButton = document.getElementById('reset-btn');
+    if (resetButton) {
+        resetButton.disabled = true;
+        resetButton.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sıfırlanıyor...';
+        resetButton.className = 'btn btn-secondary btn-sm d-block';
+    }
+    
+    fetch('/api/reset_portfolio', {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json',
+        }
+    })
+    .then(response => response.json())
+    .then(data => {
+        if (data.success) {
+            showToast('🔥 ' + data.message, 'success');
+            // Sayfayı 2 saniye sonra yenile
+            setTimeout(() => location.reload(), 2000);
+        } else {
+            showToast('❌ ' + data.error, 'danger');
+        }
+    })
+    .catch(error => {
+        showToast('Reset hatası: ' + error.message, 'danger');
+    })
+    .finally(() => {
+        if (resetButton) {
+            resetButton.disabled = false;
+            resetButton.innerHTML = '<i class="fas fa-undo"></i> Fabrika Ayarı';
+            resetButton.className = 'btn btn-danger btn-sm d-block';
+        }
+    });
+    {% else %}
+    showToast('Bu özellik sadece demo modunda çalışır', 'warning');
+    {% endif %}
+}
+
+// Otomatik trading'i durdur
+function stopAutoTrading() {
+    {% if mode == 'demo' %}
+    
+    // Çifte interval problemini de çöz
+    if (window.countdownInterval) {
+        clearInterval(window.countdownInterval);
+        window.countdownInterval = null;
+        console.log('🛑 Eski countdown interval temizlendi');
+    }
+    
+    // Otomatik açılma flag'larını temizle
+    window.lastAutoTradeTime = Date.now(); // Şu anki zamanı set et - 5 dakika daha açılmasını engelle
+    window.autoTradeTriggered = true; // Eski flag da true yap
+    window.lastCountdownCall = null; // Rate limiting reset
+    
+    // Butonu güncelle
+    const autoButton = document.querySelector('button[onclick="triggerAutoTrade()"]');
+    if (autoButton) {
+        autoButton.className = 'btn btn-secondary btn-sm d-block mb-1';
+        autoButton.innerHTML = '<i class="fas fa-stop-circle"></i> Otomatik Durduruldu';
+        autoButton.disabled = false;
+    }
+    
+    // Stop butonunu güncelle
+    const stopButton = document.getElementById('stop-auto-btn');
+    if (stopButton) {
+        stopButton.className = 'btn btn-success btn-sm d-block';
+        stopButton.innerHTML = '<i class="fas fa-check"></i> Durduruldu';
+        stopButton.disabled = true;
+        
+        // 10 saniye sonra normale dön ve interval'ı yeniden başlat
+        setTimeout(() => {
+            stopButton.className = 'btn btn-dark btn-sm d-block';
+            stopButton.innerHTML = '<i class="fas fa-stop"></i> Otomatik Durdur';
+            stopButton.disabled = false;
+            
+            // Countdown'u temiz bir şekilde yeniden başlat
+            if (!window.countdownInterval) {
+                window.countdownInterval = setInterval(updateFundingCountdown, 2000);
+                console.log('🔄 Countdown interval yeniden başlatıldı (2 saniye)');
+            }
+        }, 10000);
+    }
+    
+    showToast('🛑 Otomatik açılma durduruldu! 5 dakika boyunca açılma yapılmayacak.', 'warning');
+    console.log('🛑 Otomatik trading manuel olarak durduruldu');
+    
+    {% else %}
+    showToast('Bu özellik sadece demo modunda çalışır', 'warning');
+    {% endif %}
+}
+
+// Countdown'u başlat (sadece bir kez interval kur)
+if (!window.countdownInterval) {
+    updateFundingCountdown(); // İlk çağrı
+    window.countdownInterval = setInterval(updateFundingCountdown, 2000); // Her 2 saniye güncelle
+    console.log('✅ Countdown interval kuruldu (2 saniye)');
+}
+
+// Error Dashboard fonksiyonları
+function toggleErrorDashboard() {
+    updateErrorDashboard();
+    const modal = new bootstrap.Modal(document.getElementById('errorDashboardModal'));
+    modal.show();
+}
+
+function updateErrorDashboard() {
+    // Frontend durumu
+    const frontendStatus = window.errorMonitor?.getStatus() || {status: 'UNKNOWN'};
+    updateStatusDisplay('frontend', frontendStatus);
+    
+    // Backend durumu için API çağrısı
+    fetch('/api/health')
+        .then(response => response.json())
+        .then(data => {
+            updateStatusDisplay('backend', data);
+        })
+        .catch(error => {
+            updateStatusDisplay('backend', {status: 'ERROR', error: error.message});
+        });
+    
+    // Frontend hatalarını göster
+    if (window.errorMonitor) {
+        const errorReport = window.getErrorReport();
+        updateErrorTable(errorReport.errors);
+        updatePerformanceTable(errorReport.performance);
+    }
+    
+    // Backend hatalarını al
+    fetch('/api/errors')
+        .then(response => response.json())
+        .then(data => {
+            if (data.recent_errors) {
+                updateErrorTable([...window.errorMonitor?.errors || [], ...data.recent_errors]);
+            }
+        })
+        .catch(error => {
+            console.error('Backend error report alınamadı:', error);
+        });
+}
+
+function updateStatusDisplay(type, statusData) {
+    const statusElement = document.getElementById(`${type}-status`);
+    const detailsElement = document.getElementById(`${type}-details`);
+    
+    if (!statusElement || !detailsElement) return;
+    
+    // Status badge güncelle
+    statusElement.className = 'badge';
+    statusElement.textContent = statusData.status;
+    
+    switch(statusData.status) {
+        case 'HEALTHY':
+            statusElement.classList.add('bg-success');
+            break;
+        case 'WARNING':
+            statusElement.classList.add('bg-warning', 'text-dark');
+            break;
+        case 'CRITICAL':
+        case 'ERROR':
+            statusElement.classList.add('bg-danger');
+            break;
+        default:
+            statusElement.classList.add('bg-secondary');
+    }
+    
+    // Details güncelle
+    let details = [];
+    if (statusData.total_errors !== undefined) details.push(`Toplam Hata: ${statusData.total_errors}`);
+    if (statusData.recent_errors !== undefined) details.push(`Son 5dk: ${statusData.recent_errors}`);
+    if (statusData.api_failures !== undefined) details.push(`API Hata: ${statusData.api_failures}`);
+    if (statusData.performance_issues !== undefined) details.push(`Performans: ${statusData.performance_issues}`);
+    if (statusData.cpu_percent !== undefined) details.push(`CPU: ${statusData.cpu_percent.toFixed(1)}%`);
+    if (statusData.memory_percent !== undefined) details.push(`RAM: ${statusData.memory_percent.toFixed(1)}%`);
+    
+    detailsElement.textContent = details.join(' | ');
+}
+
+function updateErrorTable(errors) {
+    const tbody = document.getElementById('error-table-body');
+    if (!tbody) return;
+    
+    if (!errors || errors.length === 0) {
+        tbody.innerHTML = '<tr><td colspan="3" class="text-center text-muted">Hata bulunamadı</td></tr>';
+        return;
+    }
+    
+    tbody.innerHTML = errors.slice(-10).map(error => {
+        const time = new Date(error.timestamp).toLocaleTimeString('tr-TR');
+        return `
+            <tr>
+                <td class="small">${time}</td>
+                <td><span class="badge bg-danger">${error.type}</span></td>
+                <td class="small">${error.message}</td>
+            </tr>
+        `;
+    }).join('');
+}
+
+function updatePerformanceTable(issues) {
+    const tbody = document.getElementById('performance-table-body');
+    if (!tbody) return;
+    
+    if (!issues || issues.length === 0) {
+        tbody.innerHTML = '<tr><td colspan="3" class="text-center text-muted">Performans sorunu bulunamadı</td></tr>';
+        return;
+    }
+    
+    tbody.innerHTML = issues.slice(-5).map(issue => {
+        const time = new Date(issue.timestamp).toLocaleTimeString('tr-TR');
+        const duration = typeof issue.duration === 'number' ? 
+            `${issue.duration.toFixed(2)}ms` : `${issue.duration}`;
+        return `
+            <tr>
+                <td class="small">${time}</td>
+                <td class="small">${issue.operation}</td>
+                <td><span class="badge bg-warning text-dark">${duration}</span></td>
+            </tr>
+        `;
+    }).join('');
+}
+
+function clearAllErrors() {
+    // Frontend hatalarını temizle
+    if (window.errorMonitor) {
+        window.errorMonitor.errors = [];
+        window.errorMonitor.performanceIssues = [];
+        window.errorMonitor.apiFailures = 0;
+    }
+    
+    // Backend hatalarını temizle
+    fetch('/api/errors/clear', { method: 'POST' })
+        .then(response => response.json())
+        .then(data => {
+            showToast('✅ Tüm hatalar temizlendi', 'success');
+            updateErrorDashboard();
+        })
+        .catch(error => {
+            showToast('❌ Hata temizleme başarısız: ' + error.message, 'danger');
+        });
+}
+
+// Error status butonunu güncelle
+function updateErrorStatusButton() {
+    const button = document.getElementById('error-status-btn');
+    const statusText = document.getElementById('error-status-text');
+    
+    if (!button || !statusText) return;
+    
+    const frontendStatus = window.errorMonitor?.getStatus() || {status: 'UNKNOWN'};
+    
+    // Buton rengini güncelle
+    button.className = 'btn btn-sm d-block';
+    
+    switch(frontendStatus.status) {
+        case 'HEALTHY':
+            button.classList.add('btn-outline-success');
+            statusText.textContent = 'Sistem: Sağlıklı';
+            break;
+        case 'WARNING':
+            button.classList.add('btn-outline-warning');
+            statusText.textContent = 'Sistem: Uyarı';
+            break;
+        default:
+            button.classList.add('btn-outline-danger');
+            statusText.textContent = 'Sistem: Hata';
+    }
+}
+
+// Error status'u düzenli güncelle
+setInterval(updateErrorStatusButton, 5000);
+
+function submitQuickPosition() {
+    const formData = {
+        symbol: document.getElementById('modal-symbol').value,
+        side: document.getElementById('modal-side').value,
+        price: parseFloat(document.getElementById('modal-price').value),
+        amount: parseFloat(document.getElementById('modal-amount').value),
+        leverage: parseInt(document.getElementById('modal-leverage').value),
+        funding_rate: currentFundingRate
+    };
+    
+    fetch('/api/open_position', {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json',
+        },
+        body: JSON.stringify(formData)
+    })
+    .then(response => response.json())
+    .then(data => {
+        if (data.success) {
+            showToast(data.message, 'success');
+            
+            // Update balance display
+            const balanceElements = document.querySelectorAll('.stats-value');
+            if (balanceElements[0]) {
+                balanceElements[0].textContent = '$' + data.balance.toFixed(2);
+            }
+            
+            // Close modal
+            bootstrap.Modal.getInstance(document.getElementById('quickPositionModal')).hide();
+            
+            // Refresh page after 2 seconds
+            setTimeout(() => location.reload(), 2000);
+        } else {
+            showToast(data.error, 'danger');
+        }
+    })
+    .catch(error => {
+        showToast('İşlem hatası: ' + error.message, 'danger');
+    });
+}
+</script>
+{% endblock %}

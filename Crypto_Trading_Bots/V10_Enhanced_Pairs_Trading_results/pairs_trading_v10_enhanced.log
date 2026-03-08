@@ -1,0 +1,62 @@
+2025-05-31 13:51:54,263 - INFO - Simülasyon modu: API anahtarları kullanılmıyor.
+2025-05-31 13:51:54,263 - INFO - Simülasyon modu: API anahtarları olmadan borsa nesnesi oluşturuluyor.
+2025-05-31 13:51:56,192 - INFO - Simülasyon modu: Sanal bakiye kullanılıyor (10000 USDT).
+2025-05-31 13:51:56,192 - INFO - Toplam Bakiye: 10000.0 USDT
+2025-05-31 13:51:56,192 - INFO - Kullanılabilir Bakiye: 10000.0 USDT
+2025-05-31 13:51:56,541 - INFO - BTC/USDT:USDT-250627 verisi önbelleğe kaydedildi.
+2025-05-31 13:51:57,114 - INFO - ETH/USDT:USDT-250627 verisi önbelleğe kaydedildi.
+2025-05-31 13:51:57,670 - INFO - BTC/USDT:USDT-250926 verisi önbelleğe kaydedildi.
+2025-05-31 13:51:58,225 - INFO - ETH/USDT:USDT-250926 verisi önbelleğe kaydedildi.
+2025-05-31 13:51:58,794 - INFO - BTC/USD:BTC-250627 verisi önbelleğe kaydedildi.
+2025-05-31 13:51:59,357 - INFO - BTC/USD:BTC-250926 verisi önbelleğe kaydedildi.
+2025-05-31 13:51:59,928 - INFO - ETH/USD:ETH-250627 verisi önbelleğe kaydedildi.
+2025-05-31 13:52:00,492 - INFO - ETH/USD:ETH-250926 verisi önbelleğe kaydedildi.
+2025-05-31 13:52:01,048 - WARNING - ADA/USD:ADA-250627 için open sütununda aykırı değerler bulundu.
+2025-05-31 13:52:01,051 - WARNING - ADA/USD:ADA-250627 için high sütununda aykırı değerler bulundu.
+2025-05-31 13:52:01,052 - WARNING - ADA/USD:ADA-250627 için low sütununda aykırı değerler bulundu.
+2025-05-31 13:52:01,054 - WARNING - ADA/USD:ADA-250627 için close sütununda aykırı değerler bulundu.
+2025-05-31 13:52:01,063 - INFO - ADA/USD:ADA-250627 verisi önbelleğe kaydedildi.
+2025-05-31 13:52:01,616 - INFO - LINK/USD:LINK-250627 verisi önbelleğe kaydedildi.
+2025-05-31 13:52:02,173 - WARNING - BCH/USD:BCH-250627 için geçersiz fiyat veya hacim değerleri var.
+2025-05-31 13:52:02,178 - INFO - BCH/USD:BCH-250627 verisi önbelleğe kaydedildi.
+2025-05-31 13:52:02,749 - INFO - DOT/USD:DOT-250627 verisi önbelleğe kaydedildi.
+2025-05-31 13:52:03,304 - WARNING - XRP/USD:XRP-250627 için open sütununda aykırı değerler bulundu.
+2025-05-31 13:52:03,307 - WARNING - XRP/USD:XRP-250627 için high sütununda aykırı değerler bulundu.
+2025-05-31 13:52:03,308 - WARNING - XRP/USD:XRP-250627 için low sütununda aykırı değerler bulundu.
+2025-05-31 13:52:03,309 - WARNING - XRP/USD:XRP-250627 için close sütununda aykırı değerler bulundu.
+2025-05-31 13:52:03,318 - INFO - XRP/USD:XRP-250627 verisi önbelleğe kaydedildi.
+2025-05-31 13:52:03,888 - INFO - LTC/USD:LTC-250627 verisi önbelleğe kaydedildi.
+2025-05-31 13:52:04,451 - INFO - BNB/USD:BNB-250627 verisi önbelleğe kaydedildi.
+2025-05-31 13:52:05,010 - INFO - SOL/USD:SOL-250627 verisi önbelleğe kaydedildi.
+2025-05-31 13:52:05,577 - INFO - ADA/USD:ADA-250926 verisi önbelleğe kaydedildi.
+2025-05-31 13:52:06,133 - INFO - LINK/USD:LINK-250926 verisi önbelleğe kaydedildi.
+2025-05-31 13:52:06,679 - WARNING - BCH/USD:BCH-250926 için geçersiz fiyat veya hacim değerleri var.
+2025-05-31 13:52:06,685 - INFO - BCH/USD:BCH-250926 verisi önbelleğe kaydedildi.
+2025-05-31 13:52:07,249 - INFO - DOT/USD:DOT-250926 verisi önbelleğe kaydedildi.
+2025-05-31 13:52:07,805 - WARNING - XRP/USD:XRP-250926 için low sütununda aykırı değerler bulundu.
+2025-05-31 13:52:07,813 - INFO - XRP/USD:XRP-250926 verisi önbelleğe kaydedildi.
+2025-05-31 13:52:08,376 - INFO - LTC/USD:LTC-250926 verisi önbelleğe kaydedildi.
+2025-05-31 13:52:08,930 - WARNING - BNB/USD:BNB-250926 için high sütununda aykırı değerler bulundu.
+2025-05-31 13:52:08,938 - INFO - BNB/USD:BNB-250926 verisi önbelleğe kaydedildi.
+2025-05-31 13:52:09,500 - INFO - SOL/USD:SOL-250926 verisi önbelleğe kaydedildi.
+2025-05-31 13:52:09,502 - INFO - Simülasyon modu: Sanal açık pozisyonlar V10_Enhanced_Pairs_Trading_results\open_pairs.json dosyasından okunuyor.
+2025-05-31 13:52:09,503 - INFO - Simülasyon modu: Sanal açık pozisyonlar V10_Enhanced_Pairs_Trading_results\open_pairs.json dosyasından okunuyor.
+2025-05-31 13:52:15,069 - INFO - Simülasyon modu: Sanal bakiye kullanılıyor (10000 USDT).
+2025-05-31 13:52:18,151 - INFO - HTTP Request: POST https://api.telegram.org/bot7714520726:AAGGGyZmHQw1rEyss5Lw2hfzD7ILga1Sza0/sendMessage "HTTP/1.1 200 OK"
+2025-05-31 13:52:18,152 - INFO - Telegram bildirimi gönderildi: 💰 Bakiye Özeti
+Toplam Bakiye: 10000.00 USDT
+Kullanılabilir: 10000.00 USDT
+Açık İşlemler: 0
+2025-05-31 14:41:59,714 - INFO - Simülasyon modu: API anahtarları kullanılmıyor.
+2025-05-31 14:41:59,714 - INFO - Simülasyon modu: API anahtarları olmadan borsa nesnesi oluşturuluyor.
+2025-05-31 14:42:03,178 - INFO - Simülasyon modu: Sanal bakiye kullanılıyor (10000 USDT).
+2025-05-31 14:42:03,178 - INFO - Toplam Bakiye: 10000.0 USDT
+2025-05-31 14:42:03,178 - INFO - Kullanılabilir Bakiye: 10000.0 USDT
+2025-05-31 14:42:03,568 - INFO - Simülasyon modu: Sanal açık pozisyonlar V10_Enhanced_Pairs_Trading_results\open_pairs.json dosyasından okunuyor.
+2025-05-31 14:42:03,568 - INFO - Simülasyon modu: Sanal açık pozisyonlar V10_Enhanced_Pairs_Trading_results\open_pairs.json dosyasından okunuyor.
+2025-05-31 14:42:09,564 - INFO - Simülasyon modu: Sanal bakiye kullanılıyor (10000 USDT).
+2025-05-31 14:42:11,724 - INFO - HTTP Request: POST https://api.telegram.org/bot7714520726:AAGGGyZmHQw1rEyss5Lw2hfzD7ILga1Sza0/sendMessage "HTTP/1.1 200 OK"
+2025-05-31 14:42:11,725 - INFO - Telegram bildirimi gönderildi: 💰 Bakiye Özeti
+Toplam Bakiye: 10000.00 USDT
+Kullanılabilir: 10000.00 USDT
+Açık İşlemler: 0

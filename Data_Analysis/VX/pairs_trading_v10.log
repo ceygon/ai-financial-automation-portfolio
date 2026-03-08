@@ -1,0 +1,253 @@
+2025-05-26 23:09:01,396 - ERROR - API anahtarları okunamadı: [Errno 2] No such file or directory: 'api_keys.txt'
+2025-05-26 23:09:01,396 - ERROR - API anahtarları bulunamadı!
+2025-05-26 23:09:51,966 - ERROR - API anahtarları okunamadı: [Errno 2] No such file or directory: 'api_keys.txt'
+2025-05-26 23:09:51,968 - ERROR - API anahtarları bulunamadı!
+2025-05-26 23:10:22,932 - ERROR - API anahtarları okunamadı: [Errno 2] No such file or directory: 'api_keys.txt'
+2025-05-26 23:10:22,932 - ERROR - API anahtarları bulunamadı!
+2025-05-26 23:11:36,160 - ERROR - API anahtarları okunamadı: [Errno 2] No such file or directory: 'api_keys.txt'
+2025-05-26 23:11:36,162 - ERROR - API anahtarları bulunamadı!
+2025-05-31 13:40:31,570 - INFO - Simülasyon modu: API anahtarları kullanılmıyor.
+2025-05-31 13:40:31,571 - ERROR - API anahtarları bulunamadı!
+2025-05-31 13:43:36,674 - INFO - Simülasyon modu: API anahtarları kullanılmıyor.
+2025-05-31 13:43:36,675 - INFO - Simülasyon modu: API anahtarları olmadan borsa nesnesi oluşturuluyor.
+2025-05-31 13:43:38,208 - INFO - Simülasyon modu: Sanal bakiye kullanılıyor (10000 USDT).
+2025-05-31 13:43:38,208 - INFO - Toplam Bakiye: 10000.0 USDT
+2025-05-31 13:43:38,209 - INFO - Kullanılabilir Bakiye: 10000.0 USDT
+2025-05-31 13:43:38,576 - ERROR - BTC/USDT:USDT-250627 için veri çekilemedi: Cannot save file into a non-existent directory: 'VX\cache\BTC'
+2025-05-31 13:43:39,144 - ERROR - ETH/USDT:USDT-250627 için veri çekilemedi: Cannot save file into a non-existent directory: 'VX\cache\ETH'
+2025-05-31 13:43:39,704 - ERROR - BTC/USDT:USDT-250926 için veri çekilemedi: Cannot save file into a non-existent directory: 'VX\cache\BTC'
+2025-05-31 13:43:40,272 - ERROR - ETH/USDT:USDT-250926 için veri çekilemedi: Cannot save file into a non-existent directory: 'VX\cache\ETH'
+2025-05-31 13:43:40,815 - ERROR - BTC/USD:BTC-250627 için veri çekilemedi: Cannot save file into a non-existent directory: 'VX\cache\BTC'
+2025-05-31 13:43:41,351 - ERROR - BTC/USD:BTC-250926 için veri çekilemedi: Cannot save file into a non-existent directory: 'VX\cache\BTC'
+2025-05-31 13:43:41,901 - ERROR - ETH/USD:ETH-250627 için veri çekilemedi: Cannot save file into a non-existent directory: 'VX\cache\ETH'
+2025-05-31 13:43:42,432 - ERROR - ETH/USD:ETH-250926 için veri çekilemedi: Cannot save file into a non-existent directory: 'VX\cache\ETH'
+2025-05-31 13:43:42,981 - ERROR - ADA/USD:ADA-250627 için veri çekilemedi: Cannot save file into a non-existent directory: 'VX\cache\ADA'
+2025-05-31 13:43:43,518 - ERROR - LINK/USD:LINK-250627 için veri çekilemedi: Cannot save file into a non-existent directory: 'VX\cache\LINK'
+2025-05-31 13:43:44,056 - ERROR - BCH/USD:BCH-250627 için veri çekilemedi: Cannot save file into a non-existent directory: 'VX\cache\BCH'
+2025-05-31 13:43:44,605 - ERROR - DOT/USD:DOT-250627 için veri çekilemedi: Cannot save file into a non-existent directory: 'VX\cache\DOT'
+2025-05-31 13:43:45,158 - ERROR - XRP/USD:XRP-250627 için veri çekilemedi: Cannot save file into a non-existent directory: 'VX\cache\XRP'
+2025-05-31 13:43:45,690 - ERROR - LTC/USD:LTC-250627 için veri çekilemedi: Cannot save file into a non-existent directory: 'VX\cache\LTC'
+2025-05-31 13:43:46,241 - ERROR - BNB/USD:BNB-250627 için veri çekilemedi: Cannot save file into a non-existent directory: 'VX\cache\BNB'
+2025-05-31 13:43:46,778 - ERROR - SOL/USD:SOL-250627 için veri çekilemedi: Cannot save file into a non-existent directory: 'VX\cache\SOL'
+2025-05-31 13:43:47,315 - ERROR - ADA/USD:ADA-250926 için veri çekilemedi: Cannot save file into a non-existent directory: 'VX\cache\ADA'
+2025-05-31 13:43:47,864 - ERROR - LINK/USD:LINK-250926 için veri çekilemedi: Cannot save file into a non-existent directory: 'VX\cache\LINK'
+2025-05-31 13:43:48,402 - ERROR - BCH/USD:BCH-250926 için veri çekilemedi: Cannot save file into a non-existent directory: 'VX\cache\BCH'
+2025-05-31 13:43:48,939 - ERROR - DOT/USD:DOT-250926 için veri çekilemedi: Cannot save file into a non-existent directory: 'VX\cache\DOT'
+2025-05-31 13:43:49,491 - ERROR - XRP/USD:XRP-250926 için veri çekilemedi: Cannot save file into a non-existent directory: 'VX\cache\XRP'
+2025-05-31 13:43:50,026 - ERROR - LTC/USD:LTC-250926 için veri çekilemedi: Cannot save file into a non-existent directory: 'VX\cache\LTC'
+2025-05-31 13:43:50,566 - ERROR - BNB/USD:BNB-250926 için veri çekilemedi: Cannot save file into a non-existent directory: 'VX\cache\BNB'
+2025-05-31 13:43:51,113 - ERROR - SOL/USD:SOL-250926 için veri çekilemedi: Cannot save file into a non-existent directory: 'VX\cache\SOL'
+2025-05-31 13:43:51,115 - ERROR - Fiyat verileri alınamadı!
+2025-05-31 13:45:27,017 - INFO - Simülasyon modu: API anahtarları kullanılmıyor.
+2025-05-31 13:45:27,018 - INFO - Simülasyon modu: API anahtarları olmadan borsa nesnesi oluşturuluyor.
+2025-05-31 13:45:29,055 - INFO - Simülasyon modu: Sanal bakiye kullanılıyor (10000 USDT).
+2025-05-31 13:45:29,055 - INFO - Toplam Bakiye: 10000.0 USDT
+2025-05-31 13:45:29,055 - INFO - Kullanılabilir Bakiye: 10000.0 USDT
+2025-05-31 13:45:29,437 - INFO - BTC/USDT:USDT-250627 verisi önbelleğe kaydedildi.
+2025-05-31 13:45:29,996 - INFO - ETH/USDT:USDT-250627 verisi önbelleğe kaydedildi.
+2025-05-31 13:45:30,563 - INFO - BTC/USDT:USDT-250926 verisi önbelleğe kaydedildi.
+2025-05-31 13:45:31,146 - INFO - ETH/USDT:USDT-250926 verisi önbelleğe kaydedildi.
+2025-05-31 13:45:31,688 - INFO - BTC/USD:BTC-250627 verisi önbelleğe kaydedildi.
+2025-05-31 13:45:32,234 - INFO - BTC/USD:BTC-250926 verisi önbelleğe kaydedildi.
+2025-05-31 13:45:32,797 - INFO - ETH/USD:ETH-250627 verisi önbelleğe kaydedildi.
+2025-05-31 13:45:33,344 - INFO - ETH/USD:ETH-250926 verisi önbelleğe kaydedildi.
+2025-05-31 13:45:33,895 - INFO - ADA/USD:ADA-250627 verisi önbelleğe kaydedildi.
+2025-05-31 13:45:34,456 - INFO - LINK/USD:LINK-250627 verisi önbelleğe kaydedildi.
+2025-05-31 13:45:34,996 - INFO - BCH/USD:BCH-250627 verisi önbelleğe kaydedildi.
+2025-05-31 13:45:35,563 - INFO - DOT/USD:DOT-250627 verisi önbelleğe kaydedildi.
+2025-05-31 13:45:36,120 - INFO - XRP/USD:XRP-250627 verisi önbelleğe kaydedildi.
+2025-05-31 13:45:36,667 - INFO - LTC/USD:LTC-250627 verisi önbelleğe kaydedildi.
+2025-05-31 13:45:37,229 - INFO - BNB/USD:BNB-250627 verisi önbelleğe kaydedildi.
+2025-05-31 13:45:37,779 - INFO - SOL/USD:SOL-250627 verisi önbelleğe kaydedildi.
+2025-05-31 13:45:38,329 - INFO - ADA/USD:ADA-250926 verisi önbelleğe kaydedildi.
+2025-05-31 13:45:38,873 - INFO - LINK/USD:LINK-250926 verisi önbelleğe kaydedildi.
+2025-05-31 13:45:39,435 - INFO - BCH/USD:BCH-250926 verisi önbelleğe kaydedildi.
+2025-05-31 13:45:39,983 - INFO - DOT/USD:DOT-250926 verisi önbelleğe kaydedildi.
+2025-05-31 13:45:40,529 - INFO - XRP/USD:XRP-250926 verisi önbelleğe kaydedildi.
+2025-05-31 13:45:41,114 - INFO - LTC/USD:LTC-250926 verisi önbelleğe kaydedildi.
+2025-05-31 13:45:41,679 - INFO - BNB/USD:BNB-250926 verisi önbelleğe kaydedildi.
+2025-05-31 13:45:42,230 - INFO - SOL/USD:SOL-250926 verisi önbelleğe kaydedildi.
+2025-05-31 13:45:42,231 - INFO - Simülasyon modu: Sanal açık pozisyonlar VX/results\open_pairs.json dosyasından okunuyor.
+2025-05-31 13:45:42,231 - INFO - Simülasyon modu: Sanal açık pozisyonlar VX/results\open_pairs.json dosyasından okunuyor.
+2025-05-31 13:45:42,242 - ERROR - Çift analizi yapılamadı (BTC/USDT:USDT-250627-BTC/USDT:USDT-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,243 - ERROR - Çift analizi yapılamadı (BTC/USDT:USDT-250627-ETH/USDT:USDT-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,249 - ERROR - Çift analizi yapılamadı (BTC/USDT:USDT-250627-BTC/USD:BTC-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,253 - ERROR - Çift analizi yapılamadı (BTC/USDT:USDT-250627-ETH/USD:ETH-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,284 - ERROR - Çift analizi yapılamadı (BTC/USDT:USDT-250627-ADA/USD:ADA-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,285 - ERROR - Çift analizi yapılamadı (BTC/USDT:USDT-250627-LINK/USD:LINK-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,285 - ERROR - Çift analizi yapılamadı (BTC/USDT:USDT-250627-BCH/USD:BCH-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,285 - ERROR - Çift analizi yapılamadı (BTC/USDT:USDT-250627-DOT/USD:DOT-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,286 - ERROR - Çift analizi yapılamadı (BTC/USDT:USDT-250627-XRP/USD:XRP-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,286 - ERROR - Çift analizi yapılamadı (BTC/USDT:USDT-250627-LTC/USD:LTC-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,287 - ERROR - Çift analizi yapılamadı (BTC/USDT:USDT-250627-BNB/USD:BNB-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,287 - ERROR - Çift analizi yapılamadı (BTC/USDT:USDT-250627-SOL/USD:SOL-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,288 - ERROR - Çift analizi yapılamadı (ETH/USDT:USDT-250627-BTC/USDT:USDT-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,288 - ERROR - Çift analizi yapılamadı (ETH/USDT:USDT-250627-ETH/USDT:USDT-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,295 - ERROR - Çift analizi yapılamadı (ETH/USDT:USDT-250627-BTC/USD:BTC-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,300 - ERROR - Çift analizi yapılamadı (ETH/USDT:USDT-250627-ETH/USD:ETH-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,331 - ERROR - Çift analizi yapılamadı (ETH/USDT:USDT-250627-ADA/USD:ADA-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,332 - ERROR - Çift analizi yapılamadı (ETH/USDT:USDT-250627-LINK/USD:LINK-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,332 - ERROR - Çift analizi yapılamadı (ETH/USDT:USDT-250627-BCH/USD:BCH-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,333 - ERROR - Çift analizi yapılamadı (ETH/USDT:USDT-250627-DOT/USD:DOT-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,333 - ERROR - Çift analizi yapılamadı (ETH/USDT:USDT-250627-XRP/USD:XRP-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,334 - ERROR - Çift analizi yapılamadı (ETH/USDT:USDT-250627-LTC/USD:LTC-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,334 - ERROR - Çift analizi yapılamadı (ETH/USDT:USDT-250627-BNB/USD:BNB-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,334 - ERROR - Çift analizi yapılamadı (ETH/USDT:USDT-250627-SOL/USD:SOL-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,340 - ERROR - Çift analizi yapılamadı (BTC/USDT:USDT-250926-BTC/USD:BTC-250627): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,344 - ERROR - Çift analizi yapılamadı (BTC/USDT:USDT-250926-ETH/USD:ETH-250627): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,349 - ERROR - Çift analizi yapılamadı (BTC/USDT:USDT-250926-ADA/USD:ADA-250627): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,350 - ERROR - Çift analizi yapılamadı (BTC/USDT:USDT-250926-LINK/USD:LINK-250627): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,350 - ERROR - Çift analizi yapılamadı (BTC/USDT:USDT-250926-BCH/USD:BCH-250627): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,351 - ERROR - Çift analizi yapılamadı (BTC/USDT:USDT-250926-DOT/USD:DOT-250627): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,351 - ERROR - Çift analizi yapılamadı (BTC/USDT:USDT-250926-XRP/USD:XRP-250627): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,351 - ERROR - Çift analizi yapılamadı (BTC/USDT:USDT-250926-LTC/USD:LTC-250627): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,352 - ERROR - Çift analizi yapılamadı (BTC/USDT:USDT-250926-BNB/USD:BNB-250627): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,352 - ERROR - Çift analizi yapılamadı (BTC/USDT:USDT-250926-SOL/USD:SOL-250627): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,380 - ERROR - Çift analizi yapılamadı (ETH/USDT:USDT-250926-BTC/USD:BTC-250627): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,385 - ERROR - Çift analizi yapılamadı (ETH/USDT:USDT-250926-ETH/USD:ETH-250627): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,389 - ERROR - Çift analizi yapılamadı (ETH/USDT:USDT-250926-ADA/USD:ADA-250627): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,389 - ERROR - Çift analizi yapılamadı (ETH/USDT:USDT-250926-LINK/USD:LINK-250627): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,389 - ERROR - Çift analizi yapılamadı (ETH/USDT:USDT-250926-BCH/USD:BCH-250627): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,390 - ERROR - Çift analizi yapılamadı (ETH/USDT:USDT-250926-DOT/USD:DOT-250627): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,390 - ERROR - Çift analizi yapılamadı (ETH/USDT:USDT-250926-XRP/USD:XRP-250627): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,390 - ERROR - Çift analizi yapılamadı (ETH/USDT:USDT-250926-LTC/USD:LTC-250627): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,391 - ERROR - Çift analizi yapılamadı (ETH/USDT:USDT-250926-BNB/USD:BNB-250627): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,391 - ERROR - Çift analizi yapılamadı (ETH/USDT:USDT-250926-SOL/USD:SOL-250627): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,416 - ERROR - Çift analizi yapılamadı (BTC/USD:BTC-250627-BTC/USD:BTC-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,420 - ERROR - Çift analizi yapılamadı (BTC/USD:BTC-250627-ETH/USD:ETH-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,445 - ERROR - Çift analizi yapılamadı (BTC/USD:BTC-250627-ADA/USD:ADA-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,445 - ERROR - Çift analizi yapılamadı (BTC/USD:BTC-250627-LINK/USD:LINK-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,446 - ERROR - Çift analizi yapılamadı (BTC/USD:BTC-250627-BCH/USD:BCH-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,446 - ERROR - Çift analizi yapılamadı (BTC/USD:BTC-250627-DOT/USD:DOT-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,447 - ERROR - Çift analizi yapılamadı (BTC/USD:BTC-250627-XRP/USD:XRP-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,447 - ERROR - Çift analizi yapılamadı (BTC/USD:BTC-250627-LTC/USD:LTC-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,447 - ERROR - Çift analizi yapılamadı (BTC/USD:BTC-250627-BNB/USD:BNB-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,448 - ERROR - Çift analizi yapılamadı (BTC/USD:BTC-250627-SOL/USD:SOL-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,448 - ERROR - Çift analizi yapılamadı (BTC/USD:BTC-250926-ETH/USD:ETH-250627): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,453 - ERROR - Çift analizi yapılamadı (BTC/USD:BTC-250926-ADA/USD:ADA-250627): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,453 - ERROR - Çift analizi yapılamadı (BTC/USD:BTC-250926-LINK/USD:LINK-250627): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,453 - ERROR - Çift analizi yapılamadı (BTC/USD:BTC-250926-BCH/USD:BCH-250627): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,454 - ERROR - Çift analizi yapılamadı (BTC/USD:BTC-250926-DOT/USD:DOT-250627): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,454 - ERROR - Çift analizi yapılamadı (BTC/USD:BTC-250926-XRP/USD:XRP-250627): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,454 - ERROR - Çift analizi yapılamadı (BTC/USD:BTC-250926-LTC/USD:LTC-250627): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,455 - ERROR - Çift analizi yapılamadı (BTC/USD:BTC-250926-BNB/USD:BNB-250627): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,455 - ERROR - Çift analizi yapılamadı (BTC/USD:BTC-250926-SOL/USD:SOL-250627): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,482 - ERROR - Çift analizi yapılamadı (ETH/USD:ETH-250627-ETH/USD:ETH-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,510 - ERROR - Çift analizi yapılamadı (ETH/USD:ETH-250627-ADA/USD:ADA-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,510 - ERROR - Çift analizi yapılamadı (ETH/USD:ETH-250627-LINK/USD:LINK-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,511 - ERROR - Çift analizi yapılamadı (ETH/USD:ETH-250627-BCH/USD:BCH-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,511 - ERROR - Çift analizi yapılamadı (ETH/USD:ETH-250627-DOT/USD:DOT-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,512 - ERROR - Çift analizi yapılamadı (ETH/USD:ETH-250627-XRP/USD:XRP-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,512 - ERROR - Çift analizi yapılamadı (ETH/USD:ETH-250627-LTC/USD:LTC-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,513 - ERROR - Çift analizi yapılamadı (ETH/USD:ETH-250627-BNB/USD:BNB-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,514 - ERROR - Çift analizi yapılamadı (ETH/USD:ETH-250627-SOL/USD:SOL-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,514 - ERROR - Çift analizi yapılamadı (ETH/USD:ETH-250926-ADA/USD:ADA-250627): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,514 - ERROR - Çift analizi yapılamadı (ETH/USD:ETH-250926-LINK/USD:LINK-250627): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,515 - ERROR - Çift analizi yapılamadı (ETH/USD:ETH-250926-BCH/USD:BCH-250627): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,515 - ERROR - Çift analizi yapılamadı (ETH/USD:ETH-250926-DOT/USD:DOT-250627): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,515 - ERROR - Çift analizi yapılamadı (ETH/USD:ETH-250926-XRP/USD:XRP-250627): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,515 - ERROR - Çift analizi yapılamadı (ETH/USD:ETH-250926-LTC/USD:LTC-250627): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,516 - ERROR - Çift analizi yapılamadı (ETH/USD:ETH-250926-BNB/USD:BNB-250627): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,516 - ERROR - Çift analizi yapılamadı (ETH/USD:ETH-250926-SOL/USD:SOL-250627): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,578 - ERROR - Çift analizi yapılamadı (ADA/USD:ADA-250627-ADA/USD:ADA-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,578 - ERROR - Çift analizi yapılamadı (ADA/USD:ADA-250627-LINK/USD:LINK-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,579 - ERROR - Çift analizi yapılamadı (ADA/USD:ADA-250627-BCH/USD:BCH-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,579 - ERROR - Çift analizi yapılamadı (ADA/USD:ADA-250627-DOT/USD:DOT-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,579 - ERROR - Çift analizi yapılamadı (ADA/USD:ADA-250627-XRP/USD:XRP-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,580 - ERROR - Çift analizi yapılamadı (ADA/USD:ADA-250627-LTC/USD:LTC-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,580 - ERROR - Çift analizi yapılamadı (ADA/USD:ADA-250627-BNB/USD:BNB-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,580 - ERROR - Çift analizi yapılamadı (ADA/USD:ADA-250627-SOL/USD:SOL-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,607 - ERROR - Çift analizi yapılamadı (LINK/USD:LINK-250627-ADA/USD:ADA-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,607 - ERROR - Çift analizi yapılamadı (LINK/USD:LINK-250627-LINK/USD:LINK-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,607 - ERROR - Çift analizi yapılamadı (LINK/USD:LINK-250627-BCH/USD:BCH-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,608 - ERROR - Çift analizi yapılamadı (LINK/USD:LINK-250627-DOT/USD:DOT-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,608 - ERROR - Çift analizi yapılamadı (LINK/USD:LINK-250627-XRP/USD:XRP-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,608 - ERROR - Çift analizi yapılamadı (LINK/USD:LINK-250627-LTC/USD:LTC-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,609 - ERROR - Çift analizi yapılamadı (LINK/USD:LINK-250627-BNB/USD:BNB-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,609 - ERROR - Çift analizi yapılamadı (LINK/USD:LINK-250627-SOL/USD:SOL-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,630 - ERROR - Çift analizi yapılamadı (BCH/USD:BCH-250627-ADA/USD:ADA-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,631 - ERROR - Çift analizi yapılamadı (BCH/USD:BCH-250627-LINK/USD:LINK-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,631 - ERROR - Çift analizi yapılamadı (BCH/USD:BCH-250627-BCH/USD:BCH-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,632 - ERROR - Çift analizi yapılamadı (BCH/USD:BCH-250627-DOT/USD:DOT-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,632 - ERROR - Çift analizi yapılamadı (BCH/USD:BCH-250627-XRP/USD:XRP-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,632 - ERROR - Çift analizi yapılamadı (BCH/USD:BCH-250627-LTC/USD:LTC-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,633 - ERROR - Çift analizi yapılamadı (BCH/USD:BCH-250627-BNB/USD:BNB-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,633 - ERROR - Çift analizi yapılamadı (BCH/USD:BCH-250627-SOL/USD:SOL-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,649 - ERROR - Çift analizi yapılamadı (DOT/USD:DOT-250627-ADA/USD:ADA-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,650 - ERROR - Çift analizi yapılamadı (DOT/USD:DOT-250627-LINK/USD:LINK-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,650 - ERROR - Çift analizi yapılamadı (DOT/USD:DOT-250627-BCH/USD:BCH-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,651 - ERROR - Çift analizi yapılamadı (DOT/USD:DOT-250627-DOT/USD:DOT-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,651 - ERROR - Çift analizi yapılamadı (DOT/USD:DOT-250627-XRP/USD:XRP-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,651 - ERROR - Çift analizi yapılamadı (DOT/USD:DOT-250627-LTC/USD:LTC-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,652 - ERROR - Çift analizi yapılamadı (DOT/USD:DOT-250627-BNB/USD:BNB-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,652 - ERROR - Çift analizi yapılamadı (DOT/USD:DOT-250627-SOL/USD:SOL-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,664 - ERROR - Çift analizi yapılamadı (XRP/USD:XRP-250627-ADA/USD:ADA-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,664 - ERROR - Çift analizi yapılamadı (XRP/USD:XRP-250627-LINK/USD:LINK-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,665 - ERROR - Çift analizi yapılamadı (XRP/USD:XRP-250627-BCH/USD:BCH-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,666 - ERROR - Çift analizi yapılamadı (XRP/USD:XRP-250627-DOT/USD:DOT-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,666 - ERROR - Çift analizi yapılamadı (XRP/USD:XRP-250627-XRP/USD:XRP-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,667 - ERROR - Çift analizi yapılamadı (XRP/USD:XRP-250627-LTC/USD:LTC-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,667 - ERROR - Çift analizi yapılamadı (XRP/USD:XRP-250627-BNB/USD:BNB-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,668 - ERROR - Çift analizi yapılamadı (XRP/USD:XRP-250627-SOL/USD:SOL-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,681 - ERROR - Çift analizi yapılamadı (LTC/USD:LTC-250627-ADA/USD:ADA-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,681 - ERROR - Çift analizi yapılamadı (LTC/USD:LTC-250627-LINK/USD:LINK-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,682 - ERROR - Çift analizi yapılamadı (LTC/USD:LTC-250627-BCH/USD:BCH-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,682 - ERROR - Çift analizi yapılamadı (LTC/USD:LTC-250627-DOT/USD:DOT-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,683 - ERROR - Çift analizi yapılamadı (LTC/USD:LTC-250627-XRP/USD:XRP-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,683 - ERROR - Çift analizi yapılamadı (LTC/USD:LTC-250627-LTC/USD:LTC-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,683 - ERROR - Çift analizi yapılamadı (LTC/USD:LTC-250627-BNB/USD:BNB-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,684 - ERROR - Çift analizi yapılamadı (LTC/USD:LTC-250627-SOL/USD:SOL-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,688 - ERROR - Çift analizi yapılamadı (BNB/USD:BNB-250627-ADA/USD:ADA-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,689 - ERROR - Çift analizi yapılamadı (BNB/USD:BNB-250627-LINK/USD:LINK-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,689 - ERROR - Çift analizi yapılamadı (BNB/USD:BNB-250627-BCH/USD:BCH-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,690 - ERROR - Çift analizi yapılamadı (BNB/USD:BNB-250627-DOT/USD:DOT-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,690 - ERROR - Çift analizi yapılamadı (BNB/USD:BNB-250627-XRP/USD:XRP-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,691 - ERROR - Çift analizi yapılamadı (BNB/USD:BNB-250627-LTC/USD:LTC-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,691 - ERROR - Çift analizi yapılamadı (BNB/USD:BNB-250627-BNB/USD:BNB-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,691 - ERROR - Çift analizi yapılamadı (BNB/USD:BNB-250627-SOL/USD:SOL-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,692 - ERROR - Çift analizi yapılamadı (SOL/USD:SOL-250627-ADA/USD:ADA-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,692 - ERROR - Çift analizi yapılamadı (SOL/USD:SOL-250627-LINK/USD:LINK-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,692 - ERROR - Çift analizi yapılamadı (SOL/USD:SOL-250627-BCH/USD:BCH-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,693 - ERROR - Çift analizi yapılamadı (SOL/USD:SOL-250627-DOT/USD:DOT-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,693 - ERROR - Çift analizi yapılamadı (SOL/USD:SOL-250627-XRP/USD:XRP-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,694 - ERROR - Çift analizi yapılamadı (SOL/USD:SOL-250627-LTC/USD:LTC-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,694 - ERROR - Çift analizi yapılamadı (SOL/USD:SOL-250627-BNB/USD:BNB-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,694 - ERROR - Çift analizi yapılamadı (SOL/USD:SOL-250627-SOL/USD:SOL-250926): `x` and `y` must have the same length along `axis`.
+2025-05-31 13:45:42,797 - INFO - Simülasyon modu: Sanal bakiye kullanılıyor (10000 USDT).
+2025-05-31 13:45:45,261 - INFO - HTTP Request: POST https://api.telegram.org/bot7714520726:AAGGGyZmHQw1rEyss5Lw2hfzD7ILga1Sza0/sendMessage "HTTP/1.1 200 OK"
+2025-05-31 13:45:45,264 - INFO - Telegram bildirimi gönderildi: 💰 Bakiye Özeti
+Toplam Bakiye: 10000.00 USDT
+Kullanılabilir: 10000.00 USDT
+Açık İşlemler: 0
+2025-05-31 13:47:21,038 - INFO - Simülasyon modu: API anahtarları kullanılmıyor.
+2025-05-31 13:47:21,039 - INFO - Simülasyon modu: API anahtarları olmadan borsa nesnesi oluşturuluyor.
+2025-05-31 13:47:22,695 - INFO - Simülasyon modu: Sanal bakiye kullanılıyor (10000 USDT).
+2025-05-31 13:47:22,695 - INFO - Toplam Bakiye: 10000.0 USDT
+2025-05-31 13:47:22,695 - INFO - Kullanılabilir Bakiye: 10000.0 USDT
+2025-05-31 13:47:22,772 - INFO - Simülasyon modu: Sanal açık pozisyonlar VX/results\open_pairs.json dosyasından okunuyor.
+2025-05-31 13:47:22,772 - INFO - Simülasyon modu: Sanal açık pozisyonlar VX/results\open_pairs.json dosyasından okunuyor.
+2025-05-31 13:47:23,730 - INFO - Simülasyon modu: Sanal bakiye kullanılıyor (10000 USDT).
+2025-05-31 13:47:24,854 - INFO - HTTP Request: POST https://api.telegram.org/bot7714520726:AAGGGyZmHQw1rEyss5Lw2hfzD7ILga1Sza0/sendMessage "HTTP/1.1 200 OK"
+2025-05-31 13:47:24,855 - INFO - Telegram bildirimi gönderildi: 💰 Bakiye Özeti
+Toplam Bakiye: 10000.00 USDT
+Kullanılabilir: 10000.00 USDT
+Açık İşlemler: 0
+2025-05-31 13:49:32,215 - INFO - Simülasyon modu: API anahtarları kullanılmıyor.
+2025-05-31 13:49:32,216 - INFO - Simülasyon modu: API anahtarları olmadan borsa nesnesi oluşturuluyor.
+2025-05-31 13:49:38,239 - INFO - Simülasyon modu: Sanal bakiye kullanılıyor (10000 USDT).
+2025-05-31 13:49:38,239 - INFO - Toplam Bakiye: 10000.0 USDT
+2025-05-31 13:49:38,240 - INFO - Kullanılabilir Bakiye: 10000.0 USDT
+2025-05-31 13:49:38,292 - WARNING - BCH/USD:BCH-250627 için önbellekteki veri yetersiz veya hatalı, yeni veri çekiliyor.
+2025-05-31 13:49:38,651 - WARNING - BCH/USD:BCH-250627 için geçersiz fiyat veya hacim değerleri var.
+2025-05-31 13:49:38,660 - INFO - BCH/USD:BCH-250627 verisi önbelleğe kaydedildi.
+2025-05-31 13:49:38,702 - WARNING - BCH/USD:BCH-250926 için önbellekteki veri yetersiz veya hatalı, yeni veri çekiliyor.
+2025-05-31 13:49:39,260 - WARNING - BCH/USD:BCH-250926 için geçersiz fiyat veya hacim değerleri var.
+2025-05-31 13:49:39,269 - INFO - BCH/USD:BCH-250926 verisi önbelleğe kaydedildi.
+2025-05-31 13:49:39,299 - INFO - Simülasyon modu: Sanal açık pozisyonlar VX/results\open_pairs.json dosyasından okunuyor.
+2025-05-31 13:49:39,299 - INFO - Simülasyon modu: Sanal açık pozisyonlar VX/results\open_pairs.json dosyasından okunuyor.
+2025-05-31 13:49:40,014 - INFO - Simülasyon modu: Sanal bakiye kullanılıyor (10000 USDT).
+2025-05-31 13:49:41,174 - INFO - HTTP Request: POST https://api.telegram.org/bot7714520726:AAGGGyZmHQw1rEyss5Lw2hfzD7ILga1Sza0/sendMessage "HTTP/1.1 200 OK"
+2025-05-31 13:49:41,175 - INFO - Telegram bildirimi gönderildi: 💰 Bakiye Özeti
+Toplam Bakiye: 10000.00 USDT
+Kullanılabilir: 10000.00 USDT
+Açık İşlemler: 0

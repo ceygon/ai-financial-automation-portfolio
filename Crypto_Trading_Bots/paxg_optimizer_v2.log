@@ -1,0 +1,207 @@
+2025-06-19 23:05:50,945 - INFO - == 1 YILLIK PERİYOT (PAXG) İÇİN ANALİZ BAŞLIYOR ==
+2025-06-19 23:05:51,620 - INFO - PAXGUSDT için 365 günlük veri indirildi ve v2 optimize önbelleğe kaydedildi
+2025-06-19 23:05:51,621 - INFO - [BAŞLANGIÇ] PAXG için v2.3 Dip+Momentum Alım DCA strateji analizi başlatılıyor (1 yıllık veri)...
+2025-06-19 23:05:51,621 - INFO - [BİLGİ] PAXGUSDT için geçmiş veriler indiriliyor...
+2025-06-19 23:05:51,622 - INFO - PAXGUSDT için v2 optimize edilmiş önbellekten veri yüklendi
+2025-06-19 23:05:51,644 - INFO - PAXGUSDT Fiyat Ekstremleri: En Yüksek 3487.6 (2025-06-14), En Düşük 2293.0 (2024-06-26)
+2025-06-19 23:05:51,646 - INFO - 
+[ANALİZ] v2.3 Dip+Momentum Alım DCA stratejileri test ediliyor...
+2025-06-19 23:05:51,647 - INFO - Toplam 2511 farklı strateji kombinasyonu test edilecek (anlamsız kombinasyonlar filtrelendi).
+2025-06-19 23:05:51,648 - INFO - Test 1/2511: {'dip_thresh': 0, 'dip_multi': 0, 'mom_thresh': 0, 'mom_multi': 0}
+2025-06-19 23:05:51,984 - INFO - Test 50/2511: {'dip_thresh': 1, 'dip_multi': 0.25, 'mom_thresh': 7, 'mom_multi': 1.5}
+2025-06-19 23:05:52,295 - INFO - Test 100/2511: {'dip_thresh': 1, 'dip_multi': 0.75, 'mom_thresh': 3, 'mom_multi': 1.5}
+2025-06-19 23:05:52,602 - INFO - Test 150/2511: {'dip_thresh': 1, 'dip_multi': 1.0, 'mom_thresh': 15, 'mom_multi': 0.25}
+2025-06-19 23:05:52,904 - INFO - Test 200/2511: {'dip_thresh': 1, 'dip_multi': 1.5, 'mom_thresh': 7, 'mom_multi': 0.25}
+2025-06-19 23:05:53,222 - INFO - Test 250/2511: {'dip_thresh': 1, 'dip_multi': 2.0, 'mom_thresh': 3, 'mom_multi': 0.25}
+2025-06-19 23:05:53,536 - INFO - Test 300/2511: {'dip_thresh': 2, 'dip_multi': 0.25, 'mom_thresh': 10, 'mom_multi': 0.5}
+2025-06-19 23:05:53,833 - INFO - Test 350/2511: {'dip_thresh': 2, 'dip_multi': 0.75, 'mom_thresh': 5, 'mom_multi': 0.5}
+2025-06-19 23:05:54,132 - INFO - Test 400/2511: {'dip_thresh': 2, 'dip_multi': 1.0, 'mom_thresh': 15, 'mom_multi': 0.75}
+2025-06-19 23:05:54,444 - INFO - Test 450/2511: {'dip_thresh': 2, 'dip_multi': 1.5, 'mom_thresh': 7, 'mom_multi': 0.75}
+2025-06-19 23:05:54,754 - INFO - Test 500/2511: {'dip_thresh': 2, 'dip_multi': 2.0, 'mom_thresh': 3, 'mom_multi': 0.75}
+2025-06-19 23:05:55,055 - INFO - Test 550/2511: {'dip_thresh': 3, 'dip_multi': 0.25, 'mom_thresh': 10, 'mom_multi': 1.0}
+2025-06-19 23:05:55,349 - INFO - Test 600/2511: {'dip_thresh': 3, 'dip_multi': 0.75, 'mom_thresh': 5, 'mom_multi': 1.0}
+2025-06-19 23:05:55,654 - INFO - Test 650/2511: {'dip_thresh': 3, 'dip_multi': 1.0, 'mom_thresh': 15, 'mom_multi': 1.25}
+2025-06-19 23:05:56,002 - INFO - Test 700/2511: {'dip_thresh': 3, 'dip_multi': 1.5, 'mom_thresh': 7, 'mom_multi': 1.25}
+2025-06-19 23:05:56,316 - INFO - Test 750/2511: {'dip_thresh': 3, 'dip_multi': 2.0, 'mom_thresh': 3, 'mom_multi': 1.25}
+2025-06-19 23:05:56,632 - INFO - Test 800/2511: {'dip_thresh': 4, 'dip_multi': 0.25, 'mom_thresh': 10, 'mom_multi': 1.5}
+2025-06-19 23:05:56,936 - INFO - Test 850/2511: {'dip_thresh': 4, 'dip_multi': 0.75, 'mom_thresh': 5, 'mom_multi': 1.5}
+2025-06-19 23:05:57,238 - INFO - Test 900/2511: {'dip_thresh': 4, 'dip_multi': 1.25, 'mom_thresh': 0, 'mom_multi': 0}
+2025-06-19 23:05:57,542 - INFO - Test 950/2511: {'dip_thresh': 4, 'dip_multi': 1.5, 'mom_thresh': 10, 'mom_multi': 0.25}
+2025-06-19 23:05:57,861 - INFO - Test 1000/2511: {'dip_thresh': 4, 'dip_multi': 2.0, 'mom_thresh': 5, 'mom_multi': 0.25}
+2025-06-19 23:05:58,180 - INFO - Test 1050/2511: {'dip_thresh': 5, 'dip_multi': 0.25, 'mom_thresh': 15, 'mom_multi': 0.5}
+2025-06-19 23:05:58,483 - INFO - Test 1100/2511: {'dip_thresh': 5, 'dip_multi': 0.75, 'mom_thresh': 7, 'mom_multi': 0.5}
+2025-06-19 23:05:58,797 - INFO - Test 1150/2511: {'dip_thresh': 5, 'dip_multi': 1.25, 'mom_thresh': 3, 'mom_multi': 0.5}
+2025-06-19 23:05:59,104 - INFO - Test 1200/2511: {'dip_thresh': 5, 'dip_multi': 1.5, 'mom_thresh': 10, 'mom_multi': 0.75}
+2025-06-19 23:05:59,526 - INFO - Test 1250/2511: {'dip_thresh': 5, 'dip_multi': 2.0, 'mom_thresh': 5, 'mom_multi': 0.75}
+2025-06-19 23:05:59,932 - INFO - Test 1300/2511: {'dip_thresh': 6, 'dip_multi': 0.25, 'mom_thresh': 15, 'mom_multi': 1.0}
+2025-06-19 23:06:00,273 - INFO - Test 1350/2511: {'dip_thresh': 6, 'dip_multi': 0.75, 'mom_thresh': 7, 'mom_multi': 1.0}
+2025-06-19 23:06:00,606 - INFO - Test 1400/2511: {'dip_thresh': 6, 'dip_multi': 1.25, 'mom_thresh': 3, 'mom_multi': 1.0}
+2025-06-19 23:06:00,908 - INFO - Test 1450/2511: {'dip_thresh': 6, 'dip_multi': 1.5, 'mom_thresh': 10, 'mom_multi': 1.25}
+2025-06-19 23:06:01,226 - INFO - Test 1500/2511: {'dip_thresh': 6, 'dip_multi': 2.0, 'mom_thresh': 5, 'mom_multi': 1.25}
+2025-06-19 23:06:01,531 - INFO - Test 1550/2511: {'dip_thresh': 7, 'dip_multi': 0.25, 'mom_thresh': 15, 'mom_multi': 1.5}
+2025-06-19 23:06:01,906 - INFO - Test 1600/2511: {'dip_thresh': 7, 'dip_multi': 0.75, 'mom_thresh': 7, 'mom_multi': 1.5}
+2025-06-19 23:06:02,214 - INFO - Test 1650/2511: {'dip_thresh': 7, 'dip_multi': 1.25, 'mom_thresh': 3, 'mom_multi': 1.5}
+2025-06-19 23:06:02,516 - INFO - Test 1700/2511: {'dip_thresh': 7, 'dip_multi': 1.5, 'mom_thresh': 15, 'mom_multi': 0.25}
+2025-06-19 23:06:02,838 - INFO - Test 1750/2511: {'dip_thresh': 7, 'dip_multi': 2.0, 'mom_thresh': 7, 'mom_multi': 0.25}
+2025-06-19 23:06:03,131 - INFO - Test 1800/2511: {'dip_thresh': 8, 'dip_multi': 0.5, 'mom_thresh': 3, 'mom_multi': 0.25}
+2025-06-19 23:06:03,429 - INFO - Test 1850/2511: {'dip_thresh': 8, 'dip_multi': 0.75, 'mom_thresh': 10, 'mom_multi': 0.5}
+2025-06-19 23:06:03,735 - INFO - Test 1900/2511: {'dip_thresh': 8, 'dip_multi': 1.25, 'mom_thresh': 5, 'mom_multi': 0.5}
+2025-06-19 23:06:04,044 - INFO - Test 1950/2511: {'dip_thresh': 8, 'dip_multi': 1.5, 'mom_thresh': 15, 'mom_multi': 0.75}
+2025-06-19 23:06:04,339 - INFO - Test 2000/2511: {'dip_thresh': 8, 'dip_multi': 2.0, 'mom_thresh': 7, 'mom_multi': 0.75}
+2025-06-19 23:06:04,643 - INFO - Test 2050/2511: {'dip_thresh': 9, 'dip_multi': 0.5, 'mom_thresh': 3, 'mom_multi': 0.75}
+2025-06-19 23:06:04,954 - INFO - Test 2100/2511: {'dip_thresh': 9, 'dip_multi': 0.75, 'mom_thresh': 10, 'mom_multi': 1.0}
+2025-06-19 23:06:05,257 - INFO - Test 2150/2511: {'dip_thresh': 9, 'dip_multi': 1.25, 'mom_thresh': 5, 'mom_multi': 1.0}
+2025-06-19 23:06:05,574 - INFO - Test 2200/2511: {'dip_thresh': 9, 'dip_multi': 1.5, 'mom_thresh': 15, 'mom_multi': 1.25}
+2025-06-19 23:06:05,928 - INFO - Test 2250/2511: {'dip_thresh': 9, 'dip_multi': 2.0, 'mom_thresh': 7, 'mom_multi': 1.25}
+2025-06-19 23:06:06,308 - INFO - Test 2300/2511: {'dip_thresh': 10, 'dip_multi': 0.5, 'mom_thresh': 3, 'mom_multi': 1.25}
+2025-06-19 23:06:06,658 - INFO - Test 2350/2511: {'dip_thresh': 10, 'dip_multi': 0.75, 'mom_thresh': 10, 'mom_multi': 1.5}
+2025-06-19 23:06:06,992 - INFO - Test 2400/2511: {'dip_thresh': 10, 'dip_multi': 1.25, 'mom_thresh': 5, 'mom_multi': 1.5}
+2025-06-19 23:06:07,299 - INFO - Test 2450/2511: {'dip_thresh': 10, 'dip_multi': 1.75, 'mom_thresh': 0, 'mom_multi': 0}
+2025-06-19 23:06:07,597 - INFO - Test 2500/2511: {'dip_thresh': 10, 'dip_multi': 2.0, 'mom_thresh': 10, 'mom_multi': 0.25}
+2025-06-19 23:06:07,679 - INFO - Test 2511/2511: {'dip_thresh': 10, 'dip_multi': 2.0, 'mom_thresh': 15, 'mom_multi': 1.5}
+2025-06-19 23:06:07,690 - INFO - 
+==========================================================================================
+     PAXG OPTİMİZE DCA (Dip+Momentum Alım v2.3) (PAXG - 1 Yıl)
+==========================================================================================
+
+Analiz Tarihi: 2025-06-19 23:06:07
+Analiz Süresi: 00:16
+Haftalık Düzenli Alım: 100 USDT
+Test Edilen Kombinasyon Sayısı: 2511
+
+EN İYİ OPTİMİZASYON PARAMETRELERİ VE SONUÇLARI (v2.3 - Dip+Momentum Alım):
+--------------------------------------------------------------------------------
+  Dip Alım Eşiği (Son Alıma Göre): 0% 
+  Dip Alım Miktarı (Haftalık Alımın x Çarpanı): 0.00x (0%)
+  Momentum Alım Eşiği (Son Alıma Göre): 0% 
+  Momentum Alım Miktarı (Haftalık Alımın x Çarpanı): 0.00x (0%)
+  Performans Metrikleri:
+    Net ROI: 23.02%
+    Yıllık Volatilite (Coin): 17.51%
+    Maksimum Düşüş (Coin): 8.15%
+[92m
+  (Not: Bu periyot için en iyi strateji zaten 'Sadece Haftalık Düzenli Alım' stratejisidir.)
+
+  İŞLEM DETAYLARI (En İyi Strateji):
+    Toplam İşlem Sayısı: 52
+    Düzenli Haftalık Alım Sayısı: 52 kez
+    Ek Düşüş Alımı Sayısı: 0 kez
+    Ek Momentum Alımı Sayısı: 0 kez
+
+  FİNANSAL ÖZET (En İyi Strateji):
+    Toplam Yatırılan Miktar (Alımlar İçin Brüt): 5200.00 USDT
+    Toplam Ödenen Komisyon (Alım): 5.20 USDT
+
+
+TÜM STRATEJİ KOMBİNASYONLARI (v2.3 - Dip+Momentum - Net ROI sıralı ilk 20):
++-----------+-----------+-----------+-----------+-------------+------------+----------+----------+
+|   DipE(%) |   DipX(%) |   MomE(%) |   MomX(%) |   NetROI(%) |   MaxDD(%) |   Vol(%) |   İşlem# |
++===========+===========+===========+===========+=============+============+==========+==========+
+|         0 |         0 |         0 |         0 |          23 |          8 |       18 |       52 |
++-----------+-----------+-----------+-----------+-------------+------------+----------+----------+
+|         0 |         0 |        10 |        25 |          23 |          8 |       18 |       52 |
++-----------+-----------+-----------+-----------+-------------+------------+----------+----------+
+|         0 |         0 |        10 |        50 |          23 |          8 |       18 |       52 |
++-----------+-----------+-----------+-----------+-------------+------------+----------+----------+
+|         0 |         0 |        10 |        75 |          23 |          8 |       18 |       52 |
++-----------+-----------+-----------+-----------+-------------+------------+----------+----------+
+|         0 |         0 |        10 |       100 |          23 |          8 |       18 |       52 |
++-----------+-----------+-----------+-----------+-------------+------------+----------+----------+
+|         0 |         0 |        10 |       125 |          23 |          8 |       18 |       52 |
++-----------+-----------+-----------+-----------+-------------+------------+----------+----------+
+|         0 |         0 |        10 |       150 |          23 |          8 |       18 |       52 |
++-----------+-----------+-----------+-----------+-------------+------------+----------+----------+
+|         0 |         0 |        15 |        25 |          23 |          8 |       18 |       52 |
++-----------+-----------+-----------+-----------+-------------+------------+----------+----------+
+|         0 |         0 |        15 |        50 |          23 |          8 |       18 |       52 |
++-----------+-----------+-----------+-----------+-------------+------------+----------+----------+
+|         0 |         0 |        15 |        75 |          23 |          8 |       18 |       52 |
++-----------+-----------+-----------+-----------+-------------+------------+----------+----------+
+|         0 |         0 |        15 |       100 |          23 |          8 |       18 |       52 |
++-----------+-----------+-----------+-----------+-------------+------------+----------+----------+
+|         0 |         0 |        15 |       125 |          23 |          8 |       18 |       52 |
++-----------+-----------+-----------+-----------+-------------+------------+----------+----------+
+|         0 |         0 |        15 |       150 |          23 |          8 |       18 |       52 |
++-----------+-----------+-----------+-----------+-------------+------------+----------+----------+
+|         5 |        25 |         0 |         0 |          23 |          8 |       18 |       52 |
++-----------+-----------+-----------+-----------+-------------+------------+----------+----------+
+|         5 |        25 |        10 |        25 |          23 |          8 |       18 |       52 |
++-----------+-----------+-----------+-----------+-------------+------------+----------+----------+
+|         5 |        25 |        10 |        50 |          23 |          8 |       18 |       52 |
++-----------+-----------+-----------+-----------+-------------+------------+----------+----------+
+|         5 |        25 |        10 |        75 |          23 |          8 |       18 |       52 |
++-----------+-----------+-----------+-----------+-------------+------------+----------+----------+
+|         5 |        25 |        10 |       100 |          23 |          8 |       18 |       52 |
++-----------+-----------+-----------+-----------+-------------+------------+----------+----------+
+|         5 |        25 |        10 |       125 |          23 |          8 |       18 |       52 |
++-----------+-----------+-----------+-----------+-------------+------------+----------+----------+
+|         5 |        25 |        10 |       150 |          23 |          8 |       18 |       52 |
++-----------+-----------+-----------+-----------+-------------+------------+----------+----------+
+2025-06-19 23:06:07,732 - INFO - En iyi stratejinin işlem detayları 'PAXG_best_optimized_v2.3_DipMomentum_trades_20250619_230607.csv' dosyasına kaydedildi.
+2025-06-19 23:06:07,750 - INFO - == 3 YILLIK PERİYOT (PAXG) İÇİN ANALİZ BAŞLIYOR ==
+2025-06-19 23:06:08,701 - INFO - PAXGUSDT için 1095 günlük veri indirildi ve v2 optimize önbelleğe kaydedildi
+2025-06-19 23:06:08,702 - INFO - [BAŞLANGIÇ] PAXG için v2.3 Dip+Momentum Alım DCA strateji analizi başlatılıyor (3 yıllık veri)...
+2025-06-19 23:06:08,703 - INFO - [BİLGİ] PAXGUSDT için geçmiş veriler indiriliyor...
+2025-06-19 23:06:08,704 - INFO - PAXGUSDT için v2 optimize edilmiş önbellekten veri yüklendi
+2025-06-19 23:06:08,728 - INFO - PAXGUSDT Fiyat Ekstremleri: En Yüksek 3487.6 (2025-06-14), En Düşük 1619.0 (2022-09-26)
+2025-06-19 23:06:08,729 - INFO - 
+[ANALİZ] v2.3 Dip+Momentum Alım DCA stratejileri test ediliyor...
+2025-06-19 23:06:08,731 - INFO - Toplam 2511 farklı strateji kombinasyonu test edilecek (anlamsız kombinasyonlar filtrelendi).
+2025-06-19 23:06:08,732 - INFO - Test 1/2511: {'dip_thresh': 0, 'dip_multi': 0, 'mom_thresh': 0, 'mom_multi': 0}
+2025-06-19 23:06:09,576 - INFO - Test 50/2511: {'dip_thresh': 1, 'dip_multi': 0.25, 'mom_thresh': 7, 'mom_multi': 1.5}
+2025-06-19 23:06:10,433 - INFO - Test 100/2511: {'dip_thresh': 1, 'dip_multi': 0.75, 'mom_thresh': 3, 'mom_multi': 1.5}
+2025-06-19 23:06:11,319 - INFO - Test 150/2511: {'dip_thresh': 1, 'dip_multi': 1.0, 'mom_thresh': 15, 'mom_multi': 0.25}
+2025-06-19 23:06:12,176 - INFO - Test 200/2511: {'dip_thresh': 1, 'dip_multi': 1.5, 'mom_thresh': 7, 'mom_multi': 0.25}
+2025-06-19 23:06:13,025 - INFO - Test 250/2511: {'dip_thresh': 1, 'dip_multi': 2.0, 'mom_thresh': 3, 'mom_multi': 0.25}
+2025-06-19 23:06:13,859 - INFO - Test 300/2511: {'dip_thresh': 2, 'dip_multi': 0.25, 'mom_thresh': 10, 'mom_multi': 0.5}
+2025-06-19 23:06:14,683 - INFO - Test 350/2511: {'dip_thresh': 2, 'dip_multi': 0.75, 'mom_thresh': 5, 'mom_multi': 0.5}
+2025-06-19 23:06:15,514 - INFO - Test 400/2511: {'dip_thresh': 2, 'dip_multi': 1.0, 'mom_thresh': 15, 'mom_multi': 0.75}
+2025-06-19 23:06:16,341 - INFO - Test 450/2511: {'dip_thresh': 2, 'dip_multi': 1.5, 'mom_thresh': 7, 'mom_multi': 0.75}
+2025-06-19 23:06:17,199 - INFO - Test 500/2511: {'dip_thresh': 2, 'dip_multi': 2.0, 'mom_thresh': 3, 'mom_multi': 0.75}
+2025-06-19 23:06:18,028 - INFO - Test 550/2511: {'dip_thresh': 3, 'dip_multi': 0.25, 'mom_thresh': 10, 'mom_multi': 1.0}
+2025-06-19 23:06:18,886 - INFO - Test 600/2511: {'dip_thresh': 3, 'dip_multi': 0.75, 'mom_thresh': 5, 'mom_multi': 1.0}
+2025-06-19 23:06:19,713 - INFO - Test 650/2511: {'dip_thresh': 3, 'dip_multi': 1.0, 'mom_thresh': 15, 'mom_multi': 1.25}
+2025-06-19 23:06:20,560 - INFO - Test 700/2511: {'dip_thresh': 3, 'dip_multi': 1.5, 'mom_thresh': 7, 'mom_multi': 1.25}
+2025-06-19 23:06:21,444 - INFO - Test 750/2511: {'dip_thresh': 3, 'dip_multi': 2.0, 'mom_thresh': 3, 'mom_multi': 1.25}
+2025-06-19 23:06:22,492 - INFO - Test 800/2511: {'dip_thresh': 4, 'dip_multi': 0.25, 'mom_thresh': 10, 'mom_multi': 1.5}
+2025-06-19 23:06:23,427 - INFO - Test 850/2511: {'dip_thresh': 4, 'dip_multi': 0.75, 'mom_thresh': 5, 'mom_multi': 1.5}
+2025-06-19 23:06:24,304 - INFO - Test 900/2511: {'dip_thresh': 4, 'dip_multi': 1.25, 'mom_thresh': 0, 'mom_multi': 0}
+2025-06-19 23:06:25,159 - INFO - Test 950/2511: {'dip_thresh': 4, 'dip_multi': 1.5, 'mom_thresh': 10, 'mom_multi': 0.25}
+2025-06-19 23:06:26,006 - INFO - Test 1000/2511: {'dip_thresh': 4, 'dip_multi': 2.0, 'mom_thresh': 5, 'mom_multi': 0.25}
+2025-06-19 23:06:26,872 - INFO - Test 1050/2511: {'dip_thresh': 5, 'dip_multi': 0.25, 'mom_thresh': 15, 'mom_multi': 0.5}
+2025-06-19 23:06:27,777 - INFO - Test 1100/2511: {'dip_thresh': 5, 'dip_multi': 0.75, 'mom_thresh': 7, 'mom_multi': 0.5}
+2025-06-19 23:06:28,834 - INFO - Test 1150/2511: {'dip_thresh': 5, 'dip_multi': 1.25, 'mom_thresh': 3, 'mom_multi': 0.5}
+2025-06-19 23:06:29,854 - INFO - Test 1200/2511: {'dip_thresh': 5, 'dip_multi': 1.5, 'mom_thresh': 10, 'mom_multi': 0.75}
+2025-06-19 23:06:30,711 - INFO - Test 1250/2511: {'dip_thresh': 5, 'dip_multi': 2.0, 'mom_thresh': 5, 'mom_multi': 0.75}
+2025-06-19 23:06:31,622 - INFO - Test 1300/2511: {'dip_thresh': 6, 'dip_multi': 0.25, 'mom_thresh': 15, 'mom_multi': 1.0}
+2025-06-19 23:06:32,497 - INFO - Test 1350/2511: {'dip_thresh': 6, 'dip_multi': 0.75, 'mom_thresh': 7, 'mom_multi': 1.0}
+2025-06-19 23:06:33,444 - INFO - Test 1400/2511: {'dip_thresh': 6, 'dip_multi': 1.25, 'mom_thresh': 3, 'mom_multi': 1.0}
+2025-06-19 23:06:34,386 - INFO - Test 1450/2511: {'dip_thresh': 6, 'dip_multi': 1.5, 'mom_thresh': 10, 'mom_multi': 1.25}
+2025-06-19 23:06:35,379 - INFO - Test 1500/2511: {'dip_thresh': 6, 'dip_multi': 2.0, 'mom_thresh': 5, 'mom_multi': 1.25}
+2025-06-19 23:06:36,327 - INFO - Test 1550/2511: {'dip_thresh': 7, 'dip_multi': 0.25, 'mom_thresh': 15, 'mom_multi': 1.5}
+2025-06-19 23:06:37,254 - INFO - Test 1600/2511: {'dip_thresh': 7, 'dip_multi': 0.75, 'mom_thresh': 7, 'mom_multi': 1.5}
+2025-06-19 23:06:38,107 - INFO - Test 1650/2511: {'dip_thresh': 7, 'dip_multi': 1.25, 'mom_thresh': 3, 'mom_multi': 1.5}
+2025-06-19 23:06:38,983 - INFO - Test 1700/2511: {'dip_thresh': 7, 'dip_multi': 1.5, 'mom_thresh': 15, 'mom_multi': 0.25}
+2025-06-19 23:06:39,836 - INFO - Test 1750/2511: {'dip_thresh': 7, 'dip_multi': 2.0, 'mom_thresh': 7, 'mom_multi': 0.25}
+2025-06-19 23:06:40,021 - WARNING - 3 yıllık PAXG periyot analizi kullanıcı tarafından iptal edildi.
+2025-06-19 23:06:40,050 - INFO - == 5 YILLIK PERİYOT (PAXG) İÇİN ANALİZ BAŞLIYOR ==
+2025-06-19 23:06:41,026 - INFO - PAXGUSDT için 1757 günlük veri indirildi ve v2 optimize önbelleğe kaydedildi
+2025-06-19 23:06:41,027 - INFO - [BAŞLANGIÇ] PAXG için v2.3 Dip+Momentum Alım DCA strateji analizi başlatılıyor (5 yıllık veri)...
+2025-06-19 23:06:41,028 - INFO - [BİLGİ] PAXGUSDT için geçmiş veriler indiriliyor...
+2025-06-19 23:06:41,030 - INFO - PAXGUSDT için v2 optimize edilmiş önbellekten veri yüklendi
+2025-06-19 23:06:41,043 - INFO - PAXGUSDT Fiyat Ekstremleri: En Yüksek 3487.6 (2025-06-14), En Düşük 1619.0 (2022-09-26)
+2025-06-19 23:06:41,044 - INFO - 
+[ANALİZ] v2.3 Dip+Momentum Alım DCA stratejileri test ediliyor...
+2025-06-19 23:06:41,046 - INFO - Toplam 2511 farklı strateji kombinasyonu test edilecek (anlamsız kombinasyonlar filtrelendi).
+2025-06-19 23:06:41,046 - INFO - Test 1/2511: {'dip_thresh': 0, 'dip_multi': 0, 'mom_thresh': 0, 'mom_multi': 0}
+2025-06-19 23:06:42,223 - WARNING - 5 yıllık PAXG periyot analizi kullanıcı tarafından iptal edildi.
+2025-06-19 23:06:42,225 - INFO - 5 yıllık veri PAXG aylık düşüş istatistikleri için indiriliyor...
+2025-06-19 23:06:42,226 - INFO - PAXGUSDT için v2 optimize edilmiş önbellekten veri yüklendi
+2025-06-19 23:06:42,237 - INFO - ╔═════════════════════════════════════════════════════════════════════════════╗
+2025-06-19 23:06:42,238 - INFO - ║ PAXG İÇİN AYLIK FİYAT DÜŞÜŞ İSTATİSTİKLERİ (Son ~58 Ay Verisi)    ║
+2025-06-19 23:06:42,239 - INFO - ╚═════════════════════════════════════════════════════════════════════════════╝
+2025-06-19 23:06:42,240 - INFO - PAXG fiyatının bir ay içinde, ay başı açılış fiyatına göre yaşadığı düşüşler incelenmiştir:
+2025-06-19 23:06:42,241 - INFO - Ortalama Aylık Düşüş Yüzdesi: 2.76%
+2025-06-19 23:06:42,242 - INFO - Medyan Aylık Düşüş Yüzdesi: 1.96% (Düşüşlerin orta değeri)
+2025-06-19 23:06:42,243 - INFO - Gözlemlenen En Yüksek Aylık Düşüş Yüzdesi: 9.64%
+2025-06-19 23:06:42,244 - INFO - (Not: Bu istatistik, yalnızca fiyatın düştüğü ayları ve ay içi en düşük seviyeyi dikkate alır.)

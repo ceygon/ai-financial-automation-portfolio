@@ -1,0 +1,92 @@
+{
+  "balance": 9819.034968146938,
+  "positions": {
+    "ADA_short_1752764158": {
+      "symbol": "ADA",
+      "side": "short",
+      "amount": 179.01854601055445,
+      "entry_price": 0.805,
+      "leverage": 2,
+      "margin": 89.50927300527722,
+      "timestamp": "2025-07-17T17:55:58.184853",
+      "pnl": 0.0
+    },
+    "DOT_long_1752764158": {
+      "symbol": "DOT",
+      "side": "long",
+      "amount": 20.98145398944552,
+      "entry_price": 4.214,
+      "leverage": 2,
+      "margin": 10.49072699472276,
+      "timestamp": "2025-07-17T17:55:58.199317",
+      "pnl": 0.0
+    },
+    "NEAR_short_1752764158": {
+      "symbol": "NEAR",
+      "side": "short",
+      "amount": 48.71103611353102,
+      "entry_price": 2.837,
+      "leverage": 2,
+      "margin": 24.35551805676551,
+      "timestamp": "2025-07-17T17:55:58.284829",
+      "pnl": 0.0
+    },
+    "FIL_long_1752764158": {
+      "symbol": "FIL",
+      "side": "long",
+      "amount": 51.28896388646898,
+      "entry_price": 2.695,
+      "leverage": 2,
+      "margin": 25.64448194323449,
+      "timestamp": "2025-07-17T17:55:58.352317",
+      "pnl": 0.0
+    },
+    "LINK_short_1752764158": {
+      "symbol": "LINK",
+      "side": "short",
+      "amount": 26.157503116298802,
+      "entry_price": 17.152,
+      "leverage": 2,
+      "margin": 13.078751558149401,
+      "timestamp": "2025-07-17T17:55:58.416754",
+      "pnl": 0.0
+    },
+    "LTC_long_1752764158": {
+      "symbol": "LTC",
+      "side": "long",
+      "amount": 4.807528736765927,
+      "entry_price": 100.84,
+      "leverage": 2,
+      "margin": 2.4037643683829635,
+      "timestamp": "2025-07-17T17:55:58.450198",
+      "pnl": 0.0
+    },
+    "LINK_short_1752764833": {
+      "symbol": "LINK",
+      "side": "short",
+      "amount": 26.157503116298802,
+      "entry_price": 17.152,
+      "leverage": 2,
+      "margin": 13.078751558149401,
+      "timestamp": "2025-07-17T18:07:13.816990",
+      "pnl": 0.0
+    },
+    "LTC_long_1752764833": {
+      "symbol": "LTC",
+      "side": "long",
+      "amount": 4.807528736765927,
+      "entry_price": 100.84,
+      "leverage": 2,
+      "margin": 2.4037643683829635,
+      "timestamp": "2025-07-17T18:07:13.876169",
+      "pnl": 0.0
+    }
+  },
+  "trade_history": [],
+  "pnl_history": [],
+  "total_pnl": 0.0,
+  "total_trades": 0,
+  "winning_trades": 0,
+  "losing_trades": 0,
+  "last_updated": "2025-07-17T18:07:13.876180"
+}

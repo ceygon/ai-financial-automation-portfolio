@@ -1,0 +1,42 @@
+{
+    "BNB/USDT-SOL/USDT": {
+        "symbol1": "BNB/USDT",
+        "symbol2": "SOL/USDT",
+        "action": "short",
+        "hedge_ratio": 2.1355141749329145,
+        "initial_z_score": 1.9209136717105908,
+        "leverage": 2,
+        "position_size_usdt": 5.0,
+        "open_time": "2025-05-31T12:04:05.497928+00:00",
+        "thread_id": null,
+        "entry_price1": 653.96,
+        "entry_price2": 152.64,
+        "amount1": 0.16906170752324615,
+        "amount2": 0.3610336728542547,
+        "status": "open",
+        "max_profit_percent": 0.0,
+        "max_drawdown_percent": 0.0,
+        "current_pnl_usdt": 0.0,
+        "initial_spread": 5.584046848045915
+    },
+    "ADA/USDT-ATOM/USDT": {
+        "symbol1": "ADA/USDT",
+        "symbol2": "ATOM/USDT",
+        "action": "long",
+        "hedge_ratio": 0.1244475375701892,
+        "initial_z_score": -1.9226051314074162,
+        "leverage": 2,
+        "position_size_usdt": 5.0,
+        "open_time": "2025-05-31T12:19:13.469463+00:00",
+        "thread_id": null,
+        "entry_price1": 0.6685,
+        "entry_price2": 4.259,
+        "amount1": 14.2918393597256,
+        "amount2": 1.7785842156665603,
+        "status": "open",
+        "max_profit_percent": 0.0,
+        "max_drawdown_percent": 0.0,
+        "current_pnl_usdt": 0.0,
+        "initial_spread": -0.8938782548360098
+    }
+}

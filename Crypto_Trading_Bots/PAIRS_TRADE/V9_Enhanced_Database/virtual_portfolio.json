@@ -1,0 +1,376 @@
+{
+  "balance": 8800.40258567777,
+  "positions": {
+    "ADA_long_1752316122": {
+      "symbol": "ADA",
+      "side": "long",
+      "amount": 49.71254407533633,
+      "entry_price": 0.7242,
+      "leverage": 2,
+      "margin": 24.856272037668166,
+      "timestamp": "2025-07-12T13:28:42.056087",
+      "pnl": 0.0
+    },
+    "BNB_short_1752316150": {
+      "symbol": "BNB",
+      "side": "short",
+      "amount": 4.2738473752349755,
+      "entry_price": 693.7,
+      "leverage": 2,
+      "margin": 2.1369236876174877,
+      "timestamp": "2025-07-12T13:29:10.533021",
+      "pnl": 0.0
+    },
+    "UNI_long_1752316150": {
+      "symbol": "UNI",
+      "side": "long",
+      "amount": 45.72615262476502,
+      "entry_price": 8.492,
+      "leverage": 2,
+      "margin": 22.86307631238251,
+      "timestamp": "2025-07-12T13:29:10.541055",
+      "pnl": 0.0
+    },
+    "BNB_short_1752316155": {
+      "symbol": "BNB",
+      "side": "short",
+      "amount": 22.897150483357958,
+      "entry_price": 693.7,
+      "leverage": 2,
+      "margin": 11.448575241678979,
+      "timestamp": "2025-07-12T13:29:15.572541",
+      "pnl": 0.0
+    },
+    "SOL_long_1752316155": {
+      "symbol": "SOL",
+      "side": "long",
+      "amount": 27.102849516642046,
+      "entry_price": 162.56,
+      "leverage": 2,
+      "margin": 13.551424758321023,
+      "timestamp": "2025-07-12T13:29:15.577588",
+      "pnl": 0.0
+    },
+    "BNB_short_1752316161": {
+      "symbol": "BNB",
+      "side": "short",
+      "amount": 3.461382178166532,
+      "entry_price": 693.7,
+      "leverage": 2,
+      "margin": 1.730691089083266,
+      "timestamp": "2025-07-12T13:29:21.580958",
+      "pnl": 0.0
+    },
+    "ICP_long_1752316161": {
+      "symbol": "ICP",
+      "side": "long",
+      "amount": 46.53861782183347,
+      "entry_price": 5.376,
+      "leverage": 2,
+      "margin": 23.269308910916735,
+      "timestamp": "2025-07-12T13:29:21.586242",
+      "pnl": 0.0
+    },
+    "BNB_short_1752316165": {
+      "symbol": "BNB",
+      "side": "short",
+      "amount": 1.0396486388934532,
+      "entry_price": 693.7,
+      "leverage": 2,
+      "margin": 0.5198243194467266,
+      "timestamp": "2025-07-12T13:29:25.090734",
+      "pnl": 0.0
+    },
+    "THETA_long_1752316165": {
+      "symbol": "THETA",
+      "side": "long",
+      "amount": 48.96035136110655,
+      "entry_price": 0.7976,
+      "leverage": 2,
+      "margin": 24.480175680553273,
+      "timestamp": "2025-07-12T13:29:25.098838",
+      "pnl": 0.0
+    },
+    "ADA_short_1752316169": {
+      "symbol": "ADA",
+      "side": "short",
+      "amount": 19.996804832502548,
+      "entry_price": 0.7242,
+      "leverage": 2,
+      "margin": 9.998402416251274,
+      "timestamp": "2025-07-12T13:29:29.008221",
+      "pnl": 0.0
+    },
+    "DOT_long_1752316169": {
+      "symbol": "DOT",
+      "side": "long",
+      "amount": 180.00319516749747,
+      "entry_price": 3.996,
+      "leverage": 2,
+      "margin": 90.00159758374873,
+      "timestamp": "2025-07-12T13:29:29.016209",
+      "pnl": 0.0
+    },
+    "ADA_short_1752316172": {
+      "symbol": "ADA",
+      "side": "short",
+      "amount": 6.223840704953306,
+      "entry_price": 0.7242,
+      "leverage": 2,
+      "margin": 3.111920352476653,
+      "timestamp": "2025-07-12T13:29:32.809840",
+      "pnl": 0.0
+    },
+    "LINK_long_1752316172": {
+      "symbol": "LINK",
+      "side": "long",
+      "amount": 193.77615929504668,
+      "entry_price": 15.319,
+      "leverage": 2,
+      "margin": 96.88807964752334,
+      "timestamp": "2025-07-12T13:29:32.817349",
+      "pnl": 0.0
+    },
+    "ADA_short_1752316176": {
+      "symbol": "ADA",
+      "side": "short",
+      "amount": 7.505790727570688,
+      "entry_price": 0.7242,
+      "leverage": 2,
+      "margin": 3.752895363785344,
+      "timestamp": "2025-07-12T13:29:36.389455",
+      "pnl": 0.0
+    },
+    "UNI_long_1752316176": {
+      "symbol": "UNI",
+      "side": "long",
+      "amount": 192.49420927242932,
+      "entry_price": 8.492,
+      "leverage": 2,
+      "margin": 96.24710463621466,
+      "timestamp": "2025-07-12T13:29:36.399292",
+      "pnl": 0.0
+    },
+    "ADA_short_1752316181": {
+      "symbol": "ADA",
+      "side": "short",
+      "amount": 0.4181607528273763,
+      "entry_price": 0.7242,
+      "leverage": 2,
+      "margin": 0.20908037641368815,
+      "timestamp": "2025-07-12T13:29:41.199622",
+      "pnl": 0.0
+    },
+    "LTC_long_1752316181": {
+      "symbol": "LTC",
+      "side": "long",
+      "amount": 67.60963025190148,
+      "entry_price": 93.3,
+      "leverage": 2,
+      "margin": 33.80481512595074,
+      "timestamp": "2025-07-12T13:29:41.207655",
+      "pnl": 0.0
+    },
+    "ADA_short_1752317538": {
+      "symbol": "ADA",
+      "side": "short",
+      "amount": 180.0052517371298,
+      "entry_price": 0.7296,
+      "leverage": 2,
+      "margin": 90.0026258685649,
+      "timestamp": "2025-07-12T13:52:18.806765",
+      "pnl": 0.0
+    },
+    "DOT_long_1752317538": {
+      "symbol": "DOT",
+      "side": "long",
+      "amount": 19.994748262870186,
+      "entry_price": 4.0,
+      "leverage": 2,
+      "margin": 9.997374131435093,
+      "timestamp": "2025-07-12T13:52:18.814597",
+      "pnl": 0.0
+    },
+    "NEAR_short_1752317544": {
+      "symbol": "NEAR",
+      "side": "short",
+      "amount": 96.88454355866592,
+      "entry_price": 2.526,
+      "leverage": 2,
+      "margin": 48.44227177933296,
+      "timestamp": "2025-07-12T13:52:24.072384",
+      "pnl": 0.0
+    },
+    "FIL_long_1752317544": {
+      "symbol": "FIL",
+      "side": "long",
+      "amount": 103.11545644133405,
+      "entry_price": 2.578,
+      "leverage": 2,
+      "margin": 51.55772822066702,
+      "timestamp": "2025-07-12T13:52:24.079620",
+      "pnl": 0.0
+    },
+    "ATOM_short_1752317550": {
+      "symbol": "ATOM",
+      "side": "short",
+      "amount": 80.64753289521607,
+      "entry_price": 4.697,
+      "leverage": 2,
+      "margin": 40.32376644760804,
+      "timestamp": "2025-07-12T13:52:30.508352",
+      "pnl": 0.0
+    },
+    "THETA_long_1752317550": {
+      "symbol": "THETA",
+      "side": "long",
+      "amount": 119.35246710478393,
+      "entry_price": 0.8005,
+      "leverage": 2,
+      "margin": 59.67623355239196,
+      "timestamp": "2025-07-12T13:52:30.514286",
+      "pnl": 0.0
+    },
+    "ALGO_short_1752317556": {
+      "symbol": "ALGO",
+      "side": "short",
+      "amount": 21.693595828746325,
+      "entry_price": 0.2239,
+      "leverage": 2,
+      "margin": 10.846797914373163,
+      "timestamp": "2025-07-12T13:52:36.018777",
+      "pnl": 0.0
+    },
+    "VET_long_1752317556": {
+      "symbol": "VET",
+      "side": "long",
+      "amount": 178.30640417125366,
+      "entry_price": 0.024433,
+      "leverage": 2,
+      "margin": 89.15320208562683,
+      "timestamp": "2025-07-12T13:52:36.024494",
+      "pnl": 0.0
+    },
+    "ADA_short_1752317880": {
+      "symbol": "ADA",
+      "side": "short",
+      "amount": 180.0049831779317,
+      "entry_price": 0.7288,
+      "leverage": 2,
+      "margin": 90.00249158896585,
+      "timestamp": "2025-07-12T13:58:00.717123",
+      "pnl": 0.0
+    },
+    "DOT_long_1752317880": {
+      "symbol": "DOT",
+      "side": "long",
+      "amount": 19.99501682206831,
+      "entry_price": 3.999,
+      "leverage": 2,
+      "margin": 9.997508411034156,
+      "timestamp": "2025-07-12T13:58:00.724645",
+      "pnl": 0.0
+    },
+    "NEAR_short_1752317885": {
+      "symbol": "NEAR",
+      "side": "short",
+      "amount": 96.88446566543178,
+      "entry_price": 2.528,
+      "leverage": 2,
+      "margin": 48.44223283271589,
+      "timestamp": "2025-07-12T13:58:05.194245",
+      "pnl": 0.0
+    },
+    "FIL_long_1752317885": {
+      "symbol": "FIL",
+      "side": "long",
+      "amount": 103.11553433456822,
+      "entry_price": 2.58,
+      "leverage": 2,
+      "margin": 51.55776716728411,
+      "timestamp": "2025-07-12T13:58:05.202762",
+      "pnl": 0.0
+    },
+    "ATOM_short_1752317889": {
+      "symbol": "ATOM",
+      "side": "short",
+      "amount": 80.6479320934342,
+      "entry_price": 4.7,
+      "leverage": 2,
+      "margin": 40.3239660467171,
+      "timestamp": "2025-07-12T13:58:09.807587",
+      "pnl": 0.0
+    },
+    "THETA_long_1752317889": {
+      "symbol": "THETA",
+      "side": "long",
+      "amount": 119.3520679065658,
+      "entry_price": 0.8008,
+      "leverage": 2,
+      "margin": 59.6760339532829,
+      "timestamp": "2025-07-12T13:58:09.814004",
+      "pnl": 0.0
+    },
+    "ETH_short_1752579368": {
+      "symbol": "ETH",
+      "side": "short",
+      "amount": 4.060337347174308,
+      "entry_price": 2966.0,
+      "leverage": 2,
+      "margin": 2.030168673587154,
+      "timestamp": "2025-07-15T14:36:08.600542",
+      "pnl": 0.0
+    },
+    "BNB_long_1752579368": {
+      "symbol": "BNB",
+      "side": "long",
+      "amount": 45.939662652825696,
+      "entry_price": 677.57,
+      "leverage": 2,
+      "margin": 22.969831326412848,
+      "timestamp": "2025-07-15T14:36:08.606182",
+      "pnl": 0.0
+    },
+    "XRP_short_1752579374": {
+      "symbol": "XRP",
+      "side": "short",
+      "amount": 49.65442577729217,
+      "entry_price": 2.896,
+      "leverage": 2,
+      "margin": 24.827212888646084,
+      "timestamp": "2025-07-15T14:36:14.623766",
+      "pnl": 0.0
+    },
+    "SOL_long_1752579374": {
+      "symbol": "SOL",
+      "side": "long",
+      "amount": 0.34557422270783467,
+      "entry_price": 159.18,
+      "leverage": 2,
+      "margin": 0.17278711135391733,
+      "timestamp": "2025-07-15T14:36:14.630091",
+      "pnl": 0.0
+    }
+  },
+  "trade_history": [
+    {
+      "position_id": "BNB_short_1752316122",
+      "symbol": "BNB",
+      "side": "short",
+      "amount": 0.28745592466366654,
+      "entry_price": 693.7,
+      "exit_price": 677.57,
+      "leverage": 2,
+      "pnl": 9.272753217800553,
+      "fee": 0.0005749118493273331,
+      "entry_time": "2025-07-12T13:28:42.048407",
+      "exit_time": "2025-07-15T14:32:23.001751"
+    }
+  ],
+  "pnl_history": [],
+  "total_pnl": 9.272753217800553,
+  "total_trades": 1,
+  "winning_trades": 1,
+  "losing_trades": 0,
+  "last_updated": "2025-07-15T14:36:14.630101"
+}

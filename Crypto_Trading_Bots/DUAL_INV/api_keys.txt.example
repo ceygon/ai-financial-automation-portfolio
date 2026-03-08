@@ -1,0 +1,7 @@
+# Binance API Anahtarları
+# Bu dosyanın adını 'api_keys.txt' olarak değiştirin ve aşağıdaki değerleri doldurun
+# Veya ortam değişkenlerini kullanabilirsiniz: BINANCE_API_KEY ve BINANCE_API_SECRET
+
+api_key=BURAYA_API_KEY_GIRIN
+api_secret=BURAYA_SECRET_KEY_GIRIN
+

@@ -1,0 +1,6 @@
+2025-04-25 10:33:25,273 - INFO - Binance Futures baðlantýsý baþarýyla kuruldu.
+2025-04-25 10:33:25,273 - ERROR - En yüksek hacimli semboller alýnýrken hata: 'coroutine' object has no attribute 'items'
+2025-04-25 10:33:25,300 - ERROR - Açýk pozisyonlar alýnýrken hata: 'coroutine' object is not iterable
+2025-04-25 10:33:25,736 - ERROR - Açýk pozisyonlar alýnýrken hata: 'coroutine' object is not iterable
+2025-04-25 10:33:25,736 - ERROR - Açýk pozisyonlar alýnýrken hata: 'coroutine' object is not iterable
+2025-04-25 10:33:25,737 - ERROR - Bakiye alýnýrken hata: 'coroutine' object is not subscriptable

@@ -1,0 +1,269 @@
+2026-02-18 11:49:21,526 | INFO | Başlatıldı. base_url=https://hbrturkiye.com topic_path=/konu/yapay-zeka sayfalar=1-1
+2026-02-18 11:49:22,540 | INFO | Sayfa 1 bulundu. url=https://hbrturkiye.com/konu/yapay-zeka/sayfa-1 link_sayisi=76
+2026-02-18 11:49:22,559 | INFO | İşleniyor: https://hbrturkiye.com/abonelik-sozlesmesi
+2026-02-18 11:49:24,658 | INFO | max-articles limitine ulaşıldı: 1
+2026-02-18 11:49:57,049 | INFO | Başlatıldı. base_url=https://hbrturkiye.com topic_path=/konu/yapay-zeka sayfalar=1-1
+2026-02-18 11:49:57,586 | INFO | Sayfa 1 bulundu. url=https://hbrturkiye.com/konu/yapay-zeka/sayfa-1 link_sayisi=69
+2026-02-18 11:49:57,599 | INFO | İşleniyor: https://hbrturkiye.com/arama
+2026-02-18 11:50:04,240 | ERROR | Hata: https://hbrturkiye.com/arama | Makale metni çok kısa görünüyor (çıkarım başarısız olabilir).
+2026-02-18 11:50:04,251 | INFO | İşleniyor: https://hbrturkiye.com/blog
+2026-02-18 11:50:06,403 | INFO | max-articles limitine ulaşıldı: 1
+2026-02-18 11:51:10,031 | INFO | Başlatıldı. base_url=https://hbrturkiye.com topic_path=/konu/yapay-zeka sayfalar=1-1
+2026-02-18 11:51:10,442 | INFO | Sayfa 1 bulundu. url=https://hbrturkiye.com/konu/yapay-zeka/sayfa-1 link_sayisi=19
+2026-02-18 11:51:10,454 | INFO | İşleniyor: https://hbrturkiye.com/blog/2026-da-guvenin-sessiz-devrimi
+2026-02-18 11:51:12,605 | ERROR | Hata: https://hbrturkiye.com/blog/2026-da-guvenin-sessiz-devrimi | Makale metni çok kısa görünüyor (çıkarım başarısız olabilir).
+2026-02-18 11:51:12,617 | INFO | İşleniyor: https://hbrturkiye.com/blog/algoritmadan-kulture-yapay-zeka-caginda-dijital-kalite-devrimi
+2026-02-18 11:51:14,772 | INFO | max-articles limitine ulaşıldı: 1
+2026-02-18 11:52:47,570 | INFO | Başlatıldı. base_url=https://hbrturkiye.com topic_path=/konu/yapay-zeka sayfalar=1-1
+2026-02-18 11:52:48,029 | INFO | Sayfa 1 bulundu. url=https://hbrturkiye.com/konu/yapay-zeka/sayfa-1 link_sayisi=19
+2026-02-18 11:52:48,029 | INFO | İşleniyor: https://hbrturkiye.com/blog/2026-da-guvenin-sessiz-devrimi
+2026-02-18 11:52:50,165 | WARNING | Paywall: https://hbrturkiye.com/blog/2026-da-guvenin-sessiz-devrimi
+2026-02-18 11:52:50,165 | INFO | İşleniyor: https://hbrturkiye.com/blog/algoritmadan-kulture-yapay-zeka-caginda-dijital-kalite-devrimi
+2026-02-18 11:52:52,315 | WARNING | Paywall: https://hbrturkiye.com/blog/algoritmadan-kulture-yapay-zeka-caginda-dijital-kalite-devrimi
+2026-02-18 11:52:52,339 | INFO | İşleniyor: https://hbrturkiye.com/blog/hiz-paradoksu-yapay-zeka-caginda-hiz-bir-tercih-degil-hayatta-kalma-meselesi
+2026-02-18 11:52:54,478 | WARNING | Paywall: https://hbrturkiye.com/blog/hiz-paradoksu-yapay-zeka-caginda-hiz-bir-tercih-degil-hayatta-kalma-meselesi
+2026-02-18 11:52:54,498 | INFO | İşleniyor: https://hbrturkiye.com/blog/yapay-zeka-caginin-moda-kurbanlari
+2026-02-18 11:52:56,734 | WARNING | Paywall: https://hbrturkiye.com/blog/yapay-zeka-caginin-moda-kurbanlari
+2026-02-18 11:52:56,743 | INFO | İşleniyor: https://hbrturkiye.com/blog/yapay-zeka-insan-becerilerine-neden-daha-cok-ihtiyac-duyuyor
+2026-02-18 11:52:58,894 | WARNING | Paywall: https://hbrturkiye.com/blog/yapay-zeka-insan-becerilerine-neden-daha-cok-ihtiyac-duyuyor
+2026-02-18 11:52:58,905 | INFO | İşleniyor: https://hbrturkiye.com/blog/yapay-zeka-kaygisi-dusmaniniz-degil-en-buyuk-kaldiraciniz-olabilir
+2026-02-18 11:53:01,056 | WARNING | Paywall: https://hbrturkiye.com/blog/yapay-zeka-kaygisi-dusmaniniz-degil-en-buyuk-kaldiraciniz-olabilir
+2026-02-18 11:53:01,067 | INFO | İşleniyor: https://hbrturkiye.com/blog/yapay-zeka-mi-robotlar-mi-perakende-sektorunun-gelecegini-kim-belirleyecek
+2026-02-18 11:53:03,205 | WARNING | Paywall: https://hbrturkiye.com/blog/yapay-zeka-mi-robotlar-mi-perakende-sektorunun-gelecegini-kim-belirleyecek
+2026-02-18 11:53:03,214 | INFO | İşleniyor: https://hbrturkiye.com/blog/yapay-zeka-programcilarin-onemini-artiriyor
+2026-02-18 11:53:05,363 | WARNING | Paywall: https://hbrturkiye.com/blog/yapay-zeka-programcilarin-onemini-artiriyor
+2026-02-18 11:53:05,374 | INFO | İşleniyor: https://hbrturkiye.com/blog/yapay-zeka-yarisinda-halusinasyonu-sirketler-goruyor-olabilir-mi
+2026-02-18 11:53:07,516 | WARNING | Paywall: https://hbrturkiye.com/blog/yapay-zeka-yarisinda-halusinasyonu-sirketler-goruyor-olabilir-mi
+2026-02-18 11:53:07,526 | INFO | İşleniyor: https://hbrturkiye.com/blog/yapay-zekayi-yonetmek-yardimci-pilot-yanilgisindan-cikis
+2026-02-18 11:53:09,665 | WARNING | Paywall: https://hbrturkiye.com/blog/yapay-zekayi-yonetmek-yardimci-pilot-yanilgisindan-cikis
+2026-02-18 11:53:09,675 | INFO | İşleniyor: https://hbrturkiye.com/dergi/agir-makine-endustrisi-yapay-zekayla-tanisiyor
+2026-02-18 11:53:11,894 | WARNING | Paywall: https://hbrturkiye.com/dergi/agir-makine-endustrisi-yapay-zekayla-tanisiyor
+2026-02-18 11:53:11,903 | INFO | İşleniyor: https://hbrturkiye.com/dergi/insan-gorunumlu-yapay-zeka
+2026-02-18 11:53:14,123 | WARNING | Paywall: https://hbrturkiye.com/dergi/insan-gorunumlu-yapay-zeka
+2026-02-18 11:53:14,130 | INFO | İşleniyor: https://hbrturkiye.com/dergi/insanlar-nasil-calistigini-goremediklerinde-yapay-zekaya-daha-fazla-guvenebilir
+2026-02-18 11:53:16,355 | WARNING | Paywall: https://hbrturkiye.com/dergi/insanlar-nasil-calistigini-goremediklerinde-yapay-zekaya-daha-fazla-guvenebilir
+2026-02-18 11:53:16,365 | INFO | İşleniyor: https://hbrturkiye.com/dergi/konu-chatbot-oldugunda-insanlar-hayvanlar-yerine-robotlari-tercih-ediyor
+2026-02-18 11:53:18,578 | WARNING | Paywall: https://hbrturkiye.com/dergi/konu-chatbot-oldugunda-insanlar-hayvanlar-yerine-robotlari-tercih-ediyor
+2026-02-18 11:53:18,588 | INFO | İşleniyor: https://hbrturkiye.com/dergi/yapay-zeka-is-aramayi-yeniden-sekillendiriyor
+2026-02-18 11:53:20,901 | WARNING | Paywall: https://hbrturkiye.com/dergi/yapay-zeka-is-aramayi-yeniden-sekillendiriyor
+2026-02-18 11:53:20,914 | INFO | İşleniyor: https://hbrturkiye.com/dergi/yapay-zeka-marka-yonetimine-nasil-guc-katabilir
+2026-02-18 11:53:23,030 | WARNING | Paywall: https://hbrturkiye.com/dergi/yapay-zeka-marka-yonetimine-nasil-guc-katabilir
+2026-02-18 11:53:23,043 | INFO | İşleniyor: https://hbrturkiye.com/dergi/yapay-zeka-odakli-girisim-ekosistemi-olusturmali
+2026-02-18 11:53:25,270 | WARNING | Paywall: https://hbrturkiye.com/dergi/yapay-zeka-odakli-girisim-ekosistemi-olusturmali
+2026-02-18 11:53:25,280 | INFO | İşleniyor: https://hbrturkiye.com/dergi/yapay-zekaya-insani-degerler-katin
+2026-02-18 11:53:27,492 | WARNING | Paywall: https://hbrturkiye.com/dergi/yapay-zekaya-insani-degerler-katin
+2026-02-18 11:53:27,504 | INFO | İşleniyor: https://hbrturkiye.com/dergi/yapay-zekayla-oyun-oynamayi-birakin
+2026-02-18 11:53:29,719 | WARNING | Paywall: https://hbrturkiye.com/dergi/yapay-zekayla-oyun-oynamayi-birakin
+2026-02-18 11:53:29,719 | INFO | Bitti. Toplam işlenen: 0
+2026-02-18 12:18:40,264 | INFO | Başlatıldı. base_url=https://hbrturkiye.com topic_path=/konu/yapay-zeka sayfalar=1-1
+2026-02-18 12:18:40,728 | INFO | Sayfa 1 bulundu. url=https://hbrturkiye.com/konu/yapay-zeka/sayfa-1 link_sayisi=19
+2026-02-18 12:18:40,729 | INFO | İşleniyor: https://hbrturkiye.com/blog/2026-da-guvenin-sessiz-devrimi
+2026-02-18 12:18:42,852 | WARNING | Paywall: https://hbrturkiye.com/blog/2026-da-guvenin-sessiz-devrimi
+2026-02-18 12:18:42,852 | INFO | İşleniyor: https://hbrturkiye.com/blog/algoritmadan-kulture-yapay-zeka-caginda-dijital-kalite-devrimi
+2026-02-18 12:18:44,994 | WARNING | Paywall: https://hbrturkiye.com/blog/algoritmadan-kulture-yapay-zeka-caginda-dijital-kalite-devrimi
+2026-02-18 12:18:44,994 | INFO | max-articles limitine ulaşıldı: 2
+2026-02-18 12:21:23,844 | INFO | Başlatıldı. base_url=https://hbrturkiye.com topic_path=/konu/yapay-zeka sayfalar=1-1
+2026-02-18 12:21:24,769 | INFO | Sayfa 1 bulundu. url=https://hbrturkiye.com/konu/yapay-zeka/sayfa-1 link_sayisi=19
+2026-02-18 12:21:24,770 | INFO | İşleniyor: https://hbrturkiye.com/blog/2026-da-guvenin-sessiz-devrimi
+2026-02-18 12:21:26,924 | WARNING | Paywall: https://hbrturkiye.com/blog/2026-da-guvenin-sessiz-devrimi
+2026-02-18 12:21:26,924 | INFO | İşleniyor: https://hbrturkiye.com/blog/algoritmadan-kulture-yapay-zeka-caginda-dijital-kalite-devrimi
+2026-02-18 12:21:29,070 | WARNING | Paywall: https://hbrturkiye.com/blog/algoritmadan-kulture-yapay-zeka-caginda-dijital-kalite-devrimi
+2026-02-18 12:21:29,071 | INFO | max-articles limitine ulaşıldı: 2
+2026-02-18 12:22:58,299 | INFO | Başlatıldı. base_url=https://hbrturkiye.com topic_path=/konu/yapay-zeka sayfalar=1-1
+2026-02-18 12:22:58,781 | INFO | Sayfa 1 bulundu. url=https://hbrturkiye.com/konu/yapay-zeka/sayfa-1 link_sayisi=19
+2026-02-18 12:22:58,782 | INFO | İşleniyor: https://hbrturkiye.com/blog/2026-da-guvenin-sessiz-devrimi
+2026-02-18 12:23:00,917 | WARNING | Paywall: https://hbrturkiye.com/blog/2026-da-guvenin-sessiz-devrimi
+2026-02-18 12:23:00,918 | INFO | İşleniyor: https://hbrturkiye.com/blog/algoritmadan-kulture-yapay-zeka-caginda-dijital-kalite-devrimi
+2026-02-18 12:23:03,068 | WARNING | Paywall: https://hbrturkiye.com/blog/algoritmadan-kulture-yapay-zeka-caginda-dijital-kalite-devrimi
+2026-02-18 12:23:03,068 | INFO | max-articles limitine ulaşıldı: 2
+2026-02-18 12:25:18,854 | INFO | Başlatıldı. base_url=https://hbrturkiye.com topic_path=/konu/yapay-zeka sayfalar=1-1
+2026-02-18 12:25:19,301 | INFO | Sayfa 1 bulundu. url=https://hbrturkiye.com/konu/yapay-zeka/sayfa-1 link_sayisi=19
+2026-02-18 12:25:19,301 | INFO | İşleniyor: https://hbrturkiye.com/blog/2026-da-guvenin-sessiz-devrimi
+2026-02-18 12:25:21,447 | WARNING | Paywall: https://hbrturkiye.com/blog/2026-da-guvenin-sessiz-devrimi
+2026-02-18 12:25:21,447 | INFO | İşleniyor: https://hbrturkiye.com/blog/algoritmadan-kulture-yapay-zeka-caginda-dijital-kalite-devrimi
+2026-02-18 12:25:23,581 | WARNING | Paywall: https://hbrturkiye.com/blog/algoritmadan-kulture-yapay-zeka-caginda-dijital-kalite-devrimi
+2026-02-18 12:25:23,582 | INFO | İşleniyor: https://hbrturkiye.com/blog/hiz-paradoksu-yapay-zeka-caginda-hiz-bir-tercih-degil-hayatta-kalma-meselesi
+2026-02-18 12:25:25,729 | WARNING | Paywall: https://hbrturkiye.com/blog/hiz-paradoksu-yapay-zeka-caginda-hiz-bir-tercih-degil-hayatta-kalma-meselesi
+2026-02-18 12:25:25,729 | INFO | max-articles limitine ulaşıldı: 3
+2026-02-18 12:28:46,481 | INFO | Başlatıldı. base_url=https://hbrturkiye.com topic_path=/konu/yapay-zeka sayfalar=1-1
+2026-02-18 12:28:46,923 | INFO | Sayfa 1 bulundu. url=https://hbrturkiye.com/konu/yapay-zeka/sayfa-1 link_sayisi=19
+2026-02-18 12:28:46,924 | INFO | İşleniyor: https://hbrturkiye.com/blog/2026-da-guvenin-sessiz-devrimi
+2026-02-18 12:28:49,056 | WARNING | Paywall: https://hbrturkiye.com/blog/2026-da-guvenin-sessiz-devrimi
+2026-02-18 12:28:49,056 | INFO | İşleniyor: https://hbrturkiye.com/blog/algoritmadan-kulture-yapay-zeka-caginda-dijital-kalite-devrimi
+2026-02-18 12:28:51,197 | WARNING | Paywall: https://hbrturkiye.com/blog/algoritmadan-kulture-yapay-zeka-caginda-dijital-kalite-devrimi
+2026-02-18 12:28:51,197 | INFO | İşleniyor: https://hbrturkiye.com/blog/hiz-paradoksu-yapay-zeka-caginda-hiz-bir-tercih-degil-hayatta-kalma-meselesi
+2026-02-18 12:28:53,350 | WARNING | Paywall: https://hbrturkiye.com/blog/hiz-paradoksu-yapay-zeka-caginda-hiz-bir-tercih-degil-hayatta-kalma-meselesi
+2026-02-18 12:28:53,350 | INFO | İşleniyor: https://hbrturkiye.com/blog/yapay-zeka-caginin-moda-kurbanlari
+2026-02-18 12:28:55,611 | WARNING | Paywall: https://hbrturkiye.com/blog/yapay-zeka-caginin-moda-kurbanlari
+2026-02-18 12:28:55,612 | INFO | İşleniyor: https://hbrturkiye.com/blog/yapay-zeka-insan-becerilerine-neden-daha-cok-ihtiyac-duyuyor
+2026-02-18 12:28:57,755 | WARNING | Paywall: https://hbrturkiye.com/blog/yapay-zeka-insan-becerilerine-neden-daha-cok-ihtiyac-duyuyor
+2026-02-18 12:28:57,755 | INFO | max-articles limitine ulaşıldı: 5
+2026-02-18 12:37:39,908 | INFO | Başlatıldı.
+2026-02-18 12:37:43,820 | INFO | İşleniyor: https://hbrturkiye.com/blog/2026-da-guvenin-sessiz-devrimi
+2026-02-18 12:37:45,944 | INFO | İşleniyor: https://hbrturkiye.com/blog/algoritmadan-kulture-yapay-zeka-caginda-dijital-kalite-devrimi
+2026-02-18 12:37:48,092 | INFO | İşleniyor: https://hbrturkiye.com/blog/hiz-paradoksu-yapay-zeka-caginda-hiz-bir-tercih-degil-hayatta-kalma-meselesi
+2026-02-18 12:37:50,243 | INFO | İşleniyor: https://hbrturkiye.com/blog/yapay-zeka-caginin-moda-kurbanlari
+2026-02-18 12:37:52,503 | INFO | İşleniyor: https://hbrturkiye.com/blog/yapay-zeka-insan-becerilerine-neden-daha-cok-ihtiyac-duyuyor
+2026-02-18 12:37:54,660 | INFO | İşleniyor: https://hbrturkiye.com/blog/yapay-zeka-kaygisi-dusmaniniz-degil-en-buyuk-kaldiraciniz-olabilir
+2026-02-18 12:37:56,808 | INFO | İşleniyor: https://hbrturkiye.com/blog/yapay-zeka-mi-robotlar-mi-perakende-sektorunun-gelecegini-kim-belirleyecek
+2026-02-18 12:37:58,960 | INFO | İşleniyor: https://hbrturkiye.com/blog/yapay-zeka-programcilarin-onemini-artiriyor
+2026-02-18 12:38:01,104 | INFO | İşleniyor: https://hbrturkiye.com/blog/yapay-zeka-yarisinda-halusinasyonu-sirketler-goruyor-olabilir-mi
+2026-02-18 12:38:03,255 | INFO | İşleniyor: https://hbrturkiye.com/blog/yapay-zekayi-yonetmek-yardimci-pilot-yanilgisindan-cikis
+2026-02-18 12:38:05,404 | INFO | İşleniyor: https://hbrturkiye.com/dergi/agir-makine-endustrisi-yapay-zekayla-tanisiyor
+2026-02-18 12:38:07,620 | INFO | İşleniyor: https://hbrturkiye.com/dergi/insan-gorunumlu-yapay-zeka
+2026-02-18 12:38:09,854 | INFO | İşleniyor: https://hbrturkiye.com/dergi/insanlar-nasil-calistigini-goremediklerinde-yapay-zekaya-daha-fazla-guvenebilir
+2026-02-18 12:38:12,086 | INFO | İşleniyor: https://hbrturkiye.com/dergi/konu-chatbot-oldugunda-insanlar-hayvanlar-yerine-robotlari-tercih-ediyor
+2026-02-18 12:38:14,290 | INFO | İşleniyor: https://hbrturkiye.com/dergi/yapay-zeka-is-aramayi-yeniden-sekillendiriyor
+2026-02-18 12:38:16,610 | INFO | İşleniyor: https://hbrturkiye.com/dergi/yapay-zeka-marka-yonetimine-nasil-guc-katabilir
+2026-02-18 12:38:18,726 | INFO | İşleniyor: https://hbrturkiye.com/dergi/yapay-zeka-odakli-girisim-ekosistemi-olusturmali
+2026-02-18 12:38:20,956 | INFO | İşleniyor: https://hbrturkiye.com/dergi/yapay-zekaya-insani-degerler-katin
+2026-02-18 12:38:23,165 | INFO | İşleniyor: https://hbrturkiye.com/dergi/yapay-zekayla-oyun-oynamayi-birakin
+2026-02-18 12:38:27,587 | INFO | İşleniyor: https://hbrturkiye.com/blog/2026-nin-gercek-kirilma-noktasi-yapay-zekadan-organizasyonel-zekaya-gecis
+2026-02-18 12:38:29,711 | INFO | İşleniyor: https://hbrturkiye.com/blog/2026-ya-hazir-misiniz-yapay-zeka-donusumunde-kararsizliktan-aksiyona-gecis
+2026-02-18 12:38:31,873 | INFO | İşleniyor: https://hbrturkiye.com/blog/2026-ya-merhaba-teknoloji-ve-insan-beyni-arasinda-yeni-denge
+2026-02-18 12:38:34,014 | INFO | İşleniyor: https://hbrturkiye.com/blog/bankaciligin-rotasi-yapay-zeka-gomulu-finans-ve-kapsayicilik-cagi
+2026-02-18 12:38:36,169 | INFO | İşleniyor: https://hbrturkiye.com/blog/kendi-yapay-zeka-modellerini-gelistiren-kurumlar-icin-bir-yol-haritasi
+2026-02-18 12:38:38,330 | INFO | İşleniyor: https://hbrturkiye.com/blog/sohbeti-yapay-zeka-baslatirsa-ne-olur
+2026-02-18 12:38:40,468 | INFO | İşleniyor: https://hbrturkiye.com/blog/yapay-zekada-guven-hiz-ve-uyum-icin-veri-alanlarinin-onemi
+2026-02-18 12:38:42,611 | INFO | İşleniyor: https://hbrturkiye.com/blog/yapay-zekayi-can-simidi-sanip-icinde-bogulmak
+2026-02-18 12:38:44,759 | INFO | İşleniyor: https://hbrturkiye.com/blog/yeni-luks-insan-emegi
+2026-02-18 12:38:46,913 | INFO | İşleniyor: https://hbrturkiye.com/dergi/agir-makine-endustrisi-yapay-zekayla-tanisiyor
+2026-02-18 12:38:49,147 | INFO | İşleniyor: https://hbrturkiye.com/dergi/insan-gorunumlu-yapay-zeka
+2026-02-18 12:38:51,364 | INFO | İşleniyor: https://hbrturkiye.com/dergi/insanlar-nasil-calistigini-goremediklerinde-yapay-zekaya-daha-fazla-guvenebilir
+2026-02-18 12:38:53,588 | INFO | İşleniyor: https://hbrturkiye.com/dergi/konu-chatbot-oldugunda-insanlar-hayvanlar-yerine-robotlari-tercih-ediyor
+2026-02-18 12:38:55,807 | INFO | İşleniyor: https://hbrturkiye.com/dergi/yapay-zeka-is-aramayi-yeniden-sekillendiriyor
+2026-02-18 12:38:58,029 | INFO | İşleniyor: https://hbrturkiye.com/dergi/yapay-zeka-marka-yonetimine-nasil-guc-katabilir
+2026-02-18 12:39:00,258 | INFO | İşleniyor: https://hbrturkiye.com/dergi/yapay-zeka-odakli-girisim-ekosistemi-olusturmali
+2026-02-18 12:39:02,494 | INFO | İşleniyor: https://hbrturkiye.com/dergi/yapay-zekaya-insani-degerler-katin
+2026-02-18 12:39:04,711 | INFO | İşleniyor: https://hbrturkiye.com/dergi/yapay-zekayla-oyun-oynamayi-birakin
+2026-02-18 12:39:06,935 | INFO | İşleniyor: https://hbrturkiye.com/dergi/yetenek-avantaji-deger-katiyor
+2026-02-18 12:39:09,143 | INFO | Bitti attempted=38 done=0
+2026-02-18 20:41:34,668 | INFO | Başlatıldı. base_url=https://hbrturkiye.com topic=/konu/yapay-zeka pages=1-4
+2026-02-18 20:41:35,154 | INFO | Sayfa 1: 21 link
+2026-02-18 20:41:37,329 | WARNING | Paywall partial: https://hbrturkiye.com/blog/2026-da-guvenin-sessiz-devrimi
+2026-02-18 20:41:39,497 | WARNING | Paywall partial: https://hbrturkiye.com/blog/algoritmadan-kulture-yapay-zeka-caginda-dijital-kalite-devrimi
+2026-02-18 20:41:41,654 | WARNING | Paywall partial: https://hbrturkiye.com/blog/hiz-paradoksu-yapay-zeka-caginda-hiz-bir-tercih-degil-hayatta-kalma-meselesi
+2026-02-18 20:41:43,906 | WARNING | Paywall partial: https://hbrturkiye.com/blog/yapay-zeka-caginin-moda-kurbanlari
+2026-02-18 20:41:46,068 | WARNING | Paywall partial: https://hbrturkiye.com/blog/yapay-zeka-insan-becerilerine-neden-daha-cok-ihtiyac-duyuyor
+2026-02-18 20:41:48,238 | WARNING | Paywall partial: https://hbrturkiye.com/blog/yapay-zeka-kaygisi-dusmaniniz-degil-en-buyuk-kaldiraciniz-olabilir
+2026-02-18 20:41:50,395 | WARNING | Paywall partial: https://hbrturkiye.com/blog/yapay-zeka-mi-robotlar-mi-perakende-sektorunun-gelecegini-kim-belirleyecek
+2026-02-18 20:41:52,549 | WARNING | Paywall partial: https://hbrturkiye.com/blog/yapay-zeka-programcilarin-onemini-artiriyor
+2026-02-18 20:41:54,692 | WARNING | Paywall partial: https://hbrturkiye.com/blog/yapay-zeka-yarisinda-halusinasyonu-sirketler-goruyor-olabilir-mi
+2026-02-18 20:41:56,857 | WARNING | Paywall partial: https://hbrturkiye.com/blog/yapay-zekayi-yonetmek-yardimci-pilot-yanilgisindan-cikis
+2026-02-18 20:41:59,094 | WARNING | Paywall partial: https://hbrturkiye.com/dergi/agir-makine-endustrisi-yapay-zekayla-tanisiyor
+2026-02-18 20:42:01,366 | WARNING | Paywall partial: https://hbrturkiye.com/dergi/insan-gorunumlu-yapay-zeka
+2026-02-18 20:42:03,546 | WARNING | Paywall partial: https://hbrturkiye.com/dergi/insanlar-nasil-calistigini-goremediklerinde-yapay-zekaya-daha-fazla-guvenebilir
+2026-02-18 20:42:05,785 | WARNING | Paywall partial: https://hbrturkiye.com/dergi/konu-chatbot-oldugunda-insanlar-hayvanlar-yerine-robotlari-tercih-ediyor
+2026-02-18 20:42:08,157 | WARNING | Paywall partial: https://hbrturkiye.com/dergi/yapay-zeka-is-aramayi-yeniden-sekillendiriyor
+2026-02-18 20:42:10,278 | WARNING | Paywall partial: https://hbrturkiye.com/dergi/yapay-zeka-marka-yonetimine-nasil-guc-katabilir
+2026-02-18 20:42:12,497 | WARNING | Paywall partial: https://hbrturkiye.com/dergi/yapay-zeka-odakli-girisim-ekosistemi-olusturmali
+2026-02-18 20:42:14,716 | WARNING | Paywall partial: https://hbrturkiye.com/dergi/yapay-zeka-yasasi-etik-ve-guvenilir-kullanim-sagliyor
+2026-02-18 20:42:16,952 | WARNING | Paywall partial: https://hbrturkiye.com/dergi/yapay-zekaya-insani-degerler-katin
+2026-02-18 20:42:19,186 | WARNING | Paywall partial: https://hbrturkiye.com/dergi/yapay-zekayla-oyun-oynamayi-birakin
+2026-02-18 20:42:21,275 | INFO | AI MapReduce chunk sayısı: 1
+2026-02-18 20:42:22,028 | WARNING | AI retry 1/3
+2026-02-18 20:42:23,172 | WARNING | AI retry 2/3
+2026-02-18 20:42:25,291 | WARNING | AI retry 3/3
+2026-02-18 20:42:29,306 | ERROR | AI hatası: https://hbrturkiye.com/kisisel-verilerin-korunmasi | AI çağrısı başarısız: Gemini API hatası: 429 - {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \n* Quota ex
+2026-02-18 20:42:29,604 | INFO | Sayfa 2: 21 link
+2026-02-18 20:42:31,783 | WARNING | Paywall partial: https://hbrturkiye.com/blog/2026-nin-gercek-kirilma-noktasi-yapay-zekadan-organizasyonel-zekaya-gecis
+2026-02-18 20:42:33,964 | WARNING | Paywall partial: https://hbrturkiye.com/blog/2026-ya-hazir-misiniz-yapay-zeka-donusumunde-kararsizliktan-aksiyona-gecis
+2026-02-18 20:42:36,099 | WARNING | Paywall partial: https://hbrturkiye.com/blog/2026-ya-merhaba-teknoloji-ve-insan-beyni-arasinda-yeni-denge
+2026-02-18 20:42:38,270 | WARNING | Paywall partial: https://hbrturkiye.com/blog/bankaciligin-rotasi-yapay-zeka-gomulu-finans-ve-kapsayicilik-cagi
+2026-02-18 20:42:40,446 | WARNING | Paywall partial: https://hbrturkiye.com/blog/kendi-yapay-zeka-modellerini-gelistiren-kurumlar-icin-bir-yol-haritasi
+2026-02-18 20:42:42,622 | WARNING | Paywall partial: https://hbrturkiye.com/blog/sohbeti-yapay-zeka-baslatirsa-ne-olur
+2026-02-18 20:42:44,728 | WARNING | Paywall partial: https://hbrturkiye.com/blog/yapay-zekada-guven-hiz-ve-uyum-icin-veri-alanlarinin-onemi
+2026-02-18 20:42:46,881 | WARNING | Paywall partial: https://hbrturkiye.com/blog/yapay-zekayi-can-simidi-sanip-icinde-bogulmak
+2026-02-18 20:42:49,029 | WARNING | Paywall partial: https://hbrturkiye.com/blog/yeni-luks-insan-emegi
+2026-02-18 20:42:51,260 | WARNING | Paywall partial: https://hbrturkiye.com/dergi/agir-makine-endustrisi-yapay-zekayla-tanisiyor
+2026-02-18 20:42:53,503 | WARNING | Paywall partial: https://hbrturkiye.com/dergi/insan-gorunumlu-yapay-zeka
+2026-02-18 20:42:55,753 | WARNING | Paywall partial: https://hbrturkiye.com/dergi/insanlar-nasil-calistigini-goremediklerinde-yapay-zekaya-daha-fazla-guvenebilir
+2026-02-18 20:42:57,955 | WARNING | Paywall partial: https://hbrturkiye.com/dergi/konu-chatbot-oldugunda-insanlar-hayvanlar-yerine-robotlari-tercih-ediyor
+2026-02-18 20:43:00,191 | WARNING | Paywall partial: https://hbrturkiye.com/dergi/yapay-zeka-is-aramayi-yeniden-sekillendiriyor
+2026-02-18 20:43:02,433 | WARNING | Paywall partial: https://hbrturkiye.com/dergi/yapay-zeka-marka-yonetimine-nasil-guc-katabilir
+2026-02-18 20:43:04,649 | WARNING | Paywall partial: https://hbrturkiye.com/dergi/yapay-zeka-odakli-girisim-ekosistemi-olusturmali
+2026-02-18 20:43:06,903 | WARNING | Paywall partial: https://hbrturkiye.com/dergi/yapay-zeka-yasasi-etik-ve-guvenilir-kullanim-sagliyor
+2026-02-18 20:43:09,123 | WARNING | Paywall partial: https://hbrturkiye.com/dergi/yapay-zekaya-insani-degerler-katin
+2026-02-18 20:43:11,343 | WARNING | Paywall partial: https://hbrturkiye.com/dergi/yapay-zekayla-oyun-oynamayi-birakin
+2026-02-18 20:43:11,344 | INFO | max-articles limitine ulaşıldı: 40
+2026-02-18 20:43:11,344 | INFO | Bitti attempted=40 done=1 ai_done=0
+2026-02-18 20:43:48,988 | INFO | Başlatıldı. base_url=https://hbrturkiye.com topic=/konu/yapay-zeka pages=1-2
+2026-02-18 20:43:49,444 | INFO | Sayfa 1: 21 link
+2026-02-18 20:43:51,620 | WARNING | Paywall partial: https://hbrturkiye.com/blog/2026-da-guvenin-sessiz-devrimi
+2026-02-18 20:43:53,760 | WARNING | Paywall partial: https://hbrturkiye.com/blog/algoritmadan-kulture-yapay-zeka-caginda-dijital-kalite-devrimi
+2026-02-18 20:43:55,906 | WARNING | Paywall partial: https://hbrturkiye.com/blog/hiz-paradoksu-yapay-zeka-caginda-hiz-bir-tercih-degil-hayatta-kalma-meselesi
+2026-02-18 20:43:58,148 | WARNING | Paywall partial: https://hbrturkiye.com/blog/yapay-zeka-caginin-moda-kurbanlari
+2026-02-18 20:44:00,301 | WARNING | Paywall partial: https://hbrturkiye.com/blog/yapay-zeka-insan-becerilerine-neden-daha-cok-ihtiyac-duyuyor
+2026-02-18 20:44:02,449 | WARNING | Paywall partial: https://hbrturkiye.com/blog/yapay-zeka-kaygisi-dusmaniniz-degil-en-buyuk-kaldiraciniz-olabilir
+2026-02-18 20:44:04,600 | WARNING | Paywall partial: https://hbrturkiye.com/blog/yapay-zeka-mi-robotlar-mi-perakende-sektorunun-gelecegini-kim-belirleyecek
+2026-02-18 20:44:06,737 | WARNING | Paywall partial: https://hbrturkiye.com/blog/yapay-zeka-programcilarin-onemini-artiriyor
+2026-02-18 20:44:08,866 | WARNING | Paywall partial: https://hbrturkiye.com/blog/yapay-zeka-yarisinda-halusinasyonu-sirketler-goruyor-olabilir-mi
+2026-02-18 20:44:10,998 | WARNING | Paywall partial: https://hbrturkiye.com/blog/yapay-zekayi-yonetmek-yardimci-pilot-yanilgisindan-cikis
+2026-02-18 20:44:13,232 | WARNING | Paywall partial: https://hbrturkiye.com/dergi/agir-makine-endustrisi-yapay-zekayla-tanisiyor
+2026-02-18 20:44:15,502 | WARNING | Paywall partial: https://hbrturkiye.com/dergi/insan-gorunumlu-yapay-zeka
+2026-02-18 20:44:17,663 | WARNING | Paywall partial: https://hbrturkiye.com/dergi/insanlar-nasil-calistigini-goremediklerinde-yapay-zekaya-daha-fazla-guvenebilir
+2026-02-18 20:44:19,896 | WARNING | Paywall partial: https://hbrturkiye.com/dergi/konu-chatbot-oldugunda-insanlar-hayvanlar-yerine-robotlari-tercih-ediyor
+2026-02-18 20:44:22,160 | WARNING | Paywall partial: https://hbrturkiye.com/dergi/yapay-zeka-is-aramayi-yeniden-sekillendiriyor
+2026-02-18 20:44:24,317 | WARNING | Paywall partial: https://hbrturkiye.com/dergi/yapay-zeka-marka-yonetimine-nasil-guc-katabilir
+2026-02-18 20:44:26,545 | WARNING | Paywall partial: https://hbrturkiye.com/dergi/yapay-zeka-odakli-girisim-ekosistemi-olusturmali
+2026-02-18 20:44:28,774 | WARNING | Paywall partial: https://hbrturkiye.com/dergi/yapay-zeka-yasasi-etik-ve-guvenilir-kullanim-sagliyor
+2026-02-18 20:44:30,974 | WARNING | Paywall partial: https://hbrturkiye.com/dergi/yapay-zekaya-insani-degerler-katin
+2026-02-18 20:44:33,187 | WARNING | Paywall partial: https://hbrturkiye.com/dergi/yapay-zekayla-oyun-oynamayi-birakin
+2026-02-18 20:44:35,281 | INFO | AI MapReduce chunk sayısı: 1
+2026-02-18 20:44:36,063 | WARNING | AI retry 1/3
+2026-02-18 20:44:37,203 | WARNING | AI retry 2/3
+2026-02-18 20:44:39,323 | WARNING | AI retry 3/3
+2026-02-18 20:44:43,324 | WARNING | AI servis hatası nedeniyle yerel fallback analiz kullanılıyor.
+2026-02-18 20:44:43,347 | INFO | AI + Markdown başarılı: https://hbrturkiye.com/kisisel-verilerin-korunmasi -> C:\Users\u2133568\Desktop\VisualCode_Dosyalar\HBR_AI_Scraper\output\Stratejik_Yonetim\Kişisel Verilerin İşlenmesine İlişkin Aydınlatma ve Rıza Metni - Yönetim ve Toplum Perspektifi.md
+2026-02-18 20:44:43,654 | INFO | Sayfa 2: 21 link
+2026-02-18 20:44:45,769 | WARNING | Paywall partial: https://hbrturkiye.com/blog/2026-nin-gercek-kirilma-noktasi-yapay-zekadan-organizasyonel-zekaya-gecis
+2026-02-18 20:44:47,929 | WARNING | Paywall partial: https://hbrturkiye.com/blog/2026-ya-hazir-misiniz-yapay-zeka-donusumunde-kararsizliktan-aksiyona-gecis
+2026-02-18 20:44:50,065 | WARNING | Paywall partial: https://hbrturkiye.com/blog/2026-ya-merhaba-teknoloji-ve-insan-beyni-arasinda-yeni-denge
+2026-02-18 20:44:52,214 | WARNING | Paywall partial: https://hbrturkiye.com/blog/bankaciligin-rotasi-yapay-zeka-gomulu-finans-ve-kapsayicilik-cagi
+2026-02-18 20:44:52,214 | INFO | max-articles limitine ulaşıldı: 25
+2026-02-18 20:44:52,214 | INFO | Bitti attempted=25 done=1 ai_done=1
+2026-02-18 20:55:56,631 | INFO | Başlatıldı. base_url=https://hbrturkiye.com topic=/konu/yapay-zeka pages=1-2
+2026-02-18 20:55:57,214 | INFO | Sayfa 1: 21 link
+2026-02-18 20:55:59,371 | WARNING | Paywall partial: https://hbrturkiye.com/blog/2026-da-guvenin-sessiz-devrimi
+2026-02-18 20:56:01,526 | WARNING | Paywall partial: https://hbrturkiye.com/blog/algoritmadan-kulture-yapay-zeka-caginda-dijital-kalite-devrimi
+2026-02-18 20:56:03,668 | WARNING | Paywall partial: https://hbrturkiye.com/blog/hiz-paradoksu-yapay-zeka-caginda-hiz-bir-tercih-degil-hayatta-kalma-meselesi
+2026-02-18 20:56:05,944 | WARNING | Paywall partial: https://hbrturkiye.com/blog/yapay-zeka-caginin-moda-kurbanlari
+2026-02-18 20:56:08,095 | WARNING | Paywall partial: https://hbrturkiye.com/blog/yapay-zeka-insan-becerilerine-neden-daha-cok-ihtiyac-duyuyor
+2026-02-18 20:56:10,244 | WARNING | Paywall partial: https://hbrturkiye.com/blog/yapay-zeka-kaygisi-dusmaniniz-degil-en-buyuk-kaldiraciniz-olabilir
+2026-02-18 20:56:12,394 | WARNING | Paywall partial: https://hbrturkiye.com/blog/yapay-zeka-mi-robotlar-mi-perakende-sektorunun-gelecegini-kim-belirleyecek
+2026-02-18 20:56:14,552 | WARNING | Paywall partial: https://hbrturkiye.com/blog/yapay-zeka-programcilarin-onemini-artiriyor
+2026-02-18 20:56:16,690 | WARNING | Paywall partial: https://hbrturkiye.com/blog/yapay-zeka-yarisinda-halusinasyonu-sirketler-goruyor-olabilir-mi
+2026-02-18 20:56:18,823 | WARNING | Paywall partial: https://hbrturkiye.com/blog/yapay-zekayi-yonetmek-yardimci-pilot-yanilgisindan-cikis
+2026-02-18 20:56:21,057 | WARNING | Paywall partial: https://hbrturkiye.com/dergi/agir-makine-endustrisi-yapay-zekayla-tanisiyor
+2026-02-18 20:56:23,320 | WARNING | Paywall partial: https://hbrturkiye.com/dergi/insan-gorunumlu-yapay-zeka
+2026-02-18 20:56:25,511 | WARNING | Paywall partial: https://hbrturkiye.com/dergi/insanlar-nasil-calistigini-goremediklerinde-yapay-zekaya-daha-fazla-guvenebilir
+2026-02-18 20:56:27,722 | WARNING | Paywall partial: https://hbrturkiye.com/dergi/konu-chatbot-oldugunda-insanlar-hayvanlar-yerine-robotlari-tercih-ediyor
+2026-02-18 20:56:30,061 | WARNING | Paywall partial: https://hbrturkiye.com/dergi/yapay-zeka-is-aramayi-yeniden-sekillendiriyor
+2026-02-18 20:56:32,168 | WARNING | Paywall partial: https://hbrturkiye.com/dergi/yapay-zeka-marka-yonetimine-nasil-guc-katabilir
+2026-02-18 20:56:34,372 | WARNING | Paywall partial: https://hbrturkiye.com/dergi/yapay-zeka-odakli-girisim-ekosistemi-olusturmali
+2026-02-18 20:56:36,584 | WARNING | Paywall partial: https://hbrturkiye.com/dergi/yapay-zeka-yasasi-etik-ve-guvenilir-kullanim-sagliyor
+2026-02-18 20:56:38,792 | WARNING | Paywall partial: https://hbrturkiye.com/dergi/yapay-zekaya-insani-degerler-katin
+2026-02-18 20:56:41,021 | WARNING | Paywall partial: https://hbrturkiye.com/dergi/yapay-zekayla-oyun-oynamayi-birakin
+2026-02-18 20:56:41,022 | INFO | max-articles limitine ulaşıldı: 20
+2026-02-18 20:56:41,022 | INFO | Bitti attempted=20 done=0 ai_done=0
+2026-02-19 09:34:12,015 | INFO | Başlatıldı. base_url=https://hbrturkiye.com topic=/konu/yapay-zeka pages=1-1
+2026-02-19 09:34:12,877 | INFO | Sayfa 1: 21 link
+2026-02-19 09:34:15,036 | WARNING | Paywall partial: https://hbrturkiye.com/blog/2026-da-guvenin-sessiz-devrimi
+2026-02-19 09:34:17,175 | WARNING | Paywall partial: https://hbrturkiye.com/blog/algoritmadan-kulture-yapay-zeka-caginda-dijital-kalite-devrimi
+2026-02-19 09:34:19,322 | WARNING | Paywall partial: https://hbrturkiye.com/blog/hiz-paradoksu-yapay-zeka-caginda-hiz-bir-tercih-degil-hayatta-kalma-meselesi
+2026-02-19 09:34:21,593 | WARNING | Paywall partial: https://hbrturkiye.com/blog/yapay-zeka-caginin-moda-kurbanlari
+2026-02-19 09:34:23,723 | WARNING | Paywall partial: https://hbrturkiye.com/blog/yapay-zeka-insan-becerilerine-neden-daha-cok-ihtiyac-duyuyor
+2026-02-19 09:34:23,723 | INFO | max-articles limitine ulaşıldı: 5
+2026-02-19 09:34:23,723 | INFO | Bitti attempted=5 done=0 ai_done=0
+2026-02-19 10:09:29,605 | INFO | Başlatıldı. base_url=https://hbrturkiye.com topic=/konu/yapay-zeka pages=1-1
+2026-02-19 10:09:30,029 | INFO | Sayfa 1: 21 link
+2026-02-19 10:09:32,183 | WARNING | Paywall partial: https://hbrturkiye.com/blog/2026-da-guvenin-sessiz-devrimi
+2026-02-19 10:09:34,311 | WARNING | Paywall partial: https://hbrturkiye.com/blog/algoritmadan-kulture-yapay-zeka-caginda-dijital-kalite-devrimi
+2026-02-19 10:09:36,451 | WARNING | Paywall partial: https://hbrturkiye.com/blog/hiz-paradoksu-yapay-zeka-caginda-hiz-bir-tercih-degil-hayatta-kalma-meselesi
+2026-02-19 10:09:38,685 | WARNING | Paywall partial: https://hbrturkiye.com/blog/yapay-zeka-caginin-moda-kurbanlari
+2026-02-19 10:09:40,830 | WARNING | Paywall partial: https://hbrturkiye.com/blog/yapay-zeka-insan-becerilerine-neden-daha-cok-ihtiyac-duyuyor
+2026-02-19 10:09:40,830 | INFO | max-articles limitine ulaşıldı: 5
+2026-02-19 10:09:40,830 | INFO | Bitti attempted=5 done=0 ai_done=0

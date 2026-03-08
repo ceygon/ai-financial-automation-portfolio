@@ -1,0 +1,93 @@
+2025-04-22 15:33:07,520 - ERROR - API anahtarlarý okunamadý: [Errno 2] No such file or directory: 'api_keys.txt'
+2025-04-22 15:33:41,347 - INFO - Binance Spot baðlantýsý baþarýyla kuruldu.
+2025-04-22 15:33:49,509 - INFO - Fiyatlar baþarýyla çekildi: {'BTCUSDT': 88772.81, 'BTCTRY': 3393793.0, 'USDTTRY': 38.23, 'PAXGBTC': 0.03914, 'PAXGUSDT': 3474.0, 'PAXGTRY': 132860.0}
+2025-04-22 15:33:49,812 - INFO - BTC bakiyesi: 0.00920615
+2025-04-22 15:45:29,791 - INFO - Binance Spot baðlantýsý baþarýyla kuruldu.
+2025-04-22 15:45:34,941 - ERROR - PAXGTRY fiyatýný çekerken hata: binance does not have market symbol PAXGTRY
+2025-04-22 15:45:36,695 - WARNING - Bazý pariteler çekilemedi: {'PAXGTRY'}
+2025-04-22 15:45:47,017 - INFO - Fiyatlar baþarýyla çekildi: {'BTCUSDT': 88792.46, 'BTCTRY': 3394822.0, 'USDTTRY': 38.23, 'PAXGBTC': 0.03904, 'PAXGUSDT': 3464.0, 'PAXGTRY': 132457.0}
+2025-04-22 15:45:47,315 - INFO - BTC bakiyesi: 0.00920615
+2025-04-22 15:45:47,317 - INFO - USDT bakiyesi: 369.04374754
+2025-04-22 15:45:47,327 - INFO - TRY bakiyesi: 0.00000000
+2025-04-22 15:54:32,573 - INFO - Binance Spot baðlantýsý baþarýyla kuruldu.
+2025-04-22 15:54:39,191 - INFO - Fiyatlar baþarýyla çekildi: {'BTCUSDT': 88855.79, 'BTCTRY': 3397044.0, 'USDTTRY': 38.23, 'PAXGBTC': 0.03881, 'PAXGUSDT': 3449.0}
+2025-04-22 15:54:39,481 - INFO - BTC bakiyesi: 0.00920615
+2025-04-22 15:54:39,482 - INFO - USDT bakiyesi: 369.04374754
+2025-04-22 15:54:39,487 - INFO - TRY bakiyesi: 0.00000000
+2025-04-22 15:54:39,490 - ERROR - Beklenmeyen hata: 
+2025-04-22 15:54:49,802 - INFO - Fiyatlar baþarýyla çekildi: {'BTCUSDT': 88855.79, 'BTCTRY': 3397044.0, 'USDTTRY': 38.23, 'PAXGBTC': 0.03881, 'PAXGUSDT': 3450.0}
+2025-04-22 15:54:50,098 - INFO - BTC bakiyesi: 0.00920615
+2025-04-22 15:54:50,098 - INFO - USDT bakiyesi: 369.04374754
+2025-04-22 15:54:50,099 - INFO - TRY bakiyesi: 0.00000000
+2025-04-22 15:54:50,101 - ERROR - Beklenmeyen hata: 
+2025-04-22 15:55:00,412 - INFO - Fiyatlar baþarýyla çekildi: {'BTCUSDT': 88855.79, 'BTCTRY': 3396953.0, 'USDTTRY': 38.23, 'PAXGBTC': 0.03881, 'PAXGUSDT': 3451.0}
+2025-04-22 15:55:00,704 - INFO - BTC bakiyesi: 0.00920615
+2025-04-22 15:55:00,705 - INFO - USDT bakiyesi: 369.04374754
+2025-04-22 15:55:00,706 - INFO - TRY bakiyesi: 0.00000000
+2025-04-22 15:55:00,708 - ERROR - Beklenmeyen hata: 
+2025-04-22 15:55:11,191 - INFO - Binance Spot baðlantýsý baþarýyla kuruldu.
+2025-04-22 15:55:17,397 - INFO - Fiyatlar baþarýyla çekildi: {'BTCUSDT': 88855.79, 'BTCTRY': 3396279.0, 'USDTTRY': 38.22, 'PAXGBTC': 0.03881, 'PAXGUSDT': 3452.0}
+2025-04-22 15:55:17,684 - INFO - BTC bakiyesi: 0.00920615
+2025-04-22 15:55:17,685 - INFO - USDT bakiyesi: 369.04374754
+2025-04-22 15:55:17,690 - INFO - TRY bakiyesi: 0.00000000
+2025-04-22 15:55:17,695 - ERROR - Beklenmeyen hata: 
+2025-04-22 15:55:28,010 - INFO - Fiyatlar baþarýyla çekildi: {'BTCUSDT': 88839.62, 'BTCTRY': 3396279.0, 'USDTTRY': 38.23, 'PAXGBTC': 0.03881, 'PAXGUSDT': 3451.0}
+2025-04-22 15:55:28,307 - INFO - BTC bakiyesi: 0.00920615
+2025-04-22 15:55:28,307 - INFO - USDT bakiyesi: 369.04374754
+2025-04-22 15:55:28,308 - INFO - TRY bakiyesi: 0.00000000
+2025-04-22 15:55:28,313 - ERROR - Beklenmeyen hata: 
+2025-04-22 15:55:38,632 - INFO - Fiyatlar baþarýyla çekildi: {'BTCUSDT': 88839.62, 'BTCTRY': 3395952.0, 'USDTTRY': 38.22, 'PAXGBTC': 0.03881, 'PAXGUSDT': 3452.0}
+2025-04-22 15:55:38,924 - INFO - BTC bakiyesi: 0.00920615
+2025-04-22 15:55:38,925 - INFO - USDT bakiyesi: 369.04374754
+2025-04-22 15:55:38,925 - INFO - TRY bakiyesi: 0.00000000
+2025-04-22 15:55:38,930 - ERROR - Beklenmeyen hata: 
+2025-04-22 15:55:49,261 - INFO - Fiyatlar baþarýyla çekildi: {'BTCUSDT': 88871.51, 'BTCTRY': 3397220.0, 'USDTTRY': 38.23, 'PAXGBTC': 0.03881, 'PAXGUSDT': 3452.0}
+2025-04-22 15:55:49,558 - INFO - BTC bakiyesi: 0.00920615
+2025-04-22 15:55:49,559 - INFO - USDT bakiyesi: 369.04374754
+2025-04-22 15:55:49,564 - INFO - TRY bakiyesi: 0.00000000
+2025-04-22 15:55:49,569 - ERROR - Beklenmeyen hata: 
+2025-04-22 16:08:00,274 - INFO - Binance Spot baðlantýsý baþarýyla kuruldu.
+2025-04-22 16:08:05,222 - ERROR - PAXGBTC fiyatýný çekerken hata: binance does not have market symbol PAXGBTC
+2025-04-22 16:08:06,602 - WARNING - Bazý pariteler çekilemedi: {'PAXGBTC'}
+2025-04-22 16:08:16,922 - INFO - Fiyatlar baþarýyla çekildi: {'BTCUSDT': 89240.0, 'BTCTRY': 3412000.0, 'USDTTRY': 38.23, 'PAXGBTC': 0.0386, 'PAXGUSDT': 3453.0}
+2025-04-22 16:08:17,221 - INFO - BTC bakiyesi: 0.00920615
+2025-04-22 16:08:17,222 - INFO - USDT bakiyesi: 1349.06274754
+2025-04-22 16:08:17,225 - INFO - TRY bakiyesi: 0.00000000
+2025-04-22 16:08:17,234 - ERROR - Sonuçlar yazdýrýlýrken hata: 
+Traceback (most recent call last):
+  File "C:\Users\u2133568\Desktop\VisualCode_Dosyalar\PAXG\PAXG_APILI_ALIMYAPAN.py", line 293, in print_conversion_results
+    direct_route = next(r for r in results["routes"] if r["start"] == route["start"] and "Doðrudan" in r["path"])
+                   ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+StopIteration
+
+2025-04-22 16:08:57,569 - ERROR - Minimum iþlem miktarý kontrolü baþarýsýz: 'BTCUSDT'
+2025-04-22 16:09:07,908 - INFO - Fiyatlar baþarýyla çekildi: {'BTCUSDT': 89438.9, 'BTCTRY': 3418185.0, 'USDTTRY': 38.24, 'PAXGBTC': 0.03865, 'PAXGUSDT': 3454.0}
+2025-04-22 16:09:08,204 - INFO - BTC bakiyesi: 0.00920615
+2025-04-22 16:09:08,205 - INFO - USDT bakiyesi: 1349.06274754
+2025-04-22 16:09:08,210 - INFO - TRY bakiyesi: 0.00000000
+2025-04-22 16:09:08,217 - ERROR - Sonuçlar yazdýrýlýrken hata: 
+Traceback (most recent call last):
+  File "C:\Users\u2133568\Desktop\VisualCode_Dosyalar\PAXG\PAXG_APILI_ALIMYAPAN.py", line 293, in print_conversion_results
+    direct_route = next(r for r in results["routes"] if r["start"] == route["start"] and "Doðrudan" in r["path"])
+                   ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+StopIteration
+
+2025-04-22 16:09:38,961 - ERROR - PAXG (Doðrudan)USDT fiyatý bulunamadý.
+2025-04-22 16:15:06,274 - INFO - Binance Spot baðlantýsý baþarýyla kuruldu.
+2025-04-22 16:15:11,708 - ERROR - USDTTRY fiyatýný çekerken hata: binance does not have market symbol USDTTRY
+2025-04-22 16:15:12,210 - WARNING - Bazý pariteler çekilemedi: {'USDTTRY'}
+2025-04-22 16:15:22,528 - INFO - Fiyatlar baþarýyla çekildi: {'BTCUSDT': 89618.42, 'BTCTRY': 3426145.0, 'USDTTRY': 38.23, 'PAXGUSDT': 3461.0}
+2025-04-22 16:15:22,826 - INFO - BTC bakiyesi: 0.00920615
+2025-04-22 16:15:22,827 - INFO - USDT bakiyesi: 1349.06274754
+2025-04-22 16:15:22,827 - INFO - TRY bakiyesi: 0.00000000
+2025-04-22 16:17:08,856 - ERROR - PAXG (Doðrudan)USDT fiyatý bulunamadý.
+2025-04-22 16:31:19,754 - INFO - Binance Spot baðlantýsý baþarýyla kuruldu.
+2025-04-22 16:31:24,907 - INFO - Fiyatlar baþarýyla çekildi: {'BTCUSDT': 89546.24, 'PAXGUSDT': 3455.0}
+2025-04-22 16:31:25,265 - INFO - BTC bakiyesi: 0.00920615
+2025-04-22 16:31:25,266 - INFO - USDT bakiyesi: 1349.06274754
+2025-04-22 16:33:09,816 - ERROR - PAXG (Doðrudan)USDT fiyatý bulunamadý.
+2025-04-22 16:47:40,040 - INFO - Binance Spot baðlantýsý baþarýyla kuruldu.
+2025-04-22 16:47:45,611 - INFO - Fiyatlar baþarýyla çekildi: {'BTCUSDT': 90232.01, 'PAXGUSDT': 3435.0}
+2025-04-22 16:47:45,907 - INFO - BTC bakiyesi: 0.00920615
+2025-04-22 16:47:45,908 - INFO - USDT bakiyesi: 1349.06274754
+2025-04-22 16:48:06,307 - ERROR - PAXG (Doðrudan)USDT fiyatý bulunamadý.

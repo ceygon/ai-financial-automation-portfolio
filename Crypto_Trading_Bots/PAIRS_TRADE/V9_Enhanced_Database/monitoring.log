@@ -1,0 +1,296 @@
+2025-07-12 14:08:34,708 - INFO - Sanal portföy yüklendi: Bakiye=8840.99 USDT, Açýk pozisyonlar=32
+2025-07-12 14:08:35,003 - ERROR - Telegram bildirimi hatasý: 400
+2025-07-12 14:08:37,925 - ERROR - Binance baðlantý hatasý: object dict can't be used in 'await' expression
+2025-07-12 14:09:21,832 - INFO - Sanal portföy yüklendi: Bakiye=8840.99 USDT, Açýk pozisyonlar=32
+2025-07-12 14:09:33,442 - ERROR - Telegram bildirimi hatasý: 400
+2025-07-12 14:09:36,808 - INFO - Binance Public API baðlantýsý baþarýlý
+2025-07-12 14:09:36,809 - INFO - Toplam 19 sembol için 200 günlük veri çekiliyor...
+2025-07-12 14:09:36,856 - ERROR - BTC için veri çekilirken hata: binance does not have market symbol /BTC
+2025-07-12 14:09:36,858 - ERROR - ETH için veri çekilirken hata: binance does not have market symbol /ETH
+2025-07-12 14:09:37,157 - ERROR - BNB için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:09:37,908 - ERROR - ADA için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:09:38,204 - ERROR - DOT için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:09:38,501 - ERROR - LINK için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:09:38,798 - ERROR - UNI için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:09:39,101 - ERROR - LTC için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:09:39,401 - ERROR - XRP için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:09:39,698 - ERROR - SOL için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:09:39,992 - ERROR - AVAX için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:09:40,288 - ERROR - ATOM için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:09:40,585 - ERROR - NEAR için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:09:40,889 - ERROR - FTM için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:09:41,183 - ERROR - ALGO için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:09:41,483 - ERROR - VET için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:09:41,781 - ERROR - ICP için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:09:42,078 - ERROR - THETA için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:09:42,379 - ERROR - FIL için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:09:42,380 - ERROR - Hiç veri çekilemedi!
+2025-07-12 14:09:42,394 - INFO - Sanal portföy yüklendi: Bakiye=8840.99 USDT, Açýk pozisyonlar=32
+2025-07-12 14:10:53,362 - INFO - Sanal portföy yüklendi: Bakiye=8840.99 USDT, Açýk pozisyonlar=32
+2025-07-12 14:10:53,618 - ERROR - Telegram bildirimi hatasý: 400
+2025-07-12 14:10:56,333 - INFO - Binance Public API baðlantýsý baþarýlý
+2025-07-12 14:10:56,333 - INFO - Toplam 19 sembol için 200 günlük veri çekiliyor...
+2025-07-12 14:10:56,674 - ERROR - BTC için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:10:56,978 - ERROR - ETH için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:10:57,284 - ERROR - BNB için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:10:57,586 - ERROR - ADA için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:10:57,888 - ERROR - DOT için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:10:58,193 - ERROR - LINK için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:10:58,494 - ERROR - UNI için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:10:58,796 - ERROR - LTC için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:10:59,098 - ERROR - XRP için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:10:59,403 - ERROR - SOL için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:10:59,704 - ERROR - AVAX için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:11:00,010 - ERROR - ATOM için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:11:00,311 - ERROR - NEAR için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:11:00,614 - ERROR - FTM için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:11:00,916 - ERROR - ALGO için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:11:01,219 - ERROR - VET için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:11:01,520 - ERROR - ICP için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:11:01,824 - ERROR - THETA için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:11:02,124 - ERROR - FIL için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:11:02,126 - ERROR - Hiç veri çekilemedi!
+2025-07-12 14:11:02,136 - INFO - Sanal portföy yüklendi: Bakiye=8840.99 USDT, Açýk pozisyonlar=32
+2025-07-12 14:16:02,155 - INFO - Toplam 19 sembol için 200 günlük veri çekiliyor...
+2025-07-12 14:16:02,614 - ERROR - BTC için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:16:02,922 - ERROR - ETH için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:16:03,227 - ERROR - BNB için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:16:03,535 - ERROR - ADA için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:16:03,843 - ERROR - DOT için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:16:04,148 - ERROR - LINK için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:16:04,455 - ERROR - UNI için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:16:04,759 - ERROR - LTC için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:16:05,063 - ERROR - XRP için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:16:05,368 - ERROR - SOL için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:16:05,674 - ERROR - AVAX için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:16:05,980 - ERROR - ATOM için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:16:06,287 - ERROR - NEAR için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:16:06,592 - ERROR - FTM için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:16:06,898 - ERROR - ALGO için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:16:07,208 - ERROR - VET için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:16:07,516 - ERROR - ICP için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:16:07,821 - ERROR - THETA için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:16:08,126 - ERROR - FIL için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:16:08,127 - ERROR - Hiç veri çekilemedi!
+2025-07-12 14:16:08,133 - INFO - Sanal portföy yüklendi: Bakiye=8840.99 USDT, Açýk pozisyonlar=32
+2025-07-12 14:21:08,142 - INFO - Toplam 19 sembol için 200 günlük veri çekiliyor...
+2025-07-12 14:21:08,597 - ERROR - BTC için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:21:08,900 - ERROR - ETH için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:21:09,199 - ERROR - BNB için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:21:09,499 - ERROR - ADA için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:21:09,799 - ERROR - DOT için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:21:10,096 - ERROR - LINK için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:21:10,397 - ERROR - UNI için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:21:10,696 - ERROR - LTC için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:21:10,995 - ERROR - XRP için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:21:11,296 - ERROR - SOL için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:21:11,593 - ERROR - AVAX için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:21:11,895 - ERROR - ATOM için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:21:12,197 - ERROR - NEAR için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:21:12,495 - ERROR - FTM için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:21:12,792 - ERROR - ALGO için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:21:13,094 - ERROR - VET için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:21:13,392 - ERROR - ICP için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:21:13,691 - ERROR - THETA için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:21:13,991 - ERROR - FIL için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:21:13,992 - ERROR - Hiç veri çekilemedi!
+2025-07-12 14:21:13,998 - INFO - Sanal portföy yüklendi: Bakiye=8840.99 USDT, Açýk pozisyonlar=32
+2025-07-12 14:26:14,004 - INFO - Toplam 19 sembol için 200 günlük veri çekiliyor...
+2025-07-12 14:26:14,474 - ERROR - BTC için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:26:14,783 - ERROR - ETH için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:26:15,094 - ERROR - BNB için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:26:15,402 - ERROR - ADA için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:26:15,709 - ERROR - DOT için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:26:16,015 - ERROR - LINK için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:26:16,322 - ERROR - UNI için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:26:16,628 - ERROR - LTC için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:26:16,935 - ERROR - XRP için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:26:17,244 - ERROR - SOL için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:26:17,550 - ERROR - AVAX için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:26:17,858 - ERROR - ATOM için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:26:18,165 - ERROR - NEAR için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:26:18,476 - ERROR - FTM için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:26:18,782 - ERROR - ALGO için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:26:19,089 - ERROR - VET için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:26:19,402 - ERROR - ICP için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:26:19,704 - ERROR - THETA için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:26:20,011 - ERROR - FIL için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:26:20,012 - ERROR - Hiç veri çekilemedi!
+2025-07-12 14:26:20,017 - INFO - Sanal portföy yüklendi: Bakiye=8840.99 USDT, Açýk pozisyonlar=32
+2025-07-12 14:31:20,032 - INFO - Toplam 19 sembol için 200 günlük veri çekiliyor...
+2025-07-12 14:31:20,487 - ERROR - BTC için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:31:20,788 - ERROR - ETH için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:31:21,091 - ERROR - BNB için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:31:21,392 - ERROR - ADA için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:31:21,693 - ERROR - DOT için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:31:21,991 - ERROR - LINK için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:31:22,295 - ERROR - UNI için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:31:22,601 - ERROR - LTC için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:31:22,901 - ERROR - XRP için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:31:23,205 - ERROR - SOL için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:31:23,508 - ERROR - AVAX için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:31:23,808 - ERROR - ATOM için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:31:24,108 - ERROR - NEAR için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:31:24,412 - ERROR - FTM için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:31:24,711 - ERROR - ALGO için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:31:25,013 - ERROR - VET için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:31:25,314 - ERROR - ICP için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:31:25,615 - ERROR - THETA için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:31:25,917 - ERROR - FIL için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:31:25,918 - ERROR - Hiç veri çekilemedi!
+2025-07-12 14:31:25,920 - INFO - Sanal portföy yüklendi: Bakiye=8840.99 USDT, Açýk pozisyonlar=32
+2025-07-12 14:36:25,924 - INFO - Toplam 19 sembol için 200 günlük veri çekiliyor...
+2025-07-12 14:36:26,378 - ERROR - BTC için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:36:26,680 - ERROR - ETH için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:36:26,987 - ERROR - BNB için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:36:27,285 - ERROR - ADA için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:36:27,583 - ERROR - DOT için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:36:27,878 - ERROR - LINK için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:36:28,176 - ERROR - UNI için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:36:28,474 - ERROR - LTC için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:36:28,774 - ERROR - XRP için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:36:29,073 - ERROR - SOL için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:36:29,370 - ERROR - AVAX için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:36:29,668 - ERROR - ATOM için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:36:29,966 - ERROR - NEAR için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:36:30,261 - ERROR - FTM için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:36:30,557 - ERROR - ALGO için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:36:30,856 - ERROR - VET için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:36:31,154 - ERROR - ICP için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:36:31,451 - ERROR - THETA için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:36:31,749 - ERROR - FIL için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:36:31,751 - ERROR - Hiç veri çekilemedi!
+2025-07-12 14:36:31,752 - INFO - Sanal portföy yüklendi: Bakiye=8840.99 USDT, Açýk pozisyonlar=32
+2025-07-12 14:41:31,766 - INFO - Toplam 19 sembol için 200 günlük veri çekiliyor...
+2025-07-12 14:41:32,218 - ERROR - BTC için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:41:32,526 - ERROR - ETH için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:41:32,830 - ERROR - BNB için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:41:33,140 - ERROR - ADA için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:41:33,447 - ERROR - DOT için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:41:33,752 - ERROR - LINK için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:41:34,055 - ERROR - UNI için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:41:34,359 - ERROR - LTC için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:41:34,667 - ERROR - XRP için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:41:34,975 - ERROR - SOL için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:41:35,283 - ERROR - AVAX için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:41:35,589 - ERROR - ATOM için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:41:35,892 - ERROR - NEAR için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:41:36,197 - ERROR - FTM için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:41:36,500 - ERROR - ALGO için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:41:36,806 - ERROR - VET için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:41:37,110 - ERROR - ICP için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:41:37,412 - ERROR - THETA için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:41:37,714 - ERROR - FIL için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:41:37,715 - ERROR - Hiç veri çekilemedi!
+2025-07-12 14:41:37,716 - INFO - Sanal portföy yüklendi: Bakiye=8840.99 USDT, Açýk pozisyonlar=32
+2025-07-12 14:46:37,722 - INFO - Toplam 19 sembol için 200 günlük veri çekiliyor...
+2025-07-12 14:46:38,628 - ERROR - BTC için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:46:38,928 - ERROR - ETH için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:46:39,231 - ERROR - BNB için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:46:39,534 - ERROR - ADA için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:46:39,838 - ERROR - DOT için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:46:40,139 - ERROR - LINK için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:46:40,440 - ERROR - UNI için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:46:40,743 - ERROR - LTC için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:46:41,047 - ERROR - XRP için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:46:41,351 - ERROR - SOL için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:46:41,653 - ERROR - AVAX için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:46:41,958 - ERROR - ATOM için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:46:42,258 - ERROR - NEAR için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:46:42,560 - ERROR - FTM için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:46:42,862 - ERROR - ALGO için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:46:43,164 - ERROR - VET için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:46:43,466 - ERROR - ICP için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:46:43,767 - ERROR - THETA için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:46:44,070 - ERROR - FIL için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:46:44,072 - ERROR - Hiç veri çekilemedi!
+2025-07-12 14:46:44,073 - INFO - Sanal portföy yüklendi: Bakiye=8840.99 USDT, Açýk pozisyonlar=32
+2025-07-12 14:51:44,086 - INFO - Toplam 19 sembol için 200 günlük veri çekiliyor...
+2025-07-12 14:51:44,560 - ERROR - BTC için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:51:44,865 - ERROR - ETH için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:51:45,171 - ERROR - BNB için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:51:45,478 - ERROR - ADA için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:51:45,785 - ERROR - DOT için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:51:46,091 - ERROR - LINK için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:51:46,400 - ERROR - UNI için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:51:46,706 - ERROR - LTC için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:51:47,011 - ERROR - XRP için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:51:47,319 - ERROR - SOL için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:51:47,625 - ERROR - AVAX için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:51:47,929 - ERROR - ATOM için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:51:48,234 - ERROR - NEAR için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:51:48,539 - ERROR - FTM için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:51:49,291 - ERROR - ALGO için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:51:49,596 - ERROR - VET için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:51:49,903 - ERROR - ICP için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:51:50,206 - ERROR - THETA için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:51:50,513 - ERROR - FIL için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:51:50,514 - ERROR - Hiç veri çekilemedi!
+2025-07-12 14:51:50,516 - INFO - Sanal portföy yüklendi: Bakiye=8840.99 USDT, Açýk pozisyonlar=32
+2025-07-12 14:56:50,531 - INFO - Toplam 19 sembol için 200 günlük veri çekiliyor...
+2025-07-12 14:56:50,971 - ERROR - BTC için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:56:51,273 - ERROR - ETH için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:56:52,022 - ERROR - BNB için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:56:52,324 - ERROR - ADA için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:56:52,627 - ERROR - DOT için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:56:52,930 - ERROR - LINK için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:56:53,235 - ERROR - UNI için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:56:53,538 - ERROR - LTC için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:56:53,842 - ERROR - XRP için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:56:54,145 - ERROR - SOL için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:56:54,447 - ERROR - AVAX için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:56:54,750 - ERROR - ATOM için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:56:55,050 - ERROR - NEAR için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:56:55,354 - ERROR - FTM için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:56:55,656 - ERROR - ALGO için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:56:55,959 - ERROR - VET için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:56:56,265 - ERROR - ICP için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:56:57,013 - ERROR - THETA için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:56:57,318 - ERROR - FIL için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 14:56:57,318 - ERROR - Hiç veri çekilemedi!
+2025-07-12 14:56:57,320 - INFO - Sanal portföy yüklendi: Bakiye=8840.99 USDT, Açýk pozisyonlar=32
+2025-07-12 15:01:57,329 - INFO - Toplam 19 sembol için 200 günlük veri çekiliyor...
+2025-07-12 15:01:57,806 - ERROR - BTC için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 15:01:58,112 - ERROR - ETH için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 15:01:58,421 - ERROR - BNB için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 15:01:58,726 - ERROR - ADA için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 15:01:59,028 - ERROR - DOT için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 15:01:59,332 - ERROR - LINK için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 15:01:59,639 - ERROR - UNI için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 15:01:59,944 - ERROR - LTC için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 15:02:00,255 - ERROR - XRP için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 15:02:00,562 - ERROR - SOL için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 15:02:00,867 - ERROR - AVAX için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 15:02:01,171 - ERROR - ATOM için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 15:02:01,475 - ERROR - NEAR için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 15:02:01,779 - ERROR - FTM için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 15:02:02,084 - ERROR - ALGO için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 15:02:02,389 - ERROR - VET için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 15:02:02,693 - ERROR - ICP için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 15:02:03,000 - ERROR - THETA için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 15:02:03,310 - ERROR - FIL için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 15:02:03,312 - ERROR - Hiç veri çekilemedi!
+2025-07-12 15:02:03,326 - INFO - Sanal portföy yüklendi: Bakiye=8840.99 USDT, Açýk pozisyonlar=32
+2025-07-12 15:07:03,340 - INFO - Toplam 19 sembol için 200 günlük veri çekiliyor...
+2025-07-12 15:07:03,808 - ERROR - BTC için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 15:07:04,111 - ERROR - ETH için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 15:07:04,412 - ERROR - BNB için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 15:07:04,714 - ERROR - ADA için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 15:07:05,016 - ERROR - DOT için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 15:07:05,318 - ERROR - LINK için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 15:07:05,621 - ERROR - UNI için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 15:07:05,923 - ERROR - LTC için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 15:07:06,222 - ERROR - XRP için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 15:07:06,969 - ERROR - SOL için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 15:07:07,268 - ERROR - AVAX için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 15:07:07,570 - ERROR - ATOM için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 15:07:07,871 - ERROR - NEAR için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 15:07:08,171 - ERROR - FTM için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 15:07:08,469 - ERROR - ALGO için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 15:07:08,769 - ERROR - VET için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 15:07:09,069 - ERROR - ICP için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 15:07:09,367 - ERROR - THETA için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 15:07:09,667 - ERROR - FIL için veri çekilirken hata: object list can't be used in 'await' expression
+2025-07-12 15:07:09,668 - ERROR - Hiç veri çekilemedi!
+2025-07-12 15:07:09,673 - INFO - Sanal portföy yüklendi: Bakiye=8840.99 USDT, Açýk pozisyonlar=32
+2025-07-12 15:07:12,230 - ERROR - Telegram bildirimi hatasý: 400

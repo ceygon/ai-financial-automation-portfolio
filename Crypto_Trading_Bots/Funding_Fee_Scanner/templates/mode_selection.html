@@ -1,0 +1,126 @@
+{% extends "base.html" %}
+
+{% block title %}Mod Seçimi - Funding Fee Scanner{% endblock %}
+
+{% block content %}
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="text-center mb-5">
+                <h1 class="display-4 mb-3">🚀 Funding Fee Scanner</h1>
+                <p class="lead text-muted">Lütfen çalışma modunu seçin</p>
+            </div>
+            
+            <div class="row">
+                <!-- Demo Mod -->
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100 mode-card demo-card" onclick="selectMode('demo')">
+                        <div class="card-body text-center p-5">
+                            <div class="mode-icon mb-4">
+                                <i class="fas fa-graduation-cap fa-4x text-primary"></i>
+                            </div>
+                            <h3 class="card-title text-primary">DEMO ORTAM</h3>
+                            <p class="card-text text-muted mb-4">
+                                Sanal para ile güvenli test ortamı
+                            </p>
+                            <ul class="list-unstyled text-start">
+                                <li><i class="fas fa-check text-success me-2"></i>Risk olmadan öğrenme</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Sanal $10,000 başlangıç</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Gerçek piyasa verileri</li>
+                                <li><i class="fas fa-check text-success me-2"></i>API key gerektirmez</li>
+                            </ul>
+                            <button class="btn btn-primary btn-lg w-100 mt-3">
+                                <i class="fas fa-play me-2"></i>Demo'ya Başla
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Gerçek Mod -->
+                <div class="col-md-6 mb-4">
+                    <div class="card h-100 mode-card real-card" onclick="selectMode('real')">
+                        <div class="card-body text-center p-5">
+                            <div class="mode-icon mb-4">
+                                <i class="fas fa-dollar-sign fa-4x text-danger"></i>
+                            </div>
+                            <h3 class="card-title text-danger">GERÇEK ORTAM</h3>
+                            <p class="card-text text-muted mb-4">
+                                Gerçek Binance hesabınızla işlem
+                            </p>
+                            <ul class="list-unstyled text-start">
+                                <li><i class="fas fa-exclamation-triangle text-warning me-2"></i>Gerçek para ile işlem</li>
+                                <li><i class="fas fa-key text-info me-2"></i>Binance API key gerekli</li>
+                                <li><i class="fas fa-chart-line text-success me-2"></i>Gerçek kar/zarar</li>
+                                <li><i class="fas fa-shield-alt text-primary me-2"></i>Güvenli API entegrasyonu</li>
+                            </ul>
+                            <button class="btn btn-danger btn-lg w-100 mt-3">
+                                <i class="fas fa-rocket me-2"></i>Gerçek İşleme Başla
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-4">
+                <small class="text-muted">
+                    <i class="fas fa-info-circle me-1"></i>
+                    Modu istediğiniz zaman üst menüden değiştirebilirsiniz
+                </small>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+.mode-card {
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.mode-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.demo-card:hover {
+    border-color: #007bff;
+    box-shadow: 0 10px 30px rgba(0,123,255,0.3);
+}
+
+.real-card:hover {
+    border-color: #dc3545;
+    box-shadow: 0 10px 30px rgba(220,53,69,0.3);
+}
+
+.mode-icon {
+    padding: 20px;
+    border-radius: 50%;
+    background: rgba(248,249,250,0.8);
+    display: inline-block;
+}
+</style>
+
+<script>
+function selectMode(mode) {
+    if (mode === 'demo') {
+        window.location.href = '/demo';
+    } else if (mode === 'real') {
+        // API key kontrolü yap
+        fetch('/api/check_api_key')
+            .then(response => response.json())
+            .then(data => {
+                if (data.has_api_key) {
+                    window.location.href = '/real';
+                } else {
+                    window.location.href = '/api_settings';
+                }
+            })
+            .catch(error => {
+                console.error('API key kontrol hatası:', error);
+                window.location.href = '/api_settings';
+            });
+    }
+}
+</script>
+{% endblock %}

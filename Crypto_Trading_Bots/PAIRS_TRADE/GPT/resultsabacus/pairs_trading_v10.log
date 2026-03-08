@@ -1,0 +1,61 @@
+2025-04-29 16:57:05,191 - INFO - V10 Sistem Basladi
+2025-04-29 16:57:31,907 - INFO - V10 Sistem Basladi
+2025-04-29 17:04:31,383 - INFO - V10 Sistem Basladi
+2025-04-29 17:05:15,060 - INFO - V10 Sistem Basladi
+2025-04-29 17:15:19,792 - INFO - V10 Sistem Basladi
+2025-04-29 17:16:30,700 - INFO - V10 Sistem Basladi
+2025-04-29 17:16:33,172 - WARNING - binance requires to release all resources with an explicit call to the .close() coroutine. If you are using the exchange instance with async coroutines, add `await exchange.close()` to your code into a place when you're done with the exchange and don't need the exchange instance anymore (at the end of your async coroutine).
+2025-04-29 17:16:33,174 - ERROR - Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x0000016CFAEFC2F0>
+2025-04-29 17:16:33,175 - ERROR - Unclosed connector
+connections: ['[(<aiohttp.client_proto.ResponseHandler object at 0x0000016CFAE835F0>, 709291.5321132), (<aiohttp.client_proto.ResponseHandler object at 0x0000016CFAE837D0>, 709291.6519867), (<aiohttp.client_proto.ResponseHandler object at 0x0000016CFAE83B30>, 709291.6758722)]', '[(<aiohttp.client_proto.ResponseHandler object at 0x0000016CFBA9A9F0>, 709291.9035482)]', '[(<aiohttp.client_proto.ResponseHandler object at 0x0000016CFBA9ACF0>, 709292.3386428)]']
+connector: <aiohttp.connector.TCPConnector object at 0x0000016CFADD7B60>
+2025-04-29 17:18:13,241 - INFO - V10 Sistem Basladi
+2025-04-29 17:18:16,427 - ERROR - Bir hata oluştu: name 'fetch_all_historical_data' is not defined
+2025-04-29 17:21:14,988 - INFO - V10 Sistem Basladi
+2025-04-29 17:21:17,202 - ERROR - Bir hata oluştu: module 'datetime' has no attribute 'now'
+2025-04-29 17:24:05,795 - INFO - V10 Sistem Basladi
+2025-04-29 17:24:08,352 - ERROR - Bir hata oluştu: name 'timezone' is not defined
+2025-04-29 17:25:48,921 - INFO - V10 Sistem Basladi
+2025-04-29 17:25:51,428 - ERROR - Bir hata oluştu: name 'analyze_all_pairs' is not defined
+2025-04-29 17:48:39,965 - INFO - V10 Sistem Basladi
+2025-04-29 17:48:40,356 - ERROR - Bir hata oluştu: aiodns needs a SelectorEventLoop on Windows. See more: https://github.com/saghul/aiodns/issues/86
+2025-04-29 17:50:41,871 - INFO - V10 Sistem Basladi
+2025-04-29 17:50:53,882 - WARNING - 1INCHDOWN/USDT verisi cekilemedi: RetryError[<Future at 0x18b0e293240 state=finished raised BadSymbol>]
+2025-04-29 17:50:59,891 - WARNING - 1INCHUP/USDT verisi cekilemedi: RetryError[<Future at 0x18b0e29ec50 state=finished raised BadSymbol>]
+2025-04-29 17:51:06,727 - WARNING - AAVEDOWN/USDT verisi cekilemedi: RetryError[<Future at 0x18b0ec12b60 state=finished raised BadSymbol>]
+2025-04-29 17:51:12,735 - WARNING - AAVEUP/USDT verisi cekilemedi: RetryError[<Future at 0x18b0e310e10 state=finished raised BadSymbol>]
+2025-04-29 17:51:18,752 - WARNING - ACA/USDT verisi cekilemedi: RetryError[<Future at 0x18b1235e030 state=finished raised BadSymbol>]
+2025-04-29 17:51:25,604 - WARNING - ACM/USDT verisi cekilemedi: RetryError[<Future at 0x18b0ec2dcd0 state=finished raised BadSymbol>]
+2025-04-29 17:51:32,747 - WARNING - ADADOWN/USDT verisi cekilemedi: RetryError[<Future at 0x18b0ec2c1d0 state=finished raised BadSymbol>]
+2025-04-29 17:51:38,763 - WARNING - ADAUP/USDT verisi cekilemedi: RetryError[<Future at 0x18b0ec2e450 state=finished raised BadSymbol>]
+2025-04-29 17:51:44,781 - WARNING - ADX/USDT verisi cekilemedi: RetryError[<Future at 0x18b0e2ff350 state=finished raised BadSymbol>]
+2025-04-29 17:51:51,398 - WARNING - AEUR/USDT verisi cekilemedi: RetryError[<Future at 0x18b0e2fec50 state=finished raised BadSymbol>]
+2025-04-29 17:51:59,054 - WARNING - AION/USDT verisi cekilemedi: RetryError[<Future at 0x18b100a8450 state=finished raised BadSymbol>]
+2025-04-29 17:52:05,466 - WARNING - AKRO/USDT verisi cekilemedi: RetryError[<Future at 0x18b12353250 state=finished raised BadSymbol>]
+2025-04-29 17:52:11,482 - WARNING - ALCX/USDT verisi cekilemedi: RetryError[<Future at 0x18b12353650 state=finished raised BadSymbol>]
+2025-04-29 17:52:19,141 - WARNING - ALPINE/USDT verisi cekilemedi: RetryError[<Future at 0x18b0e2fd4d0 state=finished raised BadSymbol>]
+2025-04-29 17:52:25,973 - WARNING - AMP/USDT verisi cekilemedi: RetryError[<Future at 0x18b0ec2e2d0 state=finished raised BadSymbol>]
+2025-04-29 17:52:31,994 - WARNING - ANC/USDT verisi cekilemedi: RetryError[<Future at 0x18b0ec2d9d0 state=finished raised BadSymbol>]
+2025-04-29 17:52:38,837 - WARNING - ANT/USDT verisi cekilemedi: RetryError[<Future at 0x18b0e2fedd0 state=finished raised BadSymbol>]
+2025-04-29 17:52:44,858 - WARNING - ANY/USDT verisi cekilemedi: RetryError[<Future at 0x18b0ec2c3d0 state=finished raised BadSymbol>]
+2025-04-29 17:52:52,919 - WARNING - ARDR/USDT verisi cekilemedi: RetryError[<Future at 0x18b100a98d0 state=finished raised BadSymbol>]
+2025-04-29 17:53:00,164 - WARNING - ASR/USDT verisi cekilemedi: RetryError[<Future at 0x18b100aa2d0 state=finished raised BadSymbol>]
+2025-04-29 17:53:06,188 - WARNING - AST/USDT verisi cekilemedi: RetryError[<Future at 0x18b100aa650 state=finished raised BadSymbol>]
+2025-04-29 17:53:13,023 - WARNING - ATM/USDT verisi cekilemedi: RetryError[<Future at 0x18b100aafd0 state=finished raised BadSymbol>]
+2025-04-29 17:53:19,856 - WARNING - AUD/USDT verisi cekilemedi: RetryError[<Future at 0x18b100ab950 state=finished raised BadSymbol>]
+2025-04-29 17:53:20,881 - WARNING - Hata (analyze_pair) - AGIX/USDT/API3/USDT: Invalid input, x is constant
+2025-10-10 17:15:53,301 - INFO - V10 Sistem Basladi
+2025-10-10 17:15:54,123 - ERROR - Bir hata oluştu: binance {"code":-2008,"msg":"Invalid Api-Key ID."}
+2025-10-10 17:15:54,180 - WARNING - binance requires to release all resources with an explicit call to the .close() coroutine. If you are using the exchange instance with async coroutines, add `await exchange.close()` to your code into a place when you're done with the exchange and don't need the exchange instance anymore (at the end of your async coroutine).
+2025-10-10 17:15:54,181 - ERROR - Unclosed connector
+connections: ['[(<aiohttp.client_proto.ResponseHandler object at 0x0000028ED3C8FA10>, 191201.3573244)]']
+connector: <aiohttp.connector.TCPConnector object at 0x0000028ED3C817F0>
+2025-10-10 17:16:52,447 - INFO - V10 Sistem Basladi
+2025-10-10 17:17:02,976 - WARNING - 1INCHDOWN/USDT verisi cekilemedi: RetryError[<Future at 0x180355f9ae0 state=finished raised BadSymbol>]
+2025-10-10 17:17:05,243 - WARNING - binance requires to release all resources with an explicit call to the .close() coroutine. If you are using the exchange instance with async coroutines, add `await exchange.close()` to your code into a place when you're done with the exchange and don't need the exchange instance anymore (at the end of your async coroutine).
+2025-10-10 17:17:05,250 - ERROR - Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x0000018035611BE0>
+2025-10-10 17:17:05,250 - ERROR - Unclosed connector
+connections: ['[(<aiohttp.client_proto.ResponseHandler object at 0x000001803561FB90>, 191260.9566182), (<aiohttp.client_proto.ResponseHandler object at 0x000001803561FA10>, 191261.0590232), (<aiohttp.client_proto.ResponseHandler object at 0x000001803561FDD0>, 191261.3332831)]', '[(<aiohttp.client_proto.ResponseHandler object at 0x000001803561F9B0>, 191261.8308478)]', '[(<aiohttp.client_proto.ResponseHandler object at 0x0000018037785310>, 191264.1751712)]']
+connector: <aiohttp.connector.TCPConnector object at 0x00000180356117F0>

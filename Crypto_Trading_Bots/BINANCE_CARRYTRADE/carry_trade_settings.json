@@ -1,0 +1,8 @@
+{
+    "usdc_miktar": 10000.0,
+    "kur_satis": 41.96,
+    "kur_alis_min": 42.0,
+    "kur_alis_max": 42.0,
+    "ppf": 0.11,
+    "usdc_hourly_rate": 0.00061938
+}

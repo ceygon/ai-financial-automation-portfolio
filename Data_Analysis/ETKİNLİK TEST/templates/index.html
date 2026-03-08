@@ -1,0 +1,16 @@
+{% with messages = get_flashed_messages() %}
+  {% if messages %}
+    <ul>
+      {% for message in messages %}
+        <li>{{ message }}</li>
+      {% endfor %}
+    </ul>
+  {% endif %}
+{% endwith %}
+
+<h2>Ödeme Bildir</h2>
+<form method="POST" action="/notify">
+  Alıcı (senin) emailin: <input name="buyer_email"><br>
+  Satıcı emaili: <input name="seller_email"><br>
+  <button type="submit">Bildirim Gönder</button>
+</form>

@@ -1,0 +1,30 @@
+[
+  {
+    "symbol": "SUI/USDT:USDT",
+    "side": "short",
+    "amount": 70.1,
+    "entryPrice": 2.9188,
+    "timestamp": 1745394163346
+  },
+  {
+    "symbol": "OP/USDT:USDT",
+    "side": "short",
+    "amount": 29.5,
+    "entryPrice": 0.7722,
+    "timestamp": 1745853610192
+  },
+  {
+    "symbol": "WIF/USDT:USDT",
+    "side": "short",
+    "amount": 1871.7,
+    "entryPrice": 0.5208495485388,
+    "timestamp": 1745563916320
+  },
+  {
+    "symbol": "WLD/USDT:USDT",
+    "side": "long",
+    "amount": 15.0,
+    "entryPrice": 1.1117,
+    "timestamp": 1745853609691
+  }
+]

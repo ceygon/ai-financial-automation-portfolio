@@ -1,0 +1,25 @@
+{
+  "LINK-LTC": {
+    "symbol1": "LINK",
+    "symbol2": "LTC",
+    "action": "LINK SHORT, LTC LONG",
+    "hedge_ratio": 0.18379157656566786,
+    "z_score": 2.34558239991582,
+    "leverage": 2,
+    "position_size": 50.0,
+    "timestamp": "2025-07-17T17:55:58.478160",
+    "thread_id": null,
+    "mode": "DEMO",
+    "opening_criteria": {
+      "z_score": 2.34558239991582,
+      "correlation": 0.7756229543417139,
+      "p_value": 0.30043418346768025,
+      "hedge_ratio": 0.18379157656566786,
+      "volatility": 1.3886551084773526,
+      "atr": 1.614724642857143,
+      "backtest_pnl": 0.7232706895634768,
+      "backtest_trades": 13,
+      "avg_pnl_per_trade": 0.05563620688949822,
+      "max_drawdown": 5.201842585496083,
+      "pnl_drawdown_ratio": 0.13904124887979494,
+      "hedge_stability": 

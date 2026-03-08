@@ -1,0 +1,132 @@
+╔═════════════════════════════════════════════════════════════════════════════╗
+║                     BTC STRATEJİ ANALİZ RAPORU                     ║
+╚═════════════════════════════════════════════════════════════════════════════╝
+
+📊 ÖZET BİLGİLER
++-----------------+---------------------------------------------------------------------------------------------------+
+|     Özellik     |                                               Değer                                               |
++-----------------+---------------------------------------------------------------------------------------------------+
+|   Veri Süresi   |                           1826 gün (BTCUSDT, Binance listelenme ~2020)                            |
+| En İyi Strateji |                                  günlük + %1 düşüş, %2 yükseliş                                   |
+|  Toplam İşlem   |                                               1826                                                |
+|       Not       | Güncel fiyat, son kapanış fiyatına dayalıdır ve piyasa dalgalanmalarına bağlı olarak değişebilir. |
++-----------------+---------------------------------------------------------------------------------------------------+
+
+💰 FİNANSAL METRİKLER
++----------------+----------------+
+|     Metrik     |     Değer      |
++----------------+----------------+
+| Toplam Yatırım | 119320.00 USDT |
+|  Toplam Coin   |  4.189079 BTC  |
+|  Güncel Değer  | 459845.79 USDT |
+|      ROI       |    285.39%     |
+|    Net ROI     |    285.29%     |
+|   Volatilite   |     50.14%     |
+|  Max Drawdown  |     76.63%     |
++----------------+----------------+
+
+📈 İŞLEM İSTATİSTİKLERİ
++---------------+-------+
+|  İstatistik   | Değer |
++---------------+-------+
+| Toplam İşlem  | 1826  |
+| Düzenli Alım  | 1826  |
+|   Dip Alım    |  522  |
+| Yükseliş Alım |  382  |
++---------------+-------+
+
+📊 AL-TUT vs STRATEJİ KARŞILAŞTIRMASI
++---------------+-----------------+----------------+
+|    Metrik     |     Al-Tut      |  Bu Strateji   |
++---------------+-----------------+----------------+
+|   İlk Fiyat   |  9204.07 USDT   |       -        |
+|    Yatırım    | 119320.00 USDT  | 119320.00 USDT |
+|  Alınan Coin  |  12.950866 BTC  |  4.189079 BTC  |
+| Güncel Fiyat  | 109772.53 USDT  |       -        |
+| Güncel Değer  | 1421649.36 USDT | 459845.79 USDT |
+| Net Kar/Zarar | 1302210.04 USDT | 340406.47 USDT |
+|      ROI      |    1092.65%     |    285.39%     |
++---------------+-----------------+----------------+
+
+  • Fark Analizi:
+    - Strateji, Al-Tut'a göre -807.26% daha kötü performans gösterdi.
+    - Strateji daha fazla işlem (1826) yapmasına rağmen Al-Tut'a göre daha düşük getiri sağladı.
+    - Al-Tut daha basit, ancak volatiliteye karşı korumasız.
+
+📊 SADECE DÜZENLİ ALIMLAR vs KARMA STRATEJİ KARŞILAŞTIRMASI (GÜNLÜK)
++----------------+------------------------------+--------------------------------+
+|     Metrik     | Sadece Düzenli Alım (Günlük) |         Karma Strateji         |
++----------------+------------------------------+--------------------------------+
+|    Strateji    |            günlük            | günlük + %1 düşüş, %2 yükseliş |
+| Toplam Yatırım |        182600.00 USDT        |         119320.00 USDT         |
+|  Toplam Coin   |         6.152795 BTC         |          4.189079 BTC          |
+|  Güncel Değer  |        675407.84 USDT        |         459845.79 USDT         |
+|      ROI       |           269.88%            |            285.39%             |
+|   Volatilite   |            50.14%            |             50.14%             |
+|  Max Drawdown  |            76.63%            |             76.63%             |
+|  Toplam İşlem  |             1826             |              1826              |
++----------------+------------------------------+--------------------------------+
+
+  • Fark Analizi (Günlük):
+    - Karma Strateji, Günlük Düzenli Alıma göre 15.50% daha iyi performans gösterdi.
+    - Karma Strateji 0 işlem daha fazla yaptı.
+    - Düzenli Alım daha basit ve daha az işlem yapıyor.
+    - Karma Strateji, fiyat dalgalanmalarını daha iyi değerlendirerek daha yüksek getiri sağladı.
+
+📊 SADECE DÜZENLİ ALIMLAR vs KARMA STRATEJİ KARŞILAŞTIRMASI (HAFTALIK)
++----------------+--------------------------------+--------------------------------+
+|     Metrik     | Sadece Düzenli Alım (Haftalık) |         Karma Strateji         |
++----------------+--------------------------------+--------------------------------+
+|    Strateji    |            haftalık            | günlük + %1 düşüş, %2 yükseliş |
+| Toplam Yatırım |         26100.00 USDT          |         119320.00 USDT         |
+|  Toplam Coin   |          0.874756 BTC          |          4.189079 BTC          |
+|  Güncel Değer  |         96024.21 USDT          |         459845.79 USDT         |
+|      ROI       |            267.91%             |            285.39%             |
+|   Volatilite   |             50.14%             |             50.14%             |
+|  Max Drawdown  |             76.63%             |             76.63%             |
+|  Toplam İşlem  |              261               |              1826              |
++----------------+--------------------------------+--------------------------------+
+
+  • Fark Analizi (Haftalık):
+    - Karma Strateji, Haftalık Düzenli Alıma göre 17.48% daha iyi performans gösterdi.
+    - Karma Strateji 1565 işlem daha fazla yaptı.
+    - Düzenli Alım daha basit ve daha az işlem yapıyor.
+    - Karma Strateji, fiyat dalgalanmalarını daha iyi değerlendirerek daha yüksek getiri sağladı.
+
+📊 SADECE DÜZENLİ ALIMLAR vs KARMA STRATEJİ KARŞILAŞTIRMASI (AYLIK)
++----------------+-----------------------------+--------------------------------+
+|     Metrik     | Sadece Düzenli Alım (Aylık) |         Karma Strateji         |
++----------------+-----------------------------+--------------------------------+
+|    Strateji    |            aylık            | günlük + %1 düşüş, %2 yükseliş |
+| Toplam Yatırım |        6000.00 USDT         |         119320.00 USDT         |
+|  Toplam Coin   |        0.202308 BTC         |          4.189079 BTC          |
+|  Güncel Değer  |        22207.87 USDT        |         459845.79 USDT         |
+|      ROI       |           270.13%           |            285.39%             |
+|   Volatilite   |           50.14%            |             50.14%             |
+|  Max Drawdown  |           76.63%            |             76.63%             |
+|  Toplam İşlem  |             60              |              1826              |
++----------------+-----------------------------+--------------------------------+
+
+  • Fark Analizi (Aylık):
+    - Karma Strateji, Aylık Düzenli Alıma göre 15.26% daha iyi performans gösterdi.
+    - Karma Strateji 1766 işlem daha fazla yaptı.
+    - Düzenli Alım daha basit ve daha az işlem yapıyor.
+    - Karma Strateji, fiyat dalgalanmalarını daha iyi değerlendirerek daha yüksek getiri sağladı.
+
+📊 TÜM DÜZENLİ ALIM STRATEJİLERİ (GÜNLÜK/HAFTALIK/AYLIK)
++----------+----------------+-------------+----------------+---------+------------+--------------+--------------+
+| Strateji | Toplam Yatırım | Toplam Coin |  Güncel Değer  |   ROI   | Volatilite | Max Drawdown | Toplam İşlem |
++----------+----------------+-------------+----------------+---------+------------+--------------+--------------+
+|  Günlük  | 182600.00 USDT |  6.152795   | 675407.84 USDT | 269.88% |   50.14%   |    76.63%    |     1826     |
+| Haftalık | 26100.00 USDT  |  0.874756   | 96024.21 USDT  | 267.91% |   50.14%   |    76.63%    |     261      |
+|  Aylık   |  6000.00 USDT  |  0.202308   | 22207.87 USDT  | 270.13% |   50.14%   |    76.63%    |      60      |
++----------+----------------+-------------+----------------+---------+------------+--------------+--------------+
+
+⏱️ ANALİZ SÜRESİ
++-----------+---------------------+
+|  Özellik  |        Değer        |
++-----------+---------------------+
+| Başlangıç | 2025-05-26 15:40:33 |
+|   Bitiş   | 2025-05-26 15:40:35 |
+|   Süre    |     2.39 saniye     |
++-----------+---------------------+

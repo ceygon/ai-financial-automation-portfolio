@@ -1,0 +1,148 @@
+{% extends "base.html" %}
+
+{% block title %}API Ayarları - Funding Fee Scanner{% endblock %}
+
+{% block content %}
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card">
+                <div class="card-header bg-danger text-white">
+                    <h4 class="mb-0">
+                        <i class="fas fa-key me-2"></i>Binance API Ayarları
+                        <span class="badge bg-warning text-dark ms-2">GERÇEK ORTAM</span>
+                    </h4>
+                </div>
+                <div class="card-body">
+                    <div class="alert alert-warning">
+                        <i class="fas fa-exclamation-triangle me-2"></i>
+                        <strong>Uyarı:</strong> API anahtarlarınız güvenli bir şekilde saklanacaktır. 
+                        Sadece futures işlemleri için gerekli izinleri verin.
+                    </div>
+                    
+                    <form id="api-form">
+                        <div class="mb-3">
+                            <label for="api_key" class="form-label">
+                                <i class="fas fa-key me-1"></i>API Key
+                            </label>
+                            <input type="password" class="form-control" id="api_key" name="api_key" 
+                                   placeholder="Binance API Key'inizi girin" required>
+                            <small class="form-text text-muted">
+                                Binance hesabınızdan alacağınız API anahtarı
+                            </small>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="api_secret" class="form-label">
+                                <i class="fas fa-lock me-1"></i>API Secret
+                            </label>
+                            <input type="password" class="form-control" id="api_secret" name="api_secret" 
+                                   placeholder="Binance API Secret'ınızı girin" required>
+                            <small class="form-text text-muted">
+                                API Key ile birlikte verilen gizli anahtar
+                            </small>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="testnet_mode">
+                                <label class="form-check-label" for="testnet_mode">
+                                    <i class="fas fa-flask me-1"></i>Testnet Kullan (Önerilir)
+                                    <small class="text-muted d-block">İlk deneme için Binance Testnet kullanın</small>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="row">
+                            <div class="col-md-6">
+                                <button type="submit" class="btn btn-danger w-100">
+                                    <i class="fas fa-save me-2"></i>Kaydet ve Devam Et
+                                </button>
+                            </div>
+                            <div class="col-md-6">
+                                <a href="/demo" class="btn btn-secondary w-100">
+                                    <i class="fas fa-arrow-left me-2"></i>Demo'ya Geri Dön
+                                </a>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            
+            <!-- API Key Nasıl Alınır -->
+            <div class="card mt-4">
+                <div class="card-header">
+                    <h5 class="mb-0">
+                        <i class="fas fa-question-circle me-2"></i>API Key Nasıl Alınır?
+                    </h5>
+                </div>
+                <div class="card-body">
+                    <ol class="list-group list-group-numbered">
+                        <li class="list-group-item">
+                            <strong>Binance'e giriş yapın:</strong> 
+                            <a href="https://www.binance.com" target="_blank">www.binance.com</a>
+                        </li>
+                        <li class="list-group-item">
+                            <strong>API Management'a gidin:</strong> 
+                            Profil → API Management
+                        </li>
+                        <li class="list-group-item">
+                            <strong>Yeni API Key oluşturun:</strong> 
+                            "Create API" butonuna tıklayın
+                        </li>
+                        <li class="list-group-item">
+                            <strong>İzinleri ayarlayın:</strong>
+                            <span class="badge bg-warning text-dark">Futures</span> izni verin
+                        </li>
+                        <li class="list-group-item">
+                            <strong>IP kısıtlaması ekleyin:</strong> 
+                            Güvenlik için IP adresinizi ekleyin
+                        </li>
+                    </ol>
+                    
+                    <div class="alert alert-info mt-3">
+                        <i class="fas fa-lightbulb me-2"></i>
+                        <strong>Testnet için:</strong> 
+                        <a href="https://testnet.binance.vision" target="_blank">testnet.binance.vision</a> 
+                        adresinden ücretsiz test API'si alabilirsiniz.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+document.getElementById('api-form').addEventListener('submit', function(e) {
+    e.preventDefault();
+    
+    const formData = new FormData(this);
+    const data = {
+        api_key: formData.get('api_key'),
+        api_secret: formData.get('api_secret'),
+        testnet: document.getElementById('testnet_mode').checked
+    };
+    
+    fetch('/api/save_credentials', {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json',
+        },
+        body: JSON.stringify(data)
+    })
+    .then(response => response.json())
+    .then(data => {
+        if (data.success) {
+            alert('API ayarları başarıyla kaydedildi!');
+            window.location.href = '/real';
+        } else {
+            alert('Hata: ' + data.error);
+        }
+    })
+    .catch(error => {
+        console.error('API kayıt hatası:', error);
+        alert('API ayarları kaydedilirken hata oluştu.');
+    });
+});
+</script>
+{% endblock %}

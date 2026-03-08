@@ -1,0 +1,132 @@
+╔═════════════════════════════════════════════════════════════════════════════╗
+║                     PAXG STRATEJİ ANALİZ RAPORU                     ║
+╚═════════════════════════════════════════════════════════════════════════════╝
+
+📊 ÖZET BİLGİLER
++-----------------+---------------------------------------------------------------------------------------------------+
+|     Özellik     |                                               Değer                                               |
++-----------------+---------------------------------------------------------------------------------------------------+
+|   Veri Süresi   |                           1826 gün (PAXGUSDT, Binance listelenme ~2020)                           |
+| En İyi Strateji |                                 haftalık + %1 düşüş, %1 yükseliş                                  |
+|  Toplam İşlem   |                                                510                                                |
+|       Not       | Güncel fiyat, son kapanış fiyatına dayalıdır ve piyasa dalgalanmalarına bağlı olarak değişebilir. |
++-----------------+---------------------------------------------------------------------------------------------------+
+
+💰 FİNANSAL METRİKLER
++----------------+----------------+
+|     Metrik     |     Değer      |
++----------------+----------------+
+| Toplam Yatırım | 29580.00 USDT  |
+|  Toplam Coin   | 14.310279 PAXG |
+|  Güncel Değer  | 57857.75 USDT  |
+|      ROI       |     95.60%     |
+|    Net ROI     |     95.50%     |
+|   Volatilite   |     13.34%     |
+|  Max Drawdown  |     21.14%     |
++----------------+----------------+
+
+📈 İŞLEM İSTATİSTİKLERİ
++---------------+-------+
+|  İstatistik   | Değer |
++---------------+-------+
+| Toplam İşlem  |  510  |
+| Düzenli Alım  |  261  |
+|   Dip Alım    |  137  |
+| Yükseliş Alım |  169  |
++---------------+-------+
+
+📊 AL-TUT vs STRATEJİ KARŞILAŞTIRMASI
++---------------+----------------+----------------+
+|    Metrik     |     Al-Tut     |  Bu Strateji   |
++---------------+----------------+----------------+
+|   İlk Fiyat   |  1896.66 USDT  |       -        |
+|    Yatırım    | 29580.00 USDT  | 29580.00 USDT  |
+|  Alınan Coin  | 15.580241 PAXG | 14.310279 PAXG |
+| Güncel Fiyat  |  4043.09 USDT  |       -        |
+| Güncel Değer  | 62992.32 USDT  | 57857.75 USDT  |
+| Net Kar/Zarar | 33382.74 USDT  | 28248.17 USDT  |
+|      ROI      |    113.17%     |     95.60%     |
++---------------+----------------+----------------+
+
+  • Fark Analizi:
+    - Strateji, Al-Tut'a göre -17.57% daha kötü performans gösterdi.
+    - Strateji daha fazla işlem (510) yapmasına rağmen Al-Tut'a göre daha düşük getiri sağladı.
+    - Al-Tut daha basit, ancak volatiliteye karşı korumasız.
+
+📊 SADECE DÜZENLİ ALIMLAR vs KARMA STRATEJİ KARŞILAŞTIRMASI (GÜNLÜK)
++----------------+------------------------------+----------------------------------+
+|     Metrik     | Sadece Düzenli Alım (Günlük) |          Karma Strateji          |
++----------------+------------------------------+----------------------------------+
+|    Strateji    |            günlük            | haftalık + %1 düşüş, %1 yükseliş |
+| Toplam Yatırım |        182600.00 USDT        |          29580.00 USDT           |
+|  Toplam Coin   |        87.498470 PAXG        |          14.310279 PAXG          |
+|  Güncel Değer  |        353764.19 USDT        |          57857.75 USDT           |
+|      ROI       |            93.74%            |              95.60%              |
+|   Volatilite   |            13.34%            |              13.34%              |
+|  Max Drawdown  |            21.14%            |              21.14%              |
+|  Toplam İşlem  |             1826             |               510                |
++----------------+------------------------------+----------------------------------+
+
+  • Fark Analizi (Günlük):
+    - Karma Strateji, Günlük Düzenli Alıma göre 1.86% daha iyi performans gösterdi.
+    - Karma Strateji -1316 işlem daha fazla yaptı.
+    - Düzenli Alım daha basit ve daha az işlem yapıyor.
+    - Karma Strateji, fiyat dalgalanmalarını daha iyi değerlendirerek daha yüksek getiri sağladı.
+
+📊 SADECE DÜZENLİ ALIMLAR vs KARMA STRATEJİ KARŞILAŞTIRMASI (HAFTALIK)
++----------------+--------------------------------+----------------------------------+
+|     Metrik     | Sadece Düzenli Alım (Haftalık) |          Karma Strateji          |
++----------------+--------------------------------+----------------------------------+
+|    Strateji    |            haftalık            | haftalık + %1 düşüş, %1 yükseliş |
+| Toplam Yatırım |         26100.00 USDT          |          29580.00 USDT           |
+|  Toplam Coin   |         12.501999 PAXG         |          14.310279 PAXG          |
+|  Güncel Değer  |         50546.71 USDT          |          57857.75 USDT           |
+|      ROI       |             93.67%             |              95.60%              |
+|   Volatilite   |             13.34%             |              13.34%              |
+|  Max Drawdown  |             21.14%             |              21.14%              |
+|  Toplam İşlem  |              261               |               510                |
++----------------+--------------------------------+----------------------------------+
+
+  • Fark Analizi (Haftalık):
+    - Karma Strateji, Haftalık Düzenli Alıma göre 1.93% daha iyi performans gösterdi.
+    - Karma Strateji 249 işlem daha fazla yaptı.
+    - Düzenli Alım daha basit ve daha az işlem yapıyor.
+    - Karma Strateji, fiyat dalgalanmalarını daha iyi değerlendirerek daha yüksek getiri sağladı.
+
+📊 SADECE DÜZENLİ ALIMLAR vs KARMA STRATEJİ KARŞILAŞTIRMASI (AYLIK)
++----------------+-----------------------------+----------------------------------+
+|     Metrik     | Sadece Düzenli Alım (Aylık) |          Karma Strateji          |
++----------------+-----------------------------+----------------------------------+
+|    Strateji    |            aylık            | haftalık + %1 düşüş, %1 yükseliş |
+| Toplam Yatırım |        6000.00 USDT         |          29580.00 USDT           |
+|  Toplam Coin   |        2.888908 PAXG        |          14.310279 PAXG          |
+|  Güncel Değer  |        11680.11 USDT        |          57857.75 USDT           |
+|      ROI       |           94.67%            |              95.60%              |
+|   Volatilite   |           13.34%            |              13.34%              |
+|  Max Drawdown  |           21.14%            |              21.14%              |
+|  Toplam İşlem  |             60              |               510                |
++----------------+-----------------------------+----------------------------------+
+
+  • Fark Analizi (Aylık):
+    - Karma Strateji, Aylık Düzenli Alıma göre 0.93% daha iyi performans gösterdi.
+    - Karma Strateji 450 işlem daha fazla yaptı.
+    - Düzenli Alım daha basit ve daha az işlem yapıyor.
+    - Karma Strateji, fiyat dalgalanmalarını daha iyi değerlendirerek daha yüksek getiri sağladı.
+
+📊 TÜM DÜZENLİ ALIM STRATEJİLERİ (GÜNLÜK/HAFTALIK/AYLIK)
++----------+----------------+-------------+----------------+--------+------------+--------------+--------------+
+| Strateji | Toplam Yatırım | Toplam Coin |  Güncel Değer  |  ROI   | Volatilite | Max Drawdown | Toplam İşlem |
++----------+----------------+-------------+----------------+--------+------------+--------------+--------------+
+|  Günlük  | 182600.00 USDT |  87.498470  | 353764.19 USDT | 93.74% |   13.34%   |    21.14%    |     1826     |
+| Haftalık | 26100.00 USDT  |  12.501999  | 50546.71 USDT  | 93.67% |   13.34%   |    21.14%    |     261      |
+|  Aylık   |  6000.00 USDT  |  2.888908   | 11680.11 USDT  | 94.67% |   13.34%   |    21.14%    |      60      |
++----------+----------------+-------------+----------------+--------+------------+--------------+--------------+
+
+⏱️ ANALİZ SÜRESİ
++-----------+---------------------+
+|  Özellik  |        Değer        |
++-----------+---------------------+
+| Başlangıç | 2025-10-27 11:59:51 |
+|   Bitiş   | 2025-10-27 11:59:55 |
+|   Süre    |     3.30 saniye     |
++-----------+---------------------+

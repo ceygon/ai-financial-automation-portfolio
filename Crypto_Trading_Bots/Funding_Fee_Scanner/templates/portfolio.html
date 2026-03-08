@@ -1,0 +1,853 @@
+{% extends "base.html" %}
+
+{% block title %}Portföy - Funding Fee Scanner{% endblock %}
+
+{% block content %}
+<div class="row">
+    <!-- Portfolio Summary -->
+    <div class="col-12 mb-4">
+        <div class="row">
+            <div class="col-md-3">
+                <div class="card stats-card bg-primary text-white">
+                    <div class="stats-value">${{ "%.2f"|format(portfolio.balance) }}</div>
+                    <div class="stats-label">Mevcut Bakiye</div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card stats-card bg-info text-white">
+                    <div class="stats-value">{{ positions|length }}</div>
+                    <div class="stats-label">Açık Pozisyonlar</div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card stats-card {% if portfolio.current_total_pnl >= 0 %}bg-success{% else %}bg-danger{% endif %} text-white" id="total-pnl-card">
+                    <div class="stats-value" id="portfolio-total-pnl">${{ "%.2f"|format(portfolio.current_total_pnl) }}</div>
+                    <div class="stats-label">Toplam P&L</div>
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card stats-card bg-warning text-dark">
+                    <div class="stats-value">{{ trade_history|length }}</div>
+                    <div class="stats-label">Tamamlanan İşlemler</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Open Positions -->
+    <div class="col-12 mb-4">
+        <div class="card">
+            <div class="card-header bg-danger text-white d-flex justify-content-between align-items-center">
+                <h5 class="mb-0">
+                    <i class="fas fa-exclamation-triangle me-2"></i>
+                    Açık Pozisyonlar
+                </h5>
+                <div>
+                    <button class="btn btn-light btn-sm me-1" onclick="refreshPositionPrices()" id="refresh-btn">
+                        <i class="fas fa-sync-alt me-1"></i>Fiyatları Yenile
+                    </button>
+                    {% if mode == 'demo' %}
+                    <button class="btn btn-warning btn-sm me-1" onclick="closeAllPositions()" id="close-all-btn">
+                        <i class="fas fa-times-circle me-1"></i>Hepsini Kapat
+                    </button>
+                    <button class="btn btn-danger btn-sm me-1" onclick="resetPortfolio()" id="reset-btn">
+                        <i class="fas fa-undo me-1"></i>Reset
+                    </button>
+                    {% endif %}
+                    <span class="badge bg-light text-dark">
+                        <i class="fas fa-clock me-1"></i>
+                        <span id="last-price-update">--</span>
+                    </span>
+                </div>
+            </div>
+            <div class="card-body p-0">
+                {% if positions %}
+                <div class="table-responsive">
+                    <table class="table table-hover mb-0" id="positions-table">
+                        <thead class="table-dark">
+                            <tr>
+                                <th class="sortable" data-column="id" style="cursor: pointer;">
+                                    ID <i class="fas fa-sort ms-1" id="sort-id"></i>
+                                </th>
+                                <th class="sortable" data-column="symbol" style="cursor: pointer;">
+                                    Parite <i class="fas fa-sort ms-1" id="sort-symbol"></i>
+                                </th>
+                                <th class="sortable" data-column="side" style="cursor: pointer;">
+                                    Yön <i class="fas fa-sort ms-1" id="sort-side"></i>
+                                </th>
+                                <th class="sortable" data-column="leverage" style="cursor: pointer;">
+                                    Kaldıraç <i class="fas fa-sort ms-1" id="sort-leverage"></i>
+                                </th>
+                                <th>Pozisyon</th>
+                                <th class="sortable" data-column="margin" style="cursor: pointer;">
+                                    Margin <i class="fas fa-sort ms-1" id="sort-margin"></i>
+                                </th>
+                                <th class="sortable" data-column="entry_time" style="cursor: pointer;">
+                                    Açılış Zamanı <i class="fas fa-sort ms-1" id="sort-entry_time"></i>
+                                </th>
+                                <th>Açık Süre</th>
+                                <th class="sortable" data-column="entry_price" style="cursor: pointer;">
+                                    Giriş Fiyatı <i class="fas fa-sort ms-1" id="sort-entry_price"></i>
+                                </th>
+                                <th class="sortable" data-column="current_price" style="cursor: pointer;">
+                                    Güncel Fiyat <i class="fas fa-sort ms-1" id="sort-current_price"></i>
+                                </th>
+                                <th>Fiyat Değişimi</th>
+                                <th class="sortable" data-column="current_pnl" style="cursor: pointer;">
+                                    Fiyat P&L <i class="fas fa-sort ms-1" id="sort-current_pnl"></i>
+                                </th>
+                                <th class="sortable" data-column="funding_pnl" style="cursor: pointer;">
+                                    Fonlama P&L <i class="fas fa-sort ms-1" id="sort-funding_pnl"></i>
+                                </th>
+                                <th class="sortable" data-column="total_pnl" style="cursor: pointer;">
+                                    Toplam P&L <i class="fas fa-sort ms-1" id="sort-total_pnl"></i>
+                                </th>
+                                <th>İşlemler</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for pos in positions %}
+                            <tr class="{% if pos.side == 'LONG' %}position-long{% else %}position-short{% endif %}" 
+                                data-id="{{ pos.id }}"
+                                data-symbol="{{ pos.symbol }}"
+                                data-side="{{ pos.side }}"
+                                data-leverage="{{ pos.leverage }}"
+                                data-margin="{{ pos.margin }}"
+                                data-entry-time="{{ pos.entry_time }}"
+                                data-entry-price="{{ pos.entry_price }}"
+                                data-current-price="{{ pos.current_price }}"
+                                data-current-pnl="{{ pos.current_pnl }}"
+                                data-funding-pnl="{{ pos.funding_pnl }}"
+                                data-total-pnl="{{ pos.total_pnl }}">
+                                <td>
+                                    <span class="badge bg-primary">#{{ pos.id }}</span>
+                                </td>
+                                <td>
+                                    <strong>{{ pos.symbol }}</strong>
+                                </td>
+                                <td>
+                                    <span class="badge bg-{{ pos.side_color }}">
+                                        {% if pos.side == 'LONG' %}
+                                            <i class="fas fa-arrow-up me-1"></i>
+                                        {% else %}
+                                            <i class="fas fa-arrow-down me-1"></i>
+                                        {% endif %}
+                                        {{ pos.side }}
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="badge bg-{{ pos.leverage_color }}">
+                                        {{ pos.get('leverage', 1) }}x
+                                    </span>
+                                </td>
+                                <td>
+                                    <strong>${{ "%.2f"|format(pos.amount) }}</strong>
+                                </td>
+                                <td>
+                                    <span class="text-muted">
+                                        ${{ "%.2f"|format(pos.get('margin_used', pos.amount)) }}
+                                    </span>
+                                </td>
+                                <td>
+                                    <small class="text-muted">
+                                        <i class="fas fa-calendar me-1"></i>
+                                        <span class="entry-time" data-entry-time="{{ pos.entry_time }}">
+                                            {{ pos.entry_time[:19] if pos.entry_time else 'N/A' }}
+                                        </span>
+                                    </small>
+                                </td>
+                                <td>
+                                    <small class="text-info fw-bold">
+                                        <i class="fas fa-clock me-1"></i>
+                                        <span class="duration" data-entry-time="{{ pos.entry_time }}">
+                                            --h --m
+                                        </span>
+                                    </small>
+                                </td>
+                                <td>
+                                    <code>${{ "%.4f"|format(pos.entry_price) }}</code>
+                                </td>
+                                <td>
+                                    <code class="current-price" data-symbol="{{ pos.symbol }}">${{ "%.4f"|format(pos.get('current_price', pos.entry_price)) }}</code>
+                                </td>
+                                <td>
+                                    <span class="price-change" data-symbol="{{ pos.symbol }}">
+                                        <span class="fw-bold text-muted">--%</span>
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="price-pnl fw-bold" data-symbol="{{ pos.symbol }}">
+                                        <span class="text-muted">$0.00</span>
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="text-success">
+                                        ${{ "%.4f"|format(pos.get('funding_collected', 0)) }}
+                                        <br>
+                                        <small class="text-muted">{{ pos.funding_rate_percent }}</small>
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="total-pnl fw-bold {% if pos.total_pnl >= 0 %}text-success{% else %}text-danger{% endif %}" data-symbol="{{ pos.symbol }}">
+                                        {% if pos.total_pnl >= 0 %}
+                                            <i class="fas fa-arrow-up me-1"></i>
+                                        {% else %}
+                                            <i class="fas fa-arrow-down me-1"></i>
+                                        {% endif %}
+                                        ${{ "%.2f"|format(pos.total_pnl) }}
+                                    </span>
+                                </td>
+                                <td>
+                                    <div class="d-grid">
+                                        <button class="btn btn-danger btn-sm" 
+                                                data-position-id="{{ pos.id }}" data-symbol="{{ pos.symbol }}" data-price="{{ pos.get('current_price', pos.entry_price) }}" onclick="closePositionModal(this.dataset.positionId, this.dataset.symbol, parseFloat(this.dataset.price))">
+                                            <i class="fas fa-times-circle me-1"></i>Pozisyon Kapat
+                                        </button>
+                                    </div>
+                                </td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                        <tfoot class="table-secondary">
+                            <tr class="fw-bold">
+                                <td colspan="11" class="text-end">TOPLAM POZİSYON KARLILIK:</td>
+                                <td>
+                                    <span id="total-price-pnl" class="fw-bold text-muted">$0.00</span>
+                                </td>
+                                <td>
+                                    <span id="total-funding-pnl" class="fw-bold text-success">$0.00</span>
+                                </td>
+                                <td>
+                                    <span id="total-all-pnl" class="fw-bold text-primary">$0.00</span>
+                                </td>
+                                <td></td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+                {% else %}
+                <div class="text-center p-5">
+                    <i class="fas fa-inbox fa-3x text-muted mb-3"></i>
+                    <h5 class="text-muted">Açık pozisyon bulunmuyor</h5>
+                    <p class="text-muted">Yeni pozisyon açmak için ana sayfayı kullanın.</p>
+                    <a href="/open_position" class="btn btn-primary">
+                        <i class="fas fa-plus me-1"></i>Pozisyon Aç
+                    </a>
+                </div>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+
+    <!-- Trade History -->
+    <div class="col-12">
+        <div class="card">
+            <div class="card-header bg-info text-white">
+                <h5 class="mb-0">
+                    <i class="fas fa-history me-2"></i>
+                    İşlem Geçmişi
+                </h5>
+            </div>
+            <div class="card-body p-0">
+                {% if trade_history %}
+                <div class="table-responsive">
+                    <table class="table table-hover mb-0">
+                        <thead class="table-dark">
+                            <tr>
+                                <th>ID</th>
+                                <th>Parite</th>
+                                <th>Yön</th>
+                                <th>Giriş</th>
+                                <th>Çıkış</th>
+                                <th>P&L</th>
+                                <th>Fonlama</th>
+                                <th>Toplam</th>
+                                <th>Tarih</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for trade in trade_history %}
+                            <tr>
+                                <td>
+                                    <span class="badge bg-secondary">#{{ trade.id }}</span>
+                                </td>
+                                <td>{{ trade.symbol }}</td>
+                                <td>
+                                    <span class="badge bg-{{ trade.side_color }}">{{ trade.side }}</span>
+                                </td>
+                                <td>
+                                    <code>${{ "%.4f"|format(trade.entry_price) }}</code>
+                                </td>
+                                <td>
+                                    <code>${{ "%.4f"|format(trade.get('exit_price', 0)) }}</code>
+                                </td>
+                                <td>
+                                    <span class="{% if trade.get('price_pnl', 0) >= 0 %}text-success{% else %}text-danger{% endif %}">
+                                        ${{ "%.2f"|format(trade.get('price_pnl', 0)) }}
+                                    </span>
+                                </td>
+                                <td>
+                                    <span class="text-success">
+                                        ${{ "%.4f"|format(trade.get('funding_collected', 0)) }}
+                                    </span>
+                                </td>
+                                <td>
+                                    <strong class="{% if trade.get('total_pnl', 0) >= 0 %}text-success{% else %}text-danger{% endif %}">
+                                        ${{ "%.2f"|format(trade.get('total_pnl', 0)) }}
+                                    </strong>
+                                </td>
+                                <td>
+                                    <small class="text-muted">
+                                        {{ trade.get('entry_time_formatted', 'N/A') }}
+                                    </small>
+                                </td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+                {% else %}
+                <div class="text-center p-5">
+                    <i class="fas fa-chart-line fa-3x text-muted mb-3"></i>
+                    <h5 class="text-muted">Henüz tamamlanmış işlem yok</h5>
+                    <p class="text-muted">İlk işleminizi yapmaya başlayın!</p>
+                </div>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Close Position Modal -->
+<div class="modal fade" id="closePositionModal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">
+                    <i class="fas fa-times me-2"></i>
+                    Pozisyon Kapat
+                </h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <div class="alert alert-warning">
+                    <i class="fas fa-exclamation-triangle me-2"></i>
+                    Bu pozisyonu kapatmak istediğinizden emin misiniz?
+                </div>
+                
+                <div class="mb-3">
+                    <label class="form-label">Pozisyon ID</label>
+                    <input type="text" class="form-control" id="close-position-id" readonly>
+                </div>
+                
+                <div class="mb-3">
+                    <label class="form-label">Parite</label>
+                    <input type="text" class="form-control" id="close-symbol" readonly>
+                </div>
+                
+                <div class="mb-3">
+                    <label class="form-label">Çıkış Fiyatı</label>
+                    <input type="number" class="form-control" id="close-price" step="0.0001">
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                    <i class="fas fa-arrow-left me-1"></i>İptal
+                </button>
+                <button type="button" class="btn btn-danger" onclick="submitClosePosition()">
+                    <i class="fas fa-check me-1"></i>Pozisyonu Kapat
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Collect Funding Modal -->
+<div class="modal fade" id="collectFundingModal" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">
+                    <i class="fas fa-coins me-2"></i>
+                    Fonlama Ödemesi Topla
+                </h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <div class="mb-3">
+                    <label class="form-label">Pozisyon ID</label>
+                    <input type="text" class="form-control" id="funding-position-id" readonly>
+                </div>
+                
+                <div class="mb-3">
+                    <label class="form-label">Parite</label>
+                    <input type="text" class="form-control" id="funding-symbol" readonly>
+                </div>
+                
+                <div class="mb-3">
+                    <label class="form-label">Fonlama Miktarı (USDT)</label>
+                    <input type="number" class="form-control" id="funding-amount" step="0.0001">
+                    <div class="form-text">Tahmini miktar otomatik hesaplandı</div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                    <i class="fas fa-times me-1"></i>İptal
+                </button>
+                <button type="button" class="btn btn-success" onclick="submitCollectFunding()">
+                    <i class="fas fa-check me-1"></i>Fonlama Topla
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+// Sayfa yüklendiğinde fiyatları güncelle
+document.addEventListener('DOMContentLoaded', function() {
+    refreshPositionPrices();
+    updateDurations();
+    calculateTotalPnL();
+    
+    // Table sorting'i initialize et
+    initializeTableSorting();
+    
+    // 2 dakikada bir otomatik güncelle
+    setInterval(refreshPositionPrices, 120000);
+    
+    // Her dakika süreleri güncelle
+    setInterval(updateDurations, 60000);
+});
+
+function updateDurations() {
+    document.querySelectorAll('.duration').forEach(element => {
+        const entryTime = element.dataset.entryTime;
+        if (entryTime && entryTime !== 'None') {
+            try {
+                const entryDate = new Date(entryTime);
+                const now = new Date();
+                const diffMs = now - entryDate;
+                
+                const hours = Math.floor(diffMs / (1000 * 60 * 60));
+                const minutes = Math.floor((diffMs % (1000 * 60 * 60)) / (1000 * 60));
+                
+                element.textContent = `${hours}s ${minutes}d`;
+                
+                // Renk kodlama
+                if (hours >= 24) {
+                    element.className = 'text-warning fw-bold';
+                } else if (hours >= 12) {
+                    element.className = 'text-info fw-bold';
+                } else {
+                    element.className = 'text-success fw-bold';
+                }
+            } catch (e) {
+                element.textContent = '--s --d';
+            }
+        }
+    });
+}
+
+function calculateTotalPnL() {
+    let totalPricePnl = 0;
+    let totalFundingPnl = 0;
+    let totalAllPnl = 0;
+    
+    // Fiyat P&L toplamı
+    document.querySelectorAll('.price-pnl span').forEach(element => {
+        if (element && element.textContent) {
+            const value = parseFloat(element.textContent.replace('$', '')) || 0;
+            totalPricePnl += value;
+        }
+    });
+    
+    // Fonlama P&L toplamı  
+    document.querySelectorAll('td:nth-child(13)').forEach(element => {
+        const fundingSpan = element.querySelector('span');
+        if (fundingSpan && fundingSpan.textContent) {
+            const fundingText = fundingSpan.textContent;
+            if (fundingText.includes('$')) {
+                const value = parseFloat(fundingText.replace('$', '')) || 0;
+                totalFundingPnl += value;
+            }
+        }
+    });
+    
+    // Toplam P&L toplamı
+    document.querySelectorAll('.total-pnl').forEach(element => {
+        if (element && element.textContent) {
+            const value = parseFloat(element.textContent.replace(/[$+−-]/g, '')) || 0;
+            totalAllPnl += value;
+        }
+    });
+    
+    // Değerleri güncelle
+    const totalPricePnlElement = document.getElementById('total-price-pnl');
+    const totalFundingPnlElement = document.getElementById('total-funding-pnl');
+    const totalAllPnlElement = document.getElementById('total-all-pnl');
+    
+    if (totalPricePnlElement) {
+        totalPricePnlElement.textContent = '$' + totalPricePnl.toFixed(2);
+        totalPricePnlElement.className = 'fw-bold ' + (totalPricePnl >= 0 ? 'text-success' : 'text-danger');
+    }
+    
+    if (totalFundingPnlElement) {
+        totalFundingPnlElement.textContent = '$' + totalFundingPnl.toFixed(2);
+    }
+    
+    if (totalAllPnlElement) {
+        totalAllPnlElement.textContent = '$' + totalAllPnl.toFixed(2);
+        totalAllPnlElement.className = 'fw-bold ' + (totalAllPnl >= 0 ? 'text-success' : 'text-danger');
+    }
+    
+    // Üst kısımdaki portfolio summary'i güncelle
+    const portfolioTotalPnlElement = document.getElementById('portfolio-total-pnl');
+    const totalPnlCard = document.getElementById('total-pnl-card');
+    
+    if (portfolioTotalPnlElement) {
+        portfolioTotalPnlElement.textContent = '$' + totalAllPnl.toFixed(2);
+    }
+    
+    if (totalPnlCard) {
+        // Rengi güncelle
+        const baseClasses = 'card stats-card text-white';
+        totalPnlCard.className = totalAllPnl >= 0 ? 
+            `${baseClasses} bg-success` : 
+            `${baseClasses} bg-danger`;
+    }
+}
+
+// ===============================================================================
+//                              TABLE SORTING
+// ===============================================================================
+
+let currentSort = { column: null, direction: 'asc' };
+
+function initializeTableSorting() {
+    const sortableHeaders = document.querySelectorAll('.sortable');
+    
+    sortableHeaders.forEach(header => {
+        header.addEventListener('click', function() {
+            const column = this.getAttribute('data-column');
+            sortTable(column);
+        });
+    });
+    
+    console.log('✅ Table sorting initialized');
+}
+
+function sortTable(column) {
+    const table = document.getElementById('positions-table');
+    if (!table) return;
+    
+    const tbody = table.querySelector('tbody');
+    const rows = Array.from(tbody.querySelectorAll('tr'));
+    
+    // Sorting direction'ı belirle
+    let direction = 'asc';
+    if (currentSort.column === column && currentSort.direction === 'asc') {
+        direction = 'desc';
+    }
+    
+    // Sort iconlarını temizle
+    document.querySelectorAll('.sortable i').forEach(icon => {
+        icon.className = 'fas fa-sort ms-1';
+    });
+    
+    // Active sort icon'u güncelle
+    const currentIcon = document.querySelector(`#sort-${column}`);
+    if (currentIcon) {
+        currentIcon.className = direction === 'asc' ? 
+            'fas fa-sort-up ms-1' : 'fas fa-sort-down ms-1';
+    }
+    
+    // Satırları sırala
+    rows.sort((a, b) => {
+        let aValue = getColumnValue(a, column);
+        let bValue = getColumnValue(b, column);
+        
+        // Numeric columns için sayısal karşılaştırma
+        if (['id', 'leverage', 'margin', 'entry_price', 'current_price', 'current_pnl', 'funding_pnl', 'total_pnl'].includes(column)) {
+            aValue = parseFloat(aValue) || 0;
+            bValue = parseFloat(bValue) || 0;
+        }
+        
+        // Date columns için tarih karşılaştırması
+        if (column === 'entry_time') {
+            aValue = new Date(aValue);
+            bValue = new Date(bValue);
+        }
+        
+        let comparison = 0;
+        if (aValue > bValue) comparison = 1;
+        if (aValue < bValue) comparison = -1;
+        
+        return direction === 'desc' ? comparison * -1 : comparison;
+    });
+    
+    // Sıralanmış satırları tekrar ekle
+    rows.forEach(row => tbody.appendChild(row));
+    
+    // Current sort'u güncelle
+    currentSort = { column, direction };
+    
+    console.log(`📊 Table sorted by ${column} (${direction})`);
+    
+    // Toast bildirimi
+    if (window.showToast) {
+        showToast(`📊 Tablo ${column} sütununa göre sıralandı (${direction === 'asc' ? 'A-Z ⬆️' : 'Z-A ⬇️'})`, 'info');
+    }
+}
+
+function getColumnValue(row, column) {
+    const dataAttribute = `data-${column.replace('_', '-')}`;
+    let value = row.getAttribute(dataAttribute);
+    
+    // Eğer data attribute yoksa, hücre içeriğini al
+    if (!value) {
+        const columnIndex = Array.from(row.parentNode.parentNode.querySelectorAll('th')).findIndex(th => 
+            th.getAttribute('data-column') === column
+        );
+        
+        if (columnIndex !== -1) {
+            const cell = row.children[columnIndex];
+            value = cell ? cell.textContent.trim() : '';
+        }
+    }
+    
+    return value || '';
+}
+
+function refreshPositionPrices() {
+    const refreshBtn = document.getElementById('refresh-btn');
+    const updateSpan = document.getElementById('last-price-update');
+    
+    // Button durumunu değiştir
+    if (refreshBtn) {
+        refreshBtn.disabled = true;
+        refreshBtn.innerHTML = '<i class="fas fa-spinner fa-spin me-1"></i>Güncelleniyor...';
+    }
+    
+    fetch('/api/update_position_prices', {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json',
+        }
+    })
+    .then(response => response.json())
+    .then(data => {
+        if (data.success) {
+            updatePositionTable(data.positions);
+            if (updateSpan) {
+                updateSpan.textContent = 'Az önce';
+            }
+            showToast('Fiyatlar güncellendi!', 'success');
+        } else {
+            showToast('Fiyat güncellenemedi: ' + data.error, 'danger');
+        }
+    })
+    .catch(error => {
+        showToast('Güncelleme hatası: ' + error.message, 'danger');
+    })
+    .finally(() => {
+        // Button durumunu geri al
+        if (refreshBtn) {
+            refreshBtn.disabled = false;
+            refreshBtn.innerHTML = '<i class="fas fa-sync-alt me-1"></i>Fiyatları Yenile';
+        }
+    });
+}
+
+function updatePositionTable(positions) {
+    positions.forEach(pos => {
+        const symbol = pos.symbol;
+        
+        // Güncel fiyatı güncelle
+        const priceElement = document.querySelector(`.current-price[data-symbol="${symbol}"]`);
+        if (priceElement && pos.current_price) {
+            priceElement.textContent = '$' + pos.current_price.toFixed(4);
+        }
+        
+        // Fiyat değişimini güncelle
+        const changeElement = document.querySelector(`.price-change[data-symbol="${symbol}"] span`);
+        if (changeElement && pos.price_change_percent !== undefined) {
+            const changePercent = pos.price_change_percent;
+            const changeColor = changePercent >= 0 ? 'text-success' : 'text-danger';
+            const changeIcon = changePercent >= 0 ? 'fa-arrow-up' : 'fa-arrow-down';
+            
+            changeElement.className = `fw-bold ${changeColor}`;
+            changeElement.innerHTML = `<i class="fas ${changeIcon} me-1"></i>${changePercent.toFixed(2)}%`;
+        }
+        
+        // Fiyat P&L'i güncelle
+        const pricePnlElement = document.querySelector(`.price-pnl[data-symbol="${symbol}"] span`);
+        if (pricePnlElement && pos.current_pnl !== undefined) {
+            const pnlColor = pos.current_pnl >= 0 ? 'text-success' : 'text-danger';
+            pricePnlElement.className = pnlColor;
+            pricePnlElement.textContent = '$' + pos.current_pnl.toFixed(2);
+        }
+        
+        // Toplam P&L'i güncelle
+        const totalPnlElement = document.querySelector(`.total-pnl[data-symbol="${symbol}"]`);
+        if (totalPnlElement && pos.total_pnl !== undefined) {
+            const totalColor = pos.total_pnl >= 0 ? 'text-success' : 'text-danger';
+            const totalIcon = pos.total_pnl >= 0 ? 'fa-arrow-up' : 'fa-arrow-down';
+            
+            totalPnlElement.className = `total-pnl fw-bold ${totalColor}`;
+            totalPnlElement.innerHTML = `<i class="fas ${totalIcon} me-1"></i>$${pos.total_pnl.toFixed(2)}`;
+        }
+    });
+    
+    // Toplamları yeniden hesapla
+    calculateTotalPnL();
+}
+
+function closePositionModal(positionId, symbol, currentPrice) {
+    document.getElementById('close-position-id').value = positionId;
+    document.getElementById('close-symbol').value = symbol;
+    document.getElementById('close-price').value = currentPrice.toFixed(4);
+    
+    const modal = new bootstrap.Modal(document.getElementById('closePositionModal'));
+    modal.show();
+}
+
+function collectFundingModal(positionId, symbol, fundingRate, amount) {
+    document.getElementById('funding-position-id').value = positionId;
+    document.getElementById('funding-symbol').value = symbol;
+    
+    // Calculate estimated funding
+    const estimatedFunding = Math.abs(fundingRate * amount);
+    document.getElementById('funding-amount').value = estimatedFunding.toFixed(4);
+    
+    const modal = new bootstrap.Modal(document.getElementById('collectFundingModal'));
+    modal.show();
+}
+
+function submitClosePosition() {
+    const positionId = document.getElementById('close-position-id').value;
+    const exitPrice = parseFloat(document.getElementById('close-price').value);
+    
+    fetch('/api/close_position', {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+            position_id: parseInt(positionId),
+            exit_price: exitPrice
+        })
+    })
+    .then(response => response.json())
+    .then(data => {
+        if (data.success) {
+            showToast(data.message, 'success');
+            bootstrap.Modal.getInstance(document.getElementById('closePositionModal')).hide();
+            setTimeout(() => location.reload(), 1500);
+        } else {
+            showToast(data.error, 'danger');
+        }
+    })
+    .catch(error => {
+        showToast('İşlem hatası: ' + error.message, 'danger');
+    });
+}
+
+function submitCollectFunding() {
+    // Bu fonksiyon VirtualPortfolio'ya collect_funding metodu eklenince tamamlanacak
+    showToast('Fonlama toplama özelliği yakında eklenecek!', 'info');
+    bootstrap.Modal.getInstance(document.getElementById('collectFundingModal')).hide();
+}
+
+// Tüm pozisyonları kapat (Portfolio sayfası için)
+function closeAllPositions() {
+    {% if mode == 'demo' %}
+    if (!confirm('🚨 TÜM POZİSYONLARI KAPAT\n\nTüm açık pozisyonlar market fiyatından kapatılacak.\nBu işlem geri alınamaz!\n\nDevam edilsin mi?')) {
+        return;
+    }
+    
+    const closeButton = document.getElementById('close-all-btn');
+    if (closeButton) {
+        closeButton.disabled = true;
+        closeButton.innerHTML = '<i class="fas fa-spinner fa-spin me-1"></i>Kapatılıyor...';
+        closeButton.className = 'btn btn-secondary btn-sm me-1';
+    }
+    
+    fetch('/api/close_all_positions', {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json',
+        }
+    })
+    .then(response => response.json())
+    .then(data => {
+        if (data.success) {
+            showToast('🎯 ' + data.message, 'success');
+            // Sayfayı 2 saniye sonra yenile
+            setTimeout(() => location.reload(), 2000);
+        } else {
+            showToast('❌ ' + data.error, 'danger');
+        }
+    })
+    .catch(error => {
+        showToast('Hepsini kapatma hatası: ' + error.message, 'danger');
+    })
+    .finally(() => {
+        if (closeButton) {
+            closeButton.disabled = false;
+            closeButton.innerHTML = '<i class="fas fa-times-circle me-1"></i>Hepsini Kapat';
+            closeButton.className = 'btn btn-warning btn-sm me-1';
+        }
+    });
+    {% else %}
+    showToast('Bu özellik sadece demo modunda çalışır', 'warning');
+    {% endif %}
+}
+
+// Portföyü fabrika ayarına döndür (Portfolio sayfası için)
+function resetPortfolio() {
+    {% if mode == 'demo' %}
+    if (!confirm('⚠️ FABRİKA AYARLARINA DÖN\n\n🔄 Tüm pozisyonlar kapatılacak\n💰 Bakiye 10,000 USDT\'ye sıfırlanacak\n📊 İşlem geçmişi silinecek\n\nBu işlem geri alınamaz! Devam edilsin mi?')) {
+        return;
+    }
+    
+    const resetButton = document.getElementById('reset-btn');
+    if (resetButton) {
+        resetButton.disabled = true;
+        resetButton.innerHTML = '<i class="fas fa-spinner fa-spin me-1"></i>Sıfırlanıyor...';
+        resetButton.className = 'btn btn-secondary btn-sm me-1';
+    }
+    
+    fetch('/api/reset_portfolio', {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json',
+        }
+    })
+    .then(response => response.json())
+    .then(data => {
+        if (data.success) {
+            showToast('🔥 ' + data.message, 'success');
+            // Ana sayfaya yönlendir
+            setTimeout(() => window.location.href = '{% if mode == "real" %}/real{% else %}/demo{% endif %}', 2000);
+        } else {
+            showToast('❌ ' + data.error, 'danger');
+        }
+    })
+    .catch(error => {
+        showToast('Reset hatası: ' + error.message, 'danger');
+    })
+    .finally(() => {
+        if (resetButton) {
+            resetButton.disabled = false;
+            resetButton.innerHTML = '<i class="fas fa-undo me-1"></i>Reset';
+            resetButton.className = 'btn btn-danger btn-sm me-1';
+        }
+    });
+    {% else %}
+    showToast('Bu özellik sadece demo modunda çalışır', 'warning');
+    {% endif %}
+}
+</script>
+{% endblock %}

@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}Binance Funding Fee Scanner{% endblock %}</title>
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <style>
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        .navbar-brand {
+            font-weight: bold;
+            font-size: 1.5rem;
+        }
+        
+        .card {
+            border: none;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            backdrop-filter: blur(10px);
+            background: rgba(255,255,255,0.95);
+        }
+        
+        /* Urgent funding yanıp sönme efekti */
+        .urgent-funding {
+            animation: urgentPulse 1s infinite;
+            border: 2px solid #dc3545 !important;
+        }
+        
+        @keyframes urgentPulse {
+            0% { 
+                box-shadow: 0 0 5px rgba(220, 53, 69, 0.5);
+                transform: scale(1);
+            }
+            50% { 
+                box-shadow: 0 0 20px rgba(220, 53, 69, 0.8);
+                transform: scale(1.02);
+            }
+            100% { 
+                box-shadow: 0 0 5px rgba(220, 53, 69, 0.5);
+                transform: scale(1);
+            }
+        }
+        
+        /* Pulse button efekti */
+        .pulse-button {
+            animation: pulseButton 1.5s infinite;
+        }
+        
+        @keyframes pulseButton {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        
+        .card-header {
+            border-radius: 15px 15px 0 0 !important;
+            font-weight: bold;
+        }
+        
+        .table {
+            background: rgba(255,255,255,0.9);
+        }
+        
+        .btn {
+            border-radius: 10px;
+            font-weight: 500;
+        }
+        
+        .funding-positive {
+            color: #dc3545;
+            font-weight: bold;
+        }
+        
+        .funding-negative {
+            color: #28a745;
+            font-weight: bold;
+        }
+        
+        .loading {
+            display: none;
+        }
+        
+        .pulse {
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { opacity: 1; }
+            50% { opacity: 0.5; }
+            100% { opacity: 1; }
+        }
+        
+        .leverage-1x { color: #0dcaf0; }
+        .leverage-low { color: #ffc107; }
+        .leverage-high { color: #dc3545; }
+        
+        .position-long { background: linear-gradient(90deg, #28a745 0%, rgba(40,167,69,0.1) 100%); }
+        .position-short { background: linear-gradient(90deg, #dc3545 0%, rgba(220,53,69,0.1) 100%); }
+        
+        .stats-card {
+            text-align: center;
+            padding: 20px;
+        }
+        
+        .stats-value {
+            font-size: 2rem;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        
+        .stats-label {
+            color: #6c757d;
+            font-size: 0.9rem;
+        }
+        
+        .sortable {
+            cursor: pointer;
+            user-select: none;
+        }
+        
+        .sortable:hover {
+            background-color: rgba(255,255,255,0.1);
+        }
+        
+        .countdown-time {
+            font-family: 'Courier New', monospace;
+            font-weight: bold;
+        }
+        
+        .position-warning {
+            animation: blink 1.5s infinite;
+        }
+        
+        @keyframes blink {
+            0%, 50% { opacity: 1; }
+            51%, 100% { opacity: 0.3; }
+        }
+        
+        /* Otomatik işlem butonu animasyonu */
+        .btn.blinking {
+            animation: pulse 2s infinite;
+            background-color: #ff6b6b !important;
+            border-color: #ff6b6b !important;
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(255, 107, 107, 0.7); }
+            70% { transform: scale(1.05); box-shadow: 0 0 0 10px rgba(255, 107, 107, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(255, 107, 107, 0); }
+        }
+
+        /* Ana sayfa iyileştirmeleri */
+        .stats-card {
+            border-radius: 15px !important;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.2s ease;
+        }
+        
+        .stats-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+        }
+        
+        .table th {
+            border-top: none;
+            font-weight: 600;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        
+        .table-hover tbody tr:hover {
+            background-color: rgba(102, 126, 234, 0.05);
+        }
+        
+        .funding-positive {
+            background: linear-gradient(135deg, #ff6b6b, #ee5a52);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: bold;
+        }
+        
+        .funding-negative {
+            background: linear-gradient(135deg, #4ecdc4, #44a08d);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: bold;
+        }
+        
+        .btn-gradient {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border: none;
+            color: white;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-gradient:hover {
+            background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+            transform: translateY(-1px);
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark {% if mode == 'real' %}bg-danger{% else %}bg-dark{% endif %}">
+        <div class="container">
+            <a class="navbar-brand" href="/">
+                <i class="fas fa-chart-line me-2"></i>
+                Funding Fee Scanner
+                {% if mode == 'real' %}
+                    <span class="badge bg-warning text-dark ms-2">GERÇEK ORTAM</span>
+                {% elif mode == 'demo' %}
+                    <span class="badge bg-info ms-2">DEMO ORTAM</span>
+                {% endif %}
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="{% if mode == 'real' %}/real{% else %}/demo{% endif %}">
+                            <i class="fas fa-home me-1"></i>Ana Sayfa
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/portfolio">
+                            <i class="fas fa-wallet me-1"></i>Portföy
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/open_position">
+                            <i class="fas fa-plus me-1"></i>Pozisyon Aç
+                        </a>
+                    </li>
+                </ul>
+                
+                <ul class="navbar-nav">
+                    <!-- Mod Değiştirme -->
+                    {% if mode %}
+                    <li class="nav-item dropdown me-3">
+                        <a class="nav-link dropdown-toggle" href="#" id="modeDropdown" role="button" data-bs-toggle="dropdown">
+                            <i class="fas fa-exchange-alt me-1"></i>
+                            {% if mode == 'real' %}Gerçek Ortam{% else %}Demo Ortam{% endif %}
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="/demo">
+                                <i class="fas fa-graduation-cap me-2 text-primary"></i>Demo Ortam
+                            </a></li>
+                            <li><a class="dropdown-item" href="/real">
+                                <i class="fas fa-dollar-sign me-2 text-danger"></i>Gerçek Ortam
+                            </a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="/">
+                                <i class="fas fa-home me-2"></i>Mod Seçimi
+                            </a></li>
+                        </ul>
+                    </li>
+                    {% endif %}
+                    
+                    <li class="nav-item">
+                        <span class="navbar-text">
+                            <i class="fas fa-clock me-1"></i>
+                            <span id="current-time"></span>
+                        </span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container mt-4">
+        {% block content %}{% endblock %}
+    </div>
+
+    <!-- Success/Error Messages -->
+    <div class="position-fixed top-0 end-0 p-3" style="z-index: 1050">
+        <div id="toast-container"></div>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        // Real-time clock
+        function updateClock() {
+            const now = new Date();
+            const timeElement = document.getElementById('current-time');
+            if (timeElement) {
+                timeElement.textContent = now.toLocaleTimeString('tr-TR');
+            }
+        }
+        
+        setInterval(updateClock, 1000);
+        updateClock();
+        
+        // Toast notification function
+        function showToast(message, type = 'success') {
+            const toastHtml = `
+                <div class="toast align-items-center text-white bg-${type}" role="alert">
+                    <div class="d-flex">
+                        <div class="toast-body">
+                            ${message}
+                        </div>
+                        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+                    </div>
+                </div>
+            `;
+            
+            const toastContainer = document.getElementById('toast-container');
+            toastContainer.insertAdjacentHTML('beforeend', toastHtml);
+            
+            const toastElement = toastContainer.lastElementChild;
+            const toast = new bootstrap.Toast(toastElement);
+            toast.show();
+            
+            // Remove after hide
+            toastElement.addEventListener('hidden.bs.toast', () => {
+                toastElement.remove();
+            });
+        }
+        
+        // Format currency
+        function formatCurrency(value) {
+            return new Intl.NumberFormat('tr-TR', {
+                style: 'currency',
+                currency: 'USD',
+                minimumFractionDigits: 2,
+                maximumFractionDigits: 4
+            }).format(value);
+        }
+        
+        // Format percentage
+        function formatPercentage(value) {
+            return (value * 100).toFixed(4) + '%';
+        }
+        
+        // Modal kalıcılığı için sayfa yenilenmesini engelle
+        let modalOpen = false;
+        
+        // Modal açılışını izle
+        document.addEventListener('DOMContentLoaded', function() {
+            const modals = document.querySelectorAll('.modal');
+            modals.forEach(modal => {
+                modal.addEventListener('show.bs.modal', function() {
+                    modalOpen = true;
+                });
+                modal.addEventListener('hide.bs.modal', function() {
+                    modalOpen = false;
+                });
+            });
+            
+            // Sayfa yenilenmesini engelle (modal açıkken)
+            window.addEventListener('beforeunload', function(e) {
+                if (modalOpen) {
+                    e.preventDefault();
+                    e.returnValue = 'Modal açık durumda. Çıkmak istediğinizden emin misiniz?';
+                    return e.returnValue;
+                }
+            });
+            
+            // F5 tuşunu engelle (modal açıkken)
+            document.addEventListener('keydown', function(e) {
+                if (modalOpen && e.key === 'F5') {
+                    e.preventDefault();
+                    showToast('Modal açıkken sayfa yenilenemez!', 'warning');
+                }
+            });
+        });
+    </script>
+    
+    <!-- Global Error Monitoring System -->
+    <script>
+    // ===============================================================================
+    //                           GLOBAL ERROR MONITORING
+    // ===============================================================================
+    
+    class FrontendErrorMonitor {
+        constructor() {
+            this.errors = [];
+            this.performanceIssues = [];
+            this.apiFailures = 0;
+            this.setupGlobalHandlers();
+            this.startHealthCheck();
+        }
+        
+        setupGlobalHandlers() {
+            // JavaScript hatalarını yakala
+            window.addEventListener('error', (event) => {
+                this.logError('JAVASCRIPT_ERROR', event.error?.message || 'Unknown error', {
+                    filename: event.filename,
+                    line: event.lineno,
+                    column: event.colno,
+                    stack: event.error?.stack
+                });
+            });
+            
+            // Promise rejection'ları yakala
+            window.addEventListener('unhandledrejection', (event) => {
+                this.logError('PROMISE_REJECTION', event.reason?.message || 'Promise rejection', {
+                    reason: event.reason
+                });
+            });
+            
+            // Fetch hatalarını yakala ve performans izle
+            const originalFetch = window.fetch;
+            window.fetch = (...args) => {
+                const startTime = performance.now();
+                
+                return originalFetch(...args)
+                    .then(response => {
+                        const duration = performance.now() - startTime;
+                        
+                        // Yavaş API çağrıları (3+ saniye)
+                        if (duration > 3000) {
+                            this.logPerformanceIssue(`API_SLOW: ${args[0]}`, duration);
+                        }
+                        
+                        // API hataları
+                        if (!response.ok) {
+                            this.apiFailures++;
+                            this.logError('API_ERROR', `${response.status} ${response.statusText}`, {
+                                url: args[0],
+                                status: response.status,
+                                duration: duration
+                            });
+                        }
+                        
+                        return response;
+                    })
+                    .catch(error => {
+                        this.apiFailures++;
+                        this.logError('FETCH_ERROR', error.message, {
+                            url: args[0],
+                            duration: performance.now() - startTime
+                        });
+                        throw error;
+                    });
+            };
+        }
+        
+        logError(type, message, details = {}) {
+            const errorEntry = {
+                timestamp: new Date().toISOString(),
+                type: type,
+                message: message,
+                details: details,
+                userAgent: navigator.userAgent,
+                url: window.location.href
+            };
+            
+            this.errors.push(errorEntry);
+            
+            // Son 50 hatayı tut
+            if (this.errors.length > 50) {
+                this.errors = this.errors.slice(-50);
+            }
+            
+            console.error(`🚨 [${type}] ${message}`, details);
+            
+            // Critical hatalar için kullanıcıya bildir
+            if (type.includes('CRITICAL') || this.errors.length > 10) {
+                this.showErrorToast('⚠️ Sistem hatası tespit edildi. Sayfa yenilemeyi deneyin.');
+            }
+        }
+        
+        logPerformanceIssue(operation, duration) {
+            const issue = {
+                timestamp: new Date().toISOString(),
+                operation: operation,
+                duration: duration
+            };
+            
+            this.performanceIssues.push(issue);
+            
+            if (this.performanceIssues.length > 20) {
+                this.performanceIssues = this.performanceIssues.slice(-20);
+            }
+            
+            console.warn(`⚡ PERFORMANCE ISSUE: ${operation} took ${duration.toFixed(2)}ms`);
+        }
+        
+        startHealthCheck() {
+            // Her 60 saniyede sistem durumunu kontrol et
+            setInterval(() => {
+                fetch('/api/health')
+                    .then(response => response.json())
+                    .then(data => {
+                        if (data.status === 'CRITICAL') {
+                            this.showErrorToast('🚨 Sistem kritik durumda! Lütfen sayfayı yenileyin.');
+                        } else if (data.status === 'WARNING') {
+                            console.warn('⚠️ Sistem uyarı durumunda:', data);
+                        }
+                        
+                        // Console'a health durumu yaz
+                        console.log(`🏥 Health Check: ${data.status}`, data);
+                    })
+                    .catch(error => {
+                        this.logError('HEALTH_CHECK_FAILED', 'Health check başarısız', {error: error.message});
+                    });
+            }, 60000);
+        }
+        
+        showErrorToast(message) {
+            // Toast bildirimi göster
+            if (window.showToast) {
+                window.showToast(message, 'danger');
+            } else {
+                alert(message);
+            }
+        }
+        
+        getStatus() {
+            const recentErrors = this.errors.filter(e => 
+                (Date.now() - new Date(e.timestamp).getTime()) < 300000 // Son 5 dakika
+            );
+            
+            return {
+                totalErrors: this.errors.length,
+                recentErrors: recentErrors.length,
+                apiFailures: this.apiFailures,
+                performanceIssues: this.performanceIssues.length,
+                status: recentErrors.length > 5 ? 'WARNING' : 'HEALTHY'
+            };
+        }
+    }
+    
+    // Global error monitor başlat
+    window.errorMonitor = new FrontendErrorMonitor();
+    
+    // Debug için console'da erişilebilir yap
+    window.getErrorReport = () => {
+        return {
+            errors: window.errorMonitor.errors,
+            performance: window.errorMonitor.performanceIssues,
+            status: window.errorMonitor.getStatus()
+        };
+    };
+    
+    console.log('🛡️ Frontend Error Monitoring Aktif');
+    </script>
+    
+    {% block scripts %}{% endblock %}
+</body>
+</html>

@@ -1,0 +1,44 @@
+{
+  "trades": [
+    {
+      "pair_name": "LINK-LTC",
+      "opening_criteria": {
+        "z_score": 2.34558239991582,
+        "correlation": 0.7756229543417139,
+        "p_value": 0.30043418346768025,
+        "hedge_ratio": 0.18379157656566786,
+        "volatility": 1.3886551084773526,
+        "atr": 1.614724642857143,
+        "backtest_pnl": 0.7232706895634768,
+        "backtest_trades": 13,
+        "avg_pnl_per_trade": 0.05563620688949822,
+        "max_drawdown": 5.201842585496083,
+        "pnl_drawdown_ratio": 0.13904124887979494,
+        "hedge_stability": "True",
+        "recent_corr_stable": "True",
+        "mean_reversion_speed": 2.1408874517135255,
+        "leverage": 2,
+        "position_size": 50.0,
+        "price1": 17.152,
+        "price2": 100.84,
+        "opening_time": "2025-07-17T18:07:13.947364",
+        "opening_hour": 18,
+        "opening_day": "Thursday",
+        "spread_mean": -1.692559178544616,
+        "spread_std": 2.302171129932671,
+        "spread_range": 13.482258778731412,
+        "market_cap_category": "major_major",
+        "pair_type": "cross_sector_defi_payment"
+      },
+      "closing_result": {
+        "close_reason": "STOP-LOSS: Aşırı Z-Score 2.35 > 1.50",
+        "close_time": "2025-07-17T18:37:39.415769",
+        "close_z_score": 2.34558239991582,
+        "close_price1": 17.152,
+        "close_price2": 100.84,
+        "total_pnl": -0.12386012741225892,
+        "positions_closed": 4,
+        "trade_duration_hours": 0.5070089466666666
+      },
+      "profit_loss": -0.12386012741225892,
+      "is_profitable": 

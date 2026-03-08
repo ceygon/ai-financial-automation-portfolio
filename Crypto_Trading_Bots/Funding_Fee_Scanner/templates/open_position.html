@@ -1,0 +1,376 @@
+{% extends "base.html" %}
+
+{% block title %}Pozisyon Aç - Funding Fee Scanner{% endblock %}
+
+{% block content %}
+<div class="row">
+    <!-- Quick Stats -->
+    <div class="col-12 mb-4">
+        <div class="card bg-info text-white">
+            <div class="card-body text-center">
+                <h4><i class="fas fa-wallet me-2"></i>Mevcut Bakiye: ${{ "%.2f"|format(balance) }}</h4>
+                <p class="mb-0">Yeni pozisyon açmak için aşağıdaki formu kullanın veya hızlı seçeneklerden birini seçin.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6">
+        <!-- Position Form -->
+        <div class="card">
+            <div class="card-header bg-primary text-white">
+                <h5 class="mb-0">
+                    <i class="fas fa-plus me-2"></i>
+                    Yeni Pozisyon Aç
+                </h5>
+            </div>
+            <div class="card-body">
+                <form id="positionForm">
+                    <div class="mb-3">
+                        <label class="form-label">
+                            <i class="fas fa-coins me-1"></i>Parite
+                        </label>
+                        <input type="text" class="form-control" id="symbol" 
+                               placeholder="BTCUSDT" required>
+                        <div class="form-text">Örnek: BTCUSDT, ETHUSDT, ADAUSDT</div>
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label class="form-label">
+                            <i class="fas fa-exchange-alt me-1"></i>İşlem Yönü
+                        </label>
+                        <select class="form-select" id="side" required>
+                            <option value="">Seçiniz...</option>
+                            <option value="LONG">LONG (Fiyat yükselişi beklentisi)</option>
+                            <option value="SHORT">SHORT (Fiyat düşüşü beklentisi)</option>
+                        </select>
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label class="form-label">
+                            <i class="fas fa-dollar-sign me-1"></i>Güncel Fiyat
+                        </label>
+                        <input type="number" class="form-control" id="price" 
+                               step="0.0001" placeholder="0.0000" required>
+                        <div class="form-text">Parite seçildikten sonra otomatik doldurulacak</div>
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label class="form-label">
+                            <i class="fas fa-percentage me-1"></i>Fonlama Oranı (%)
+                        </label>
+                        <input type="number" class="form-control" id="funding_rate" 
+                               step="0.0001" placeholder="0.0000" required>
+                        <div class="form-text">Negatif: LONG önerilir, Pozitif: SHORT önerilir</div>
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label class="form-label">
+                            <i class="fas fa-layer-group me-1"></i>Kaldıraç
+                        </label>
+                        <select class="form-select" id="leverage" onchange="updateCalculations()">
+                            <option value="1" class="text-primary">1x (Güvenli)</option>
+                            <option value="2" class="text-warning">2x (Orta Risk)</option>
+                            <option value="3" class="text-warning">3x (Orta Risk)</option>
+                            <option value="5" class="text-danger">5x (Yüksek Risk)</option>
+                            <option value="10" class="text-danger">10x (Çok Yüksek Risk)</option>
+                        </select>
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label class="form-label">
+                            <i class="fas fa-calculator me-1"></i>Pozisyon Büyüklüğü (USDT)
+                        </label>
+                        <input type="number" class="form-control" id="amount" 
+                               value="100" min="10" step="10" onchange="updateCalculations()" required>
+                        <div class="form-text">Minimum: $10, Maksimum: Bakiye × Kaldıraç</div>
+                    </div>
+                    
+                    <!-- Calculations -->
+                    <div class="mb-4">
+                        <div class="card bg-light">
+                            <div class="card-header">
+                                <h6 class="mb-0">
+                                    <i class="fas fa-calculator me-1"></i>İşlem Hesaplamaları
+                                </h6>
+                            </div>
+                            <div class="card-body">
+                                <div class="row">
+                                    <div class="col-6">
+                                        <p class="mb-1"><strong>Gerekli Margin:</strong></p>
+                                        <span id="required-margin" class="text-primary fs-5">$0.00</span>
+                                    </div>
+                                    <div class="col-6">
+                                        <p class="mb-1"><strong>Tahmini Döngü Kazancı:</strong></p>
+                                        <span id="estimated-cycle-profit" class="text-success fs-5">$0.00</span>
+                                    </div>
+                                </div>
+                                <hr>
+                                <div class="row">
+                                    <div class="col-4">
+                                        <p class="mb-1"><strong>Fonlama Geliri:</strong></p>
+                                        <span id="funding-income" class="text-success fs-6">$0.00</span>
+                                    </div>
+                                    <div class="col-4">
+                                        <p class="mb-1"><strong>Kalan Bakiye:</strong></p>
+                                        <span id="remaining-balance" class="text-info fs-6">${{ "%.2f"|format(balance) }}</span>
+                                    </div>
+                                    <div class="col-4">
+                                        <p class="mb-1"><strong>Max Pozisyon:</strong></p>
+                                        <span id="max-position" class="text-muted fs-6">$0.00</span>
+                                    </div>
+                                </div>
+                                <div class="alert alert-info mt-2 mb-0">
+                                    <small>
+                                        <i class="fas fa-info-circle me-1"></i>
+                                        <strong>Döngü Süresi:</strong> <span id="cycle-info">8 saat</span> | 
+                                        <strong>Yıllık Tahmini:</strong> <span id="annual-estimate">%0.00</span>
+                                    </small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="d-grid gap-2">
+                        <button type="submit" class="btn btn-primary btn-lg" id="submitBtn">
+                            <i class="fas fa-rocket me-2"></i>
+                            Pozisyon Aç
+                        </button>
+                        <a href="{% if mode == 'real' %}/real{% else %}/demo{% endif %}" class="btn btn-outline-secondary">
+                            <i class="fas fa-arrow-left me-1"></i>Ana Sayfaya Dön
+                        </a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-6">
+        <!-- Quick Options -->
+        <div class="card">
+            <div class="card-header bg-success text-white">
+                <h5 class="mb-0">
+                    <i class="fas fa-bolt me-2"></i>
+                    Hızlı Seçenekler - En İyi Fırsatlar
+                </h5>
+            </div>
+            <div class="card-body">
+                {% if top_pairs %}
+                    {% for pair in top_pairs %}
+                    <div class="card mb-3 {% if loop.index <= 3 %}border-warning{% endif %}">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div>
+                                    <h6 class="card-title mb-1">
+                                        <span class="badge bg-primary me-2">#{{ loop.index }}</span>
+                                        {{ pair.symbol }}
+                                    </h6>
+                                    <p class="card-text mb-2">
+                                        <small class="text-muted">Fiyat: ${{ "%.4f"|format(pair.mark_price) }}</small>
+                                    </p>
+                                    <p class="mb-2">
+                                        <span class="badge {% if pair.funding_rate < 0 %}bg-success{% else %}bg-danger{% endif %}">
+                                            {{ pair.funding_rate_percent }}
+                                        </span>
+                                        <span class="badge bg-info ms-1">
+                                            {% if pair.suggested_action == 'LONG' %}
+                                                <i class="fas fa-arrow-up me-1"></i>LONG Önerilir
+                                            {% else %}
+                                                <i class="fas fa-arrow-down me-1"></i>SHORT Önerilir
+                                            {% endif %}
+                                        </span>
+                                    </p>
+                                </div>
+                                <div class="text-end">
+                                    <button class="btn btn-sm {% if pair.suggested_action == 'LONG' %}btn-success{% else %}btn-danger{% endif %}" 
+                                            onclick="fillForm('{{ pair.symbol }}', '{{ pair.suggested_action }}', {{ pair.mark_price }}, {{ pair.funding_rate }})">
+                                        <i class="fas fa-bolt me-1"></i>
+                                        Hızlı Seç
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    {% endfor %}
+                {% else %}
+                    <div class="text-center text-muted p-4">
+                        <i class="fas fa-exclamation-circle fa-3x mb-3"></i>
+                        <p>Şu anda önerilen fırsat bulunamadı.</p>
+                        <p>Manuel olarak parite bilgilerini girebilirsiniz.</p>
+                    </div>
+                {% endif %}
+            </div>
+        </div>
+        
+        <!-- Risk Warning -->
+        <div class="card mt-3">
+            <div class="card-header bg-warning text-dark">
+                <h6 class="mb-0">
+                    <i class="fas fa-exclamation-triangle me-2"></i>
+                    Risk Uyarısı
+                </h6>
+            </div>
+            <div class="card-body">
+                <ul class="mb-0 small">
+                    <li><strong>1x Kaldıraç:</strong> Güvenli, kayıp riski düşük</li>
+                    <li><strong>2-3x Kaldıraç:</strong> Orta risk, dikkatli ol</li>
+                    <li><strong>5x+ Kaldıraç:</strong> Yüksek risk, deneyimli yatırımcılar için</li>
+                    <li class="text-danger"><strong>Önemli:</strong> Bu sadece simülasyon! Gerçek yatırım tavsiyesi değildir.</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+const CURRENT_BALANCE = {{ balance }};
+
+function getCycleDuration(fundingRate) {
+    // Fonlama oranına göre döngü süresi tahmini
+    const absRate = Math.abs(fundingRate);
+    
+    if (absRate >= 0.5) {
+        return 1; // Çok yüksek oran - saatlik
+    } else if (absRate >= 0.2) {
+        return 4; // Yüksek oran - 4 saatlik
+    } else {
+        return 8; // Normal oran - 8 saatlik
+    }
+}
+
+function updateCalculations() {
+    const amount = parseFloat(document.getElementById('amount').value) || 0;
+    const leverage = parseInt(document.getElementById('leverage').value) || 1;
+    const fundingRate = parseFloat(document.getElementById('funding_rate').value) || 0;
+    
+    const requiredMargin = amount / leverage;
+    const fundingIncome = Math.abs(fundingRate / 100 * amount);
+    const remainingBalance = CURRENT_BALANCE - requiredMargin;
+    const maxPosition = CURRENT_BALANCE * leverage;
+    
+    // Döngü süresi belirleme (basit algoritma)
+    const cycleDuration = getCycleDuration(fundingRate);
+    const cyclesPerDay = 24 / cycleDuration;
+    const dailyProfit = fundingIncome * cyclesPerDay;
+    const annualPercent = (dailyProfit / requiredMargin) * 365 * 100;
+    
+    const requiredMarginElement = document.getElementById('required-margin');
+    const estimatedCycleProfitElement = document.getElementById('estimated-cycle-profit');
+    const fundingIncomeElement = document.getElementById('funding-income');
+    const remainingBalanceElement = document.getElementById('remaining-balance');
+    const maxPositionElement = document.getElementById('max-position');
+    const cycleInfoElement = document.getElementById('cycle-info');
+    const annualEstimateElement = document.getElementById('annual-estimate');
+    
+    if (requiredMarginElement) requiredMarginElement.textContent = '$' + requiredMargin.toFixed(2);
+    if (estimatedCycleProfitElement) estimatedCycleProfitElement.textContent = '$' + fundingIncome.toFixed(4);
+    if (fundingIncomeElement) fundingIncomeElement.textContent = '$' + fundingIncome.toFixed(4);
+    if (remainingBalanceElement) remainingBalanceElement.textContent = '$' + Math.max(0, remainingBalance).toFixed(2);
+    if (maxPositionElement) maxPositionElement.textContent = '$' + maxPosition.toFixed(2);
+    if (cycleInfoElement) cycleInfoElement.textContent = cycleDuration + ' saat';
+    if (annualEstimateElement) annualEstimateElement.textContent = '%' + annualPercent.toFixed(2);
+    
+    // Update button state
+    const submitBtn = document.getElementById('submitBtn');
+    if (submitBtn) {
+        if (requiredMargin > CURRENT_BALANCE) {
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = '<i class="fas fa-exclamation-triangle me-2"></i>Yetersiz Bakiye';
+            submitBtn.className = 'btn btn-danger btn-lg';
+        } else {
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = '<i class="fas fa-rocket me-2"></i>Pozisyon Aç';
+            submitBtn.className = 'btn btn-primary btn-lg';
+        }
+    }
+    
+    // Update remaining balance color
+    const remainingBalanceEl = document.getElementById('remaining-balance');
+    if (remainingBalanceEl) {
+        if (remainingBalance < 0) {
+            remainingBalanceEl.className = 'text-danger fs-5';
+        } else if (remainingBalance < CURRENT_BALANCE * 0.2) {
+            remainingBalanceEl.className = 'text-warning fs-5';
+        } else {
+            remainingBalanceEl.className = 'text-info fs-5';
+        }
+    }
+}
+
+function fillForm(symbol, side, price, fundingRate) {
+    document.getElementById('symbol').value = symbol;
+    document.getElementById('side').value = side;
+    document.getElementById('price').value = price.toFixed(4);
+    document.getElementById('funding_rate').value = (fundingRate * 100).toFixed(4);
+    
+    updateCalculations();
+    
+    // Scroll to form
+    document.getElementById('positionForm').scrollIntoView({ behavior: 'smooth' });
+    
+    showToast(`${symbol} ${side} pozisyonu için form dolduruldu!`, 'success');
+}
+
+// Form submission
+document.getElementById('positionForm').addEventListener('submit', function(e) {
+    e.preventDefault();
+    
+    const formData = {
+        symbol: document.getElementById('symbol').value.toUpperCase(),
+        side: document.getElementById('side').value,
+        price: parseFloat(document.getElementById('price').value),
+        funding_rate: parseFloat(document.getElementById('funding_rate').value) / 100,
+        leverage: parseInt(document.getElementById('leverage').value),
+        amount: parseFloat(document.getElementById('amount').value)
+    };
+    
+    // Validation
+    if (!formData.symbol || !formData.side || !formData.price || !formData.amount) {
+        showToast('Lütfen tüm alanları doldurun!', 'danger');
+        return;
+    }
+    
+    if (formData.amount < 10) {
+        showToast('Minimum pozisyon büyüklüğü $10 olmalıdır!', 'danger');
+        return;
+    }
+    
+    const requiredMargin = formData.amount / formData.leverage;
+    if (requiredMargin > CURRENT_BALANCE) {
+        showToast('Yetersiz bakiye!', 'danger');
+        return;
+    }
+    
+    // Submit form
+    fetch('/api/open_position', {
+        method: 'POST',
+        headers: {
+            'Content-Type': 'application/json',
+        },
+        body: JSON.stringify(formData)
+    })
+    .then(response => response.json())
+    .then(data => {
+        if (data.success) {
+            showToast(data.message, 'success');
+            setTimeout(() => {
+                window.location.href = '/portfolio';
+            }, 2000);
+        } else {
+            showToast(data.error, 'danger');
+        }
+    })
+    .catch(error => {
+        showToast('İşlem hatası: ' + error.message, 'danger');
+    });
+});
+
+// Initialize calculations
+updateCalculations();
+
+// Update calculations when inputs change
+document.getElementById('amount').addEventListener('input', updateCalculations);
+document.getElementById('funding_rate').addEventListener('input', updateCalculations);
+</script>
+{% endblock %}

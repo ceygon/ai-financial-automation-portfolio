@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pairs Trading Canlı Panosu</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #121212;
+            color: #e0e0e0;
+            margin: 0;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            color: #00bcd4;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+        }
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #333;
+        }
+        thead {
+            background-color: #1f1f1f;
+        }
+        th {
+            color: #00bcd4;
+            font-weight: 600;
+        }
+        tbody tr:hover {
+            background-color: #2a2a2a;
+        }
+        .signal-long {
+            color: #4caf50;
+            font-weight: bold;
+        }
+        .signal-short {
+            color: #f44336;
+            font-weight: bold;
+        }
+        .near-miss {
+            color: #607d8b; /* Soluk Mavi/Gri */
+        }
+        .near-miss .signal-long, .near-miss .signal-short {
+            color: #607d8b !important;
+            font-weight: normal;
+        }
+    </style>
+</head>
+<body>
+    <h1>Pairs Trading Canlı Panosu</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>Sıra</th>
+                <th>Çift</th>
+                <th>Profil</th>
+                <th>Kalite Skoru</th>
+                <th>Mevcut Z-Score</th>
+                <th>Sinyal Durumu</th>
+                <th>Önerilen Kaldıraç</th>
+                <th>Backtest Getirisi</th>
+                <th>Korelasyon</th>
+                <th>Not/Sebep</th>
+            </tr>
+        </thead>
+        <tbody id="pairs-table-body">
+            <!-- Veriler buraya eklenecek -->
+        </tbody>
+    </table>
+
+    <script>
+        async function fetchData() {
+            try {
+                const response = await fetch('/api/pairs');
+                const pairs = await response.json();
+                updateTable(pairs);
+            } catch (error) {
+                console.error('Veri çekme hatası:', error);
+            }
+        }
+
+        function updateTable(pairs) {
+            const tableBody = document.getElementById('pairs-table-body');
+            tableBody.innerHTML = ''; // Tabloyu temizle
+
+            if (pairs.length === 0) {
+                const row = document.createElement('tr');
+                const cell = document.createElement('td');
+                cell.colSpan = 10;
+                cell.textContent = 'Henüz kriterlere uygun veya "neredeyse" uygun bir çift bulunamadı. Analiz devam ediyor...';
+                cell.style.textAlign = 'center';
+                row.appendChild(cell);
+                tableBody.appendChild(row);
+                return;
+            }
+
+            pairs.forEach((pair, index) => {
+                const row = document.createElement('tr');
+                
+                if (pair.status === 'NEAR_MISS') {
+                    row.classList.add('near-miss');
+                }
+
+                let signalClass = '';
+                if (pair.signal && pair.signal.includes('LONG')) {
+                    signalClass = 'signal-long';
+                } else if (pair.signal && pair.signal.includes('SHORT')) {
+                    signalClass = 'signal-short';
+                }
+
+                row.innerHTML = `
+                    <td>${index + 1}</td>
+                    <td>${pair.pair}</td>
+                    <td>${pair.profile}</td>
+                    <td>${pair.quality_score ? pair.quality_score.toFixed(2) : 'N/A'}</td>
+                    <td>${pair.zscore ? pair.zscore.toFixed(2) : 'N/A'}</td>
+                    <td class="${signalClass}">${pair.signal}</td>
+                    <td>${pair.leverage ? pair.leverage.toFixed(1) + 'x' : 'N/A'}</td>
+                    <td>${pair.backtest_return ? pair.backtest_return.toFixed(2) + '%' : 'N/A'}</td>
+                    <td>${pair.correlation ? pair.correlation.toFixed(4) : 'N/A'}</td>
+                    <td>${pair.reason || ''}</td>
+                `;
+                tableBody.appendChild(row);
+            });
+        }
+
+        // Sayfa yüklendiğinde ve her 30 saniyede bir verileri çek
+        document.addEventListener('DOMContentLoaded', () => {
+            fetchData();
+            setInterval(fetchData, 30000); // 30 saniyede bir yenile
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,217 @@
+2025-07-17 17:55:39,837 - INFO - Demo Mode: Binance Public API bağlantısı başarılı
+2025-07-17 17:55:39,837 - INFO - Toplam 3762 market bulundu (demo mode)
+2025-07-17 17:55:39,838 - INFO - Bulunan futures sembol sayısı: 0
+2025-07-17 17:55:39,845 - INFO - Cache verisi eski (4.4 saat önce), yeni veri çekilecek
+2025-07-17 17:55:39,846 - INFO - Toplam 20 sembol için 200 günlük veri çekiliyor...
+2025-07-17 17:55:40,179 - INFO - BTC için 200 veri noktası alındı
+2025-07-17 17:55:40,814 - INFO - ETH için 200 veri noktası alındı
+2025-07-17 17:55:41,449 - INFO - BNB için 200 veri noktası alındı
+2025-07-17 17:55:42,102 - INFO - ADA için 200 veri noktası alındı
+2025-07-17 17:55:42,728 - INFO - DOT için 200 veri noktası alındı
+2025-07-17 17:55:43,368 - INFO - LINK için 200 veri noktası alındı
+2025-07-17 17:55:43,997 - INFO - UNI için 200 veri noktası alındı
+2025-07-17 17:55:44,618 - INFO - LTC için 200 veri noktası alındı
+2025-07-17 17:55:45,242 - INFO - XRP için 200 veri noktası alındı
+2025-07-17 17:55:45,885 - INFO - SOL için 200 veri noktası alındı
+2025-07-17 17:55:46,516 - INFO - AVAX için 200 veri noktası alındı
+2025-07-17 17:55:47,155 - INFO - POL için 200 veri noktası alındı
+2025-07-17 17:55:47,779 - INFO - ATOM için 200 veri noktası alındı
+2025-07-17 17:55:48,429 - INFO - NEAR için 200 veri noktası alındı
+2025-07-17 17:55:49,053 - INFO - FTM için 200 veri noktası alındı
+2025-07-17 17:55:49,673 - INFO - ALGO için 200 veri noktası alındı
+2025-07-17 17:55:50,304 - INFO - VET için 200 veri noktası alındı
+2025-07-17 17:55:50,941 - INFO - ICP için 200 veri noktası alındı
+2025-07-17 17:55:51,564 - INFO - THETA için 200 veri noktası alındı
+2025-07-17 17:55:52,188 - INFO - FIL için 200 veri noktası alındı
+2025-07-17 17:55:52,299 - INFO - Veri cache'e kaydedildi: (200, 20)
+2025-07-17 17:55:52,299 - INFO - Toplam 20 sembol için veri hazırlandı
+2025-07-17 17:55:53,350 - INFO - En iyi çift seçildi: ADA-DOT (Skor: 10106.13)
+2025-07-17 17:55:53,351 - INFO - En iyi çift seçildi: NEAR-FIL (Skor: 3646.47)
+2025-07-17 17:55:53,351 - INFO - En iyi çift seçildi: POL-ALGO (Skor: 690.16)
+2025-07-17 17:55:53,351 - INFO - En iyi çift seçildi: AVAX-ATOM (Skor: 563.76)
+2025-07-17 17:55:53,351 - INFO - En iyi çift seçildi: VET-THETA (Skor: 377.89)
+2025-07-17 17:55:53,351 - INFO - En iyi çift seçildi: UNI-XRP (Skor: 186.56)
+2025-07-17 17:55:53,352 - INFO - En iyi çift seçildi: LINK-LTC (Skor: 122.65)
+2025-07-17 17:55:58,198 - INFO - Sanal portföy güvenli şekilde kaydedildi
+2025-07-17 17:55:58,199 - INFO - Sanal pozisyon açıldı: ADA SHORT 179.02 @ 0.8050
+2025-07-17 17:55:58,271 - INFO - Sanal portföy güvenli şekilde kaydedildi
+2025-07-17 17:55:58,271 - INFO - Sanal pozisyon açıldı: DOT LONG 20.98 @ 4.2140
+2025-07-17 17:55:58,276 - ERROR - Güvenli JSON yazma hatası (V9_Enhanced_Database\open_pairs_DEMO.json): Object of type bool is not JSON serializable
+2025-07-17 17:55:58,282 - ERROR - Demo pair kaydedilemedi: ADA-DOT
+2025-07-17 17:55:58,282 - INFO - Demo trade başarılı: ADA-DOT
+2025-07-17 17:55:58,351 - INFO - Sanal portföy güvenli şekilde kaydedildi
+2025-07-17 17:55:58,352 - INFO - Sanal pozisyon açıldı: NEAR SHORT 48.71 @ 2.8370
+2025-07-17 17:55:58,401 - INFO - Sanal portföy güvenli şekilde kaydedildi
+2025-07-17 17:55:58,402 - INFO - Sanal pozisyon açıldı: FIL LONG 51.29 @ 2.6950
+2025-07-17 17:55:58,406 - ERROR - Güvenli JSON yazma hatası (V9_Enhanced_Database\open_pairs_DEMO.json): Object of type bool is not JSON serializable
+2025-07-17 17:55:58,411 - ERROR - Demo pair kaydedilemedi: NEAR-FIL
+2025-07-17 17:55:58,411 - INFO - Demo trade başarılı: NEAR-FIL
+2025-07-17 17:55:58,412 - WARNING - Portföy risk limiti aşılacak: Mevcut=1.5%, Yeni=2.0%, Limit=2.0%
+2025-07-17 17:55:58,413 - WARNING - Portföy risk limiti aşılacak: Mevcut=1.5%, Yeni=2.0%, Limit=2.0%
+2025-07-17 17:55:58,414 - WARNING - Portföy risk limiti aşılacak: Mevcut=1.5%, Yeni=2.0%, Limit=2.0%
+2025-07-17 17:55:58,415 - WARNING - Portföy risk limiti aşılacak: Mevcut=1.5%, Yeni=2.0%, Limit=2.0%
+2025-07-17 17:55:58,449 - INFO - Sanal portföy güvenli şekilde kaydedildi
+2025-07-17 17:55:58,449 - INFO - Sanal pozisyon açıldı: LINK SHORT 26.16 @ 17.1520
+2025-07-17 17:55:58,477 - INFO - Sanal portföy güvenli şekilde kaydedildi
+2025-07-17 17:55:58,477 - INFO - Sanal pozisyon açıldı: LTC LONG 4.81 @ 100.8400
+2025-07-17 17:55:58,480 - ERROR - Güvenli JSON yazma hatası (V9_Enhanced_Database\open_pairs_DEMO.json): Object of type bool is not JSON serializable
+2025-07-17 17:55:58,482 - ERROR - Demo pair kaydedilemedi: LINK-LTC
+2025-07-17 17:55:58,483 - INFO - Demo trade başarılı: LINK-LTC
+2025-07-17 17:56:10,604 - INFO - Cache verisi kullanılıyor (0.0 saat önce güncellenmiş)
+2025-07-17 17:56:10,605 - INFO - Tüm veriler cache'den yüklendi
+2025-07-17 18:01:10,884 - INFO - Exchange bağlantısı kapatıldı.
+2025-07-17 18:07:08,719 - INFO - Sanal portföy yüklendi: Bakiye=9834.52 USDT, Açık pozisyonlar=6
+2025-07-17 18:07:10,293 - INFO - Demo Mode: Binance Public API bağlantısı başarılı
+2025-07-17 18:07:10,294 - INFO - Toplam 3763 market bulundu (demo mode)
+2025-07-17 18:07:10,295 - INFO - Bulunan futures sembol sayısı: 0
+2025-07-17 18:07:10,301 - INFO - Cache verisi kullanılıyor (0.2 saat önce güncellenmiş)
+2025-07-17 18:07:10,301 - INFO - Tüm veriler cache'den yüklendi
+2025-07-17 18:07:11,263 - INFO - En iyi çift seçildi: ADA-DOT (Skor: 10106.13)
+2025-07-17 18:07:11,263 - INFO - En iyi çift seçildi: NEAR-FIL (Skor: 3646.47)
+2025-07-17 18:07:11,264 - INFO - En iyi çift seçildi: POL-ALGO (Skor: 690.16)
+2025-07-17 18:07:11,264 - INFO - En iyi çift seçildi: AVAX-ATOM (Skor: 563.76)
+2025-07-17 18:07:11,264 - INFO - En iyi çift seçildi: VET-THETA (Skor: 377.89)
+2025-07-17 18:07:11,264 - INFO - En iyi çift seçildi: UNI-XRP (Skor: 186.56)
+2025-07-17 18:07:11,264 - INFO - En iyi çift seçildi: LINK-LTC (Skor: 122.65)
+2025-07-17 18:07:13,812 - WARNING - Portföy risk limiti aşılacak: Mevcut=1.7%, Yeni=2.2%, Limit=2.0%
+2025-07-17 18:07:13,813 - WARNING - Portföy risk limiti aşılacak: Mevcut=1.7%, Yeni=2.2%, Limit=2.0%
+2025-07-17 18:07:13,814 - WARNING - Portföy risk limiti aşılacak: Mevcut=1.7%, Yeni=2.2%, Limit=2.0%
+2025-07-17 18:07:13,814 - WARNING - Portföy risk limiti aşılacak: Mevcut=1.7%, Yeni=2.2%, Limit=2.0%
+2025-07-17 18:07:13,815 - WARNING - Portföy risk limiti aşılacak: Mevcut=1.7%, Yeni=2.2%, Limit=2.0%
+2025-07-17 18:07:13,816 - WARNING - Portföy risk limiti aşılacak: Mevcut=1.7%, Yeni=2.2%, Limit=2.0%
+2025-07-17 18:07:13,875 - INFO - Sanal portföy güvenli şekilde kaydedildi
+2025-07-17 18:07:13,875 - INFO - Sanal pozisyon açıldı: LINK SHORT 26.16 @ 17.1520
+2025-07-17 18:07:13,946 - INFO - Sanal portföy güvenli şekilde kaydedildi
+2025-07-17 18:07:13,947 - INFO - Sanal pozisyon açıldı: LTC LONG 4.81 @ 100.8400
+2025-07-17 18:07:13,956 - INFO - Demo pair güvenli şekilde kaydedildi: LINK-LTC
+2025-07-17 18:07:13,956 - INFO - Demo trade başarılı: LINK-LTC
+2025-07-17 18:07:23,634 - INFO - Exchange bağlantısı kapatıldı.
+2025-07-17 18:11:08,225 - INFO - Sanal portföy yüklendi: Bakiye=9819.03 USDT, Açık pozisyonlar=8
+2025-07-17 18:11:10,399 - INFO - Demo Mode: Binance Public API bağlantısı başarılı
+2025-07-17 18:11:10,400 - INFO - Toplam 3763 market bulundu (demo mode)
+2025-07-17 18:11:10,401 - INFO - Bulunan futures sembol sayısı: 0
+2025-07-17 18:11:10,407 - INFO - Cache verisi kullanılıyor (0.3 saat önce güncellenmiş)
+2025-07-17 18:11:10,408 - INFO - Tüm veriler cache'den yüklendi
+2025-07-17 18:11:11,413 - INFO - En iyi çift seçildi: ADA-DOT (Skor: 10106.13)
+2025-07-17 18:11:11,414 - INFO - En iyi çift seçildi: NEAR-FIL (Skor: 3646.47)
+2025-07-17 18:11:11,414 - INFO - En iyi çift seçildi: POL-ALGO (Skor: 690.16)
+2025-07-17 18:11:11,414 - INFO - En iyi çift seçildi: AVAX-ATOM (Skor: 563.76)
+2025-07-17 18:11:11,414 - INFO - En iyi çift seçildi: VET-THETA (Skor: 377.89)
+2025-07-17 18:11:11,414 - INFO - En iyi çift seçildi: UNI-XRP (Skor: 186.56)
+2025-07-17 18:11:11,415 - INFO - En iyi çift seçildi: LINK-LTC (Skor: 122.65)
+2025-07-17 18:11:13,686 - WARNING - Portföy risk limiti aşılacak: Mevcut=1.8%, Yeni=2.4%, Limit=2.0%
+2025-07-17 18:11:13,687 - WARNING - Portföy risk limiti aşılacak: Mevcut=1.8%, Yeni=2.4%, Limit=2.0%
+2025-07-17 18:11:13,688 - WARNING - Portföy risk limiti aşılacak: Mevcut=1.8%, Yeni=2.4%, Limit=2.0%
+2025-07-17 18:11:13,689 - WARNING - Portföy risk limiti aşılacak: Mevcut=1.8%, Yeni=2.4%, Limit=2.0%
+2025-07-17 18:11:13,689 - WARNING - Portföy risk limiti aşılacak: Mevcut=1.8%, Yeni=2.4%, Limit=2.0%
+2025-07-17 18:11:13,690 - WARNING - Portföy risk limiti aşılacak: Mevcut=1.8%, Yeni=2.4%, Limit=2.0%
+2025-07-17 18:11:13,691 - WARNING - Portföy risk limiti aşılacak: Mevcut=1.8%, Yeni=2.0%, Limit=2.0%
+2025-07-17 18:11:24,963 - INFO - Cache verisi kullanılıyor (0.3 saat önce güncellenmiş)
+2025-07-17 18:11:24,963 - INFO - Tüm veriler cache'den yüklendi
+2025-07-17 18:11:31,132 - INFO - Cache verisi kullanılıyor (0.3 saat önce güncellenmiş)
+2025-07-17 18:11:31,132 - INFO - Tüm veriler cache'den yüklendi
+2025-07-17 18:11:48,027 - INFO - Cache verisi kullanılıyor (0.3 saat önce güncellenmiş)
+2025-07-17 18:11:48,027 - INFO - Tüm veriler cache'den yüklendi
+2025-07-17 18:11:59,060 - INFO - Cache verisi kullanılıyor (0.3 saat önce güncellenmiş)
+2025-07-17 18:11:59,061 - INFO - Tüm veriler cache'den yüklendi
+2025-07-17 18:12:06,183 - INFO - Cache verisi kullanılıyor (0.3 saat önce güncellenmiş)
+2025-07-17 18:12:06,184 - INFO - Tüm veriler cache'den yüklendi
+2025-07-17 18:12:12,045 - INFO - Exchange bağlantısı kapatıldı.
+2025-07-17 18:16:07,390 - INFO - Sanal portföy yüklendi: Bakiye=9819.03 USDT, Açık pozisyonlar=8
+2025-07-17 18:16:09,032 - INFO - Demo Mode: Binance Public API bağlantısı başarılı
+2025-07-17 18:16:09,032 - INFO - Toplam 3763 market bulundu (demo mode)
+2025-07-17 18:16:09,033 - INFO - Bulunan futures sembol sayısı: 0
+2025-07-17 18:16:09,039 - INFO - Cache verisi kullanılıyor (0.3 saat önce güncellenmiş)
+2025-07-17 18:16:09,040 - INFO - Tüm veriler cache'den yüklendi
+2025-07-17 18:16:10,126 - INFO - En iyi çift seçildi: ADA-DOT (Skor: 10106.13)
+2025-07-17 18:16:10,126 - INFO - En iyi çift seçildi: NEAR-FIL (Skor: 3646.47)
+2025-07-17 18:16:10,126 - INFO - En iyi çift seçildi: LINK-ALGO (Skor: 665.27)
+2025-07-17 18:16:10,126 - INFO - En iyi çift seçildi: AVAX-ATOM (Skor: 563.76)
+2025-07-17 18:16:10,126 - INFO - En iyi çift seçildi: UNI-XRP (Skor: 186.56)
+2025-07-17 18:16:10,126 - INFO - En iyi çift seçildi: LTC-THETA (Skor: 145.94)
+2025-07-17 18:16:14,782 - WARNING - Portföy risk limiti aşılacak: Mevcut=1.8%, Yeni=2.4%, Limit=2.0%
+2025-07-17 18:16:14,784 - WARNING - Portföy risk limiti aşılacak: Mevcut=1.8%, Yeni=2.4%, Limit=2.0%
+2025-07-17 18:16:14,786 - WARNING - Portföy risk limiti aşılacak: Mevcut=1.8%, Yeni=2.4%, Limit=2.0%
+2025-07-17 18:16:14,787 - WARNING - Portföy risk limiti aşılacak: Mevcut=1.8%, Yeni=2.4%, Limit=2.0%
+2025-07-17 18:16:14,788 - WARNING - Portföy risk limiti aşılacak: Mevcut=1.8%, Yeni=2.4%, Limit=2.0%
+2025-07-17 18:16:14,789 - WARNING - Portföy risk limiti aşılacak: Mevcut=1.8%, Yeni=2.0%, Limit=2.0%
+2025-07-17 18:16:52,328 - WARNING - binance requires to release all resources with an explicit call to the .close() coroutine. If you are using the exchange instance with async coroutines, add `await exchange.close()` to your code into a place when you're done with the exchange and don't need the exchange instance anymore (at the end of your async coroutine).
+2025-07-17 18:22:04,883 - INFO - Sanal portföy yüklendi: Bakiye=9819.03 USDT, Açık pozisyonlar=8
+2025-07-17 18:22:06,520 - INFO - Demo Mode: Binance Public API bağlantısı başarılı
+2025-07-17 18:22:06,520 - INFO - Toplam 3763 market bulundu (demo mode)
+2025-07-17 18:22:06,521 - INFO - Bulunan futures sembol sayısı: 0
+2025-07-17 18:22:06,526 - INFO - Cache verisi kullanılıyor (0.4 saat önce güncellenmiş)
+2025-07-17 18:22:06,527 - INFO - Tüm veriler cache'den yüklendi
+2025-07-17 18:22:07,525 - INFO - En iyi çift seçildi: ADA-DOT (Skor: 10106.13)
+2025-07-17 18:22:07,525 - INFO - En iyi çift seçildi: NEAR-FIL (Skor: 3646.47)
+2025-07-17 18:22:07,525 - INFO - En iyi çift seçildi: LINK-ALGO (Skor: 665.27)
+2025-07-17 18:22:07,526 - INFO - En iyi çift seçildi: AVAX-ATOM (Skor: 563.76)
+2025-07-17 18:22:07,526 - INFO - En iyi çift seçildi: UNI-XRP (Skor: 186.56)
+2025-07-17 18:22:07,526 - INFO - En iyi çift seçildi: LTC-THETA (Skor: 145.94)
+2025-07-17 18:22:11,974 - WARNING - Portföy risk limiti aşılacak: Mevcut=1.8%, Yeni=2.4%, Limit=2.0%
+2025-07-17 18:22:11,975 - WARNING - Portföy risk limiti aşılacak: Mevcut=1.8%, Yeni=2.4%, Limit=2.0%
+2025-07-17 18:22:11,977 - WARNING - Portföy risk limiti aşılacak: Mevcut=1.8%, Yeni=2.4%, Limit=2.0%
+2025-07-17 18:22:11,978 - WARNING - Portföy risk limiti aşılacak: Mevcut=1.8%, Yeni=2.4%, Limit=2.0%
+2025-07-17 18:22:11,980 - WARNING - Portföy risk limiti aşılacak: Mevcut=1.8%, Yeni=2.4%, Limit=2.0%
+2025-07-17 18:22:11,980 - WARNING - Portföy risk limiti aşılacak: Mevcut=1.8%, Yeni=2.0%, Limit=2.0%
+2025-07-17 18:22:17,625 - INFO - Exchange bağlantısı kapatıldı.
+2025-07-17 18:26:10,979 - INFO - Sanal portföy yüklendi: Bakiye=9819.03 USDT, Açık pozisyonlar=8
+2025-07-17 18:26:12,634 - INFO - Demo Mode: Binance Public API bağlantısı başarılı
+2025-07-17 18:26:12,634 - INFO - Toplam 3763 market bulundu (demo mode)
+2025-07-17 18:26:12,635 - INFO - Bulunan futures sembol sayısı: 0
+2025-07-17 18:26:12,641 - INFO - Cache verisi kullanılıyor (0.5 saat önce güncellenmiş)
+2025-07-17 18:26:12,642 - INFO - Tüm veriler cache'den yüklendi
+2025-07-17 18:26:13,746 - INFO - En iyi çift seçildi: ADA-DOT (Skor: 10106.13)
+2025-07-17 18:26:13,746 - INFO - En iyi çift seçildi: NEAR-FIL (Skor: 3646.47)
+2025-07-17 18:26:13,746 - INFO - En iyi çift seçildi: LINK-ALGO (Skor: 665.27)
+2025-07-17 18:26:13,747 - INFO - En iyi çift seçildi: AVAX-ATOM (Skor: 563.76)
+2025-07-17 18:26:13,747 - INFO - En iyi çift seçildi: UNI-XRP (Skor: 186.56)
+2025-07-17 18:26:13,747 - INFO - En iyi çift seçildi: LTC-THETA (Skor: 145.94)
+2025-07-17 18:26:40,983 - WARNING - Portföy risk limiti aşılacak: Mevcut=1.8%, Yeni=2.4%, Limit=2.0%
+2025-07-17 18:27:00,085 - WARNING - Portföy risk limiti aşılacak: Mevcut=1.8%, Yeni=2.4%, Limit=2.0%
+2025-07-17 18:27:02,538 - WARNING - Portföy risk limiti aşılacak: Mevcut=1.8%, Yeni=2.4%, Limit=2.0%
+2025-07-17 18:27:02,539 - WARNING - Portföy risk limiti aşılacak: Mevcut=1.8%, Yeni=2.0%, Limit=2.0%
+2025-07-17 18:27:12,637 - INFO - Cache verisi kullanılıyor (0.5 saat önce güncellenmiş)
+2025-07-17 18:27:12,638 - INFO - Tüm veriler cache'den yüklendi
+2025-07-17 18:27:16,672 - INFO - PnL Debug - LINK: Entry=17.1520, Current=17.1520, Amount=26.16, Side=short, PnL=0.0000
+2025-07-17 18:27:16,673 - INFO - PnL Debug - LTC: Entry=100.8400, Current=100.8400, Amount=4.81, Side=long, PnL=0.0000
+2025-07-17 18:27:16,673 - INFO - PnL Debug - LINK: Entry=17.1520, Current=17.1520, Amount=26.16, Side=short, PnL=0.0000
+2025-07-17 18:27:16,674 - INFO - PnL Debug - LTC: Entry=100.8400, Current=100.8400, Amount=4.81, Side=long, PnL=0.0000
+2025-07-17 18:34:55,857 - INFO - Exchange bağlantısı kapatıldı.
+2025-07-17 18:48:10,958 - INFO - Sanal portföy yüklendi: Bakiye=9819.03 USDT, Açık pozisyonlar=8
+2025-07-17 18:48:12,526 - INFO - Demo Mode: Binance Public API bağlantısı başarılı
+2025-07-17 18:48:12,526 - INFO - Toplam 3768 market bulundu (demo mode)
+2025-07-17 18:48:12,527 - INFO - Bulunan futures sembol sayısı: 0
+2025-07-17 18:48:12,533 - INFO - Cache verisi kullanılıyor (0.9 saat önce güncellenmiş)
+2025-07-17 18:48:12,534 - INFO - Tüm veriler cache'den yüklendi
+2025-07-17 18:48:13,504 - INFO - En iyi çift seçildi: ADA-DOT (Skor: 10106.13)
+2025-07-17 18:48:13,504 - INFO - En iyi çift seçildi: NEAR-FIL (Skor: 3646.47)
+2025-07-17 18:48:13,505 - INFO - En iyi çift seçildi: LINK-ALGO (Skor: 665.27)
+2025-07-17 18:48:13,505 - INFO - En iyi çift seçildi: AVAX-ATOM (Skor: 563.76)
+2025-07-17 18:48:13,505 - INFO - En iyi çift seçildi: UNI-XRP (Skor: 186.56)
+2025-07-17 18:48:13,506 - INFO - En iyi çift seçildi: LTC-THETA (Skor: 145.94)
+2025-07-17 18:48:16,347 - WARNING - Portföy risk limiti aşılacak: Mevcut=1.8%, Yeni=2.4%, Limit=2.0%
+2025-07-17 18:48:16,348 - WARNING - Portföy risk limiti aşılacak: Mevcut=1.8%, Yeni=2.4%, Limit=2.0%
+2025-07-17 18:48:16,349 - WARNING - Portföy risk limiti aşılacak: Mevcut=1.8%, Yeni=2.4%, Limit=2.0%
+2025-07-17 18:48:16,350 - WARNING - Portföy risk limiti aşılacak: Mevcut=1.8%, Yeni=2.0%, Limit=2.0%
+2025-07-17 18:49:34,147 - INFO - Cache verisi kullanılıyor (0.9 saat önce güncellenmiş)
+2025-07-17 18:49:34,148 - INFO - Tüm veriler cache'den yüklendi
+2025-07-17 18:49:38,795 - INFO - Cache verisi kullanılıyor (0.9 saat önce güncellenmiş)
+2025-07-17 18:49:38,795 - INFO - Tüm veriler cache'den yüklendi
+2025-07-17 18:49:38,861 - INFO - Sanal portföy güvenli şekilde kaydedildi
+2025-07-17 18:49:38,862 - INFO - Sanal pozisyon kapatıldı: LINK SHORT PnL=-0.05 USDT
+2025-07-17 18:49:38,913 - INFO - Sanal portföy güvenli şekilde kaydedildi
+2025-07-17 18:49:38,913 - INFO - Sanal pozisyon kapatıldı: LTC LONG PnL=-0.01 USDT
+2025-07-17 18:49:38,937 - INFO - Sanal portföy güvenli şekilde kaydedildi
+2025-07-17 18:49:38,937 - INFO - Sanal pozisyon kapatıldı: LINK SHORT PnL=-0.05 USDT
+2025-07-17 18:49:38,963 - INFO - Sanal portföy güvenli şekilde kaydedildi
+2025-07-17 18:49:38,964 - INFO - Sanal pozisyon kapatıldı: LTC LONG PnL=-0.01 USDT
+2025-07-17 18:49:38,964 - INFO - Demo pair kaldırıldı: LINK-LTC
+2025-07-17 18:49:38,997 - ERROR - Güvenli JSON yazma hatası (V9_Enhanced_Database\trade_criteria_analysis.json): Object of type bool is not JSON serializable
+2025-07-17 18:49:39,003 - INFO - Trade analizi kaydedildi: LINK-LTC, PnL: -0.12
+2025-07-17 18:49:39,003 - INFO - Demo pozisyon kapatıldı: LINK-LTC, PnL: -0.12
+2025-07-17 18:49:46,347 - INFO - Exchange bağlantısı kapatıldı.
+2025-07-17 18:49:50,387 - INFO - Sanal portföy yüklendi: Bakiye=9849.88 USDT, Açık pozisyonlar=4
+2025-07-17 18:49:52,012 - INFO - Demo Mode: Binance Public API bağlantısı başarılı
+2025-07-17 18:49:52,015 - INFO - Cache verisi kullanılıyor (0.9 saat önce güncellenmiş)
+2025-07-17 18:49:52,015 - INFO - Tüm veriler cache'den yüklendi

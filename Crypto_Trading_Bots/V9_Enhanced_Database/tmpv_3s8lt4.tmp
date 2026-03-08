@@ -1,0 +1,25 @@
+{
+  "NEAR-FIL": {
+    "symbol1": "NEAR",
+    "symbol2": "FIL",
+    "action": "NEAR SHORT, FIL LONG",
+    "hedge_ratio": 1.0529228687915726,
+    "z_score": 3.034288283436595,
+    "leverage": 2,
+    "position_size": 50.0,
+    "timestamp": "2025-07-17T17:55:58.402662",
+    "thread_id": null,
+    "mode": "DEMO",
+    "opening_criteria": {
+      "z_score": 3.034288283436595,
+      "correlation": 0.992167883853645,
+      "p_value": 0.002831276211204409,
+      "hedge_ratio": 1.0529228687915726,
+      "volatility": 1.375531098364121,
+      "atr": 0.08747535714285712,
+      "backtest_pnl": 1.0743982050343877,
+      "backtest_trades": 12,
+      "avg_pnl_per_trade": 0.08953318375286563,
+      "max_drawdown": 0.05209743160579361,
+      "pnl_drawdown_ratio": 20.62286319916982,
+      "hedge_stability": 

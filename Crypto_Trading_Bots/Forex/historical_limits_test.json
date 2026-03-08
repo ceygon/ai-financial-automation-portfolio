@@ -1,0 +1,341 @@
+{
+  "test_date": "2025-06-14 19:15:31",
+  "yahoo_finance": {
+    "USD/TRY": {
+      "30 gün": {
+        "success": true,
+        "oldest_date": "2025-05-15",
+        "data_count": 23
+      },
+      "3 ay": {
+        "success": true,
+        "oldest_date": "2025-03-17",
+        "data_count": 64
+      },
+      "1 yıl": {
+        "success": true,
+        "oldest_date": "2024-06-14",
+        "data_count": 259
+      },
+      "2 yıl": {
+        "success": true,
+        "oldest_date": "2023-06-15",
+        "data_count": 520
+      },
+      "5 yıl": {
+        "success": true,
+        "oldest_date": "2020-06-15",
+        "data_count": 1303
+      },
+      "10 yıl": {
+        "success": true,
+        "oldest_date": "2015-06-17",
+        "data_count": 2603
+      },
+      "20 yıl": {
+        "success": true,
+        "oldest_date": "2005-06-20",
+        "data_count": 5199
+      }
+    },
+    "EUR/TRY": {
+      "30 gün": {
+        "success": true,
+        "oldest_date": "2025-05-15",
+        "data_count": 22
+      },
+      "3 ay": {
+        "success": true,
+        "oldest_date": "2025-03-17",
+        "data_count": 63
+      },
+      "1 yıl": {
+        "success": true,
+        "oldest_date": "2024-06-14",
+        "data_count": 258
+      },
+      "2 yıl": {
+        "success": true,
+        "oldest_date": "2023-06-15",
+        "data_count": 519
+      },
+      "5 yıl": {
+        "success": true,
+        "oldest_date": "2020-06-15",
+        "data_count": 1302
+      },
+      "10 yıl": {
+        "success": true,
+        "oldest_date": "2015-06-17",
+        "data_count": 2603
+      },
+      "20 yıl": {
+        "success": true,
+        "oldest_date": "2005-06-20",
+        "data_count": 5199
+      }
+    },
+    "ALTIN": {
+      "30 gün": {
+        "success": true,
+        "oldest_date": "2025-05-15",
+        "data_count": 21
+      },
+      "3 ay": {
+        "success": true,
+        "oldest_date": "2025-03-17",
+        "data_count": 63
+      },
+      "1 yıl": {
+        "success": true,
+        "oldest_date": "2024-06-14",
+        "data_count": 251
+      },
+      "2 yıl": {
+        "success": true,
+        "oldest_date": "2023-06-15",
+        "data_count": 502
+      },
+      "5 yıl": {
+        "success": true,
+        "oldest_date": "2020-06-15",
+        "data_count": 1258
+      },
+      "10 yıl": {
+        "success": true,
+        "oldest_date": "2015-06-17",
+        "data_count": 2512
+      },
+      "20 yıl": {
+        "success": true,
+        "oldest_date": "2005-06-20",
+        "data_count": 5025
+      }
+    },
+    "GÜMÜŞ": {
+      "30 gün": {
+        "success": true,
+        "oldest_date": "2025-05-15",
+        "data_count": 21
+      },
+      "3 ay": {
+        "success": true,
+        "oldest_date": "2025-03-17",
+        "data_count": 63
+      },
+      "1 yıl": {
+        "success": true,
+        "oldest_date": "2024-06-14",
+        "data_count": 251
+      },
+      "2 yıl": {
+        "success": true,
+        "oldest_date": "2023-06-15",
+        "data_count": 502
+      },
+      "5 yıl": {
+        "success": true,
+        "oldest_date": "2020-06-15",
+        "data_count": 1258
+      },
+      "10 yıl": {
+        "success": true,
+        "oldest_date": "2015-06-17",
+        "data_count": 2512
+      },
+      "20 yıl": {
+        "success": true,
+        "oldest_date": "2005-06-20",
+        "data_count": 5026
+      }
+    },
+    "PETROL": {
+      "30 gün": {
+        "success": true,
+        "oldest_date": "2025-05-15",
+        "data_count": 21
+      },
+      "3 ay": {
+        "success": true,
+        "oldest_date": "2025-03-17",
+        "data_count": 63
+      },
+      "1 yıl": {
+        "success": true,
+        "oldest_date": "2024-06-14",
+        "data_count": 251
+      },
+      "2 yıl": {
+        "success": true,
+        "oldest_date": "2023-06-15",
+        "data_count": 502
+      },
+      "5 yıl": {
+        "success": true,
+        "oldest_date": "2020-06-15",
+        "data_count": 1258
+      },
+      "10 yıl": {
+        "success": true,
+        "oldest_date": "2015-06-17",
+        "data_count": 2513
+      },
+      "20 yıl": {
+        "success": true,
+        "oldest_date": "2005-06-20",
+        "data_count": 5027
+      }
+    },
+    "S&P 500": {
+      "30 gün": {
+        "success": true,
+        "oldest_date": "2025-05-15",
+        "data_count": 21
+      },
+      "3 ay": {
+        "success": true,
+        "oldest_date": "2025-03-17",
+        "data_count": 63
+      },
+      "1 yıl": {
+        "success": true,
+        "oldest_date": "2024-06-14",
+        "data_count": 250
+      },
+      "2 yıl": {
+        "success": true,
+        "oldest_date": "2023-06-15",
+        "data_count": 501
+      },
+      "5 yıl": {
+        "success": true,
+        "oldest_date": "2020-06-15",
+        "data_count": 1257
+      },
+      "10 yıl": {
+        "success": true,
+        "oldest_date": "2015-06-17",
+        "data_count": 2514
+      },
+      "20 yıl": {
+        "success": true,
+        "oldest_date": "2005-06-20",
+        "data_count": 5029
+      }
+    },
+    "NASDAQ": {
+      "30 gün": {
+        "success": true,
+        "oldest_date": "2025-05-15",
+        "data_count": 21
+      },
+      "3 ay": {
+        "success": true,
+        "oldest_date": "2025-03-17",
+        "data_count": 63
+      },
+      "1 yıl": {
+        "success": true,
+        "oldest_date": "2024-06-14",
+        "data_count": 250
+      },
+      "2 yıl": {
+        "success": true,
+        "oldest_date": "2023-06-15",
+        "data_count": 501
+      },
+      "5 yıl": {
+        "success": true,
+        "oldest_date": "2020-06-15",
+        "data_count": 1257
+      },
+      "10 yıl": {
+        "success": true,
+        "oldest_date": "2015-06-17",
+        "data_count": 2514
+      },
+      "20 yıl": {
+        "success": true,
+        "oldest_date": "2005-06-20",
+        "data_count": 5029
+      }
+    }
+  },
+  "binance": {
+    "BTC": {
+      "30 gün": {
+        "success": true,
+        "oldest_date": "2025-05-16",
+        "data_count": 30
+      },
+      "3 ay": {
+        "success": true,
+        "oldest_date": "2025-03-17",
+        "data_count": 90
+      },
+      "1 yıl": {
+        "success": true,
+        "oldest_date": "2024-06-15",
+        "data_count": 365
+      },
+      "2 yıl": {
+        "success": true,
+        "oldest_date": "2023-06-16",
+        "data_count": 730
+      },
+      "3 yıl": {
+        "success": true,
+        "oldest_date": "2022-06-16",
+        "data_count": 1000
+      },
+      "5 yıl": {
+        "success": true,
+        "oldest_date": "2020-06-16",
+        "data_count": 1000
+      }
+    },
+    "ETH": {
+      "30 gün": {
+        "success": true,
+        "oldest_date": "2025-05-16",
+        "data_count": 30
+      },
+      "3 ay": {
+        "success": true,
+        "oldest_date": "2025-03-17",
+        "data_count": 90
+      },
+      "1 yıl": {
+        "success": true,
+        "oldest_date": "2024-06-15",
+        "data_count": 365
+      },
+      "2 yıl": {
+        "success": true,
+        "oldest_date": "2023-06-16",
+        "data_count": 730
+      },
+      "3 yıl": {
+        "success": true,
+        "oldest_date": "2022-06-16",
+        "data_count": 1000
+      },
+      "5 yıl": {
+        "success": true,
+        "oldest_date": "2020-06-16",
+        "data_count": 1000
+      }
+    }
+  },
+  "recommended_limits": {
+    "USD/TRY": "20 yıl",
+    "EUR/TRY": "20 yıl",
+    "ALTIN": "20 yıl",
+    "GÜMÜŞ": "20 yıl",
+    "PETROL": "20 yıl",
+    "S&P 500": "20 yıl",
+    "NASDAQ": "20 yıl",
+    "BTC (Binance)": "5 yıl",
+    "ETH (Binance)": "5 yıl"
+  }
+}

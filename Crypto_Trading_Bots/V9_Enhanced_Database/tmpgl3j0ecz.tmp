@@ -1,0 +1,25 @@
+{
+  "ADA-DOT": {
+    "symbol1": "ADA",
+    "symbol2": "DOT",
+    "action": "ADA SHORT, DOT LONG",
+    "hedge_ratio": 0.11720268350413543,
+    "z_score": 2.777348789834631,
+    "leverage": 2,
+    "position_size": 100.0,
+    "timestamp": "2025-07-17T17:55:58.272569",
+    "thread_id": null,
+    "mode": "DEMO",
+    "opening_criteria": {
+      "z_score": 2.777348789834631,
+      "correlation": 0.9217621297796412,
+      "p_value": 2.2585988887356287e-05,
+      "hedge_ratio": 0.11720268350413543,
+      "volatility": 1.799528871581024,
+      "atr": 0.07820432142857146,
+      "backtest_pnl": 0.6442190999862759,
+      "backtest_trades": 12,
+      "avg_pnl_per_trade": 0.053684924998856326,
+      "max_drawdown": 0.010290315859885601,
+      "pnl_drawdown_ratio": 62.60440483635823,
+      "hedge_stability": 

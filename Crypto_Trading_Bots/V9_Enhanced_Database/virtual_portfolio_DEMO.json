@@ -1,0 +1,105 @@
+{
+  "balance": 9849.876139872587,
+  "positions": {
+    "ADA_short_1752764158": {
+      "symbol": "ADA",
+      "side": "short",
+      "amount": 179.01854601055445,
+      "entry_price": 0.805,
+      "leverage": 2,
+      "margin": 89.50927300527722,
+      "timestamp": "2025-07-17T17:55:58.184853",
+      "pnl": 0.0
+    },
+    "DOT_long_1752764158": {
+      "symbol": "DOT",
+      "side": "long",
+      "amount": 20.98145398944552,
+      "entry_price": 4.214,
+      "leverage": 2,
+      "margin": 10.49072699472276,
+      "timestamp": "2025-07-17T17:55:58.199317",
+      "pnl": 0.0
+    },
+    "NEAR_short_1752764158": {
+      "symbol": "NEAR",
+      "side": "short",
+      "amount": 48.71103611353102,
+      "entry_price": 2.837,
+      "leverage": 2,
+      "margin": 24.35551805676551,
+      "timestamp": "2025-07-17T17:55:58.284829",
+      "pnl": 0.0
+    },
+    "FIL_long_1752764158": {
+      "symbol": "FIL",
+      "side": "long",
+      "amount": 51.28896388646898,
+      "entry_price": 2.695,
+      "leverage": 2,
+      "margin": 25.64448194323449,
+      "timestamp": "2025-07-17T17:55:58.352317",
+      "pnl": 0.0
+    }
+  },
+  "trade_history": [
+    {
+      "position_id": "LINK_short_1752764158",
+      "symbol": "LINK",
+      "side": "short",
+      "amount": 26.157503116298802,
+      "entry_price": 17.152,
+      "exit_price": 17.152,
+      "leverage": 2,
+      "pnl": -0.052315006232597605,
+      "fee": 0.052315006232597605,
+      "entry_time": "2025-07-17T17:55:58.416754",
+      "exit_time": "2025-07-17T18:49:38.801232"
+    },
+    {
+      "position_id": "LTC_long_1752764158",
+      "symbol": "LTC",
+      "side": "long",
+      "amount": 4.807528736765927,
+      "entry_price": 100.84,
+      "exit_price": 100.84,
+      "leverage": 2,
+      "pnl": -0.009615057473531854,
+      "fee": 0.009615057473531854,
+      "entry_time": "2025-07-17T17:55:58.450198",
+      "exit_time": "2025-07-17T18:49:38.862647"
+    },
+    {
+      "position_id": "LINK_short_1752764833",
+      "symbol": "LINK",
+      "side": "short",
+      "amount": 26.157503116298802,
+      "entry_price": 17.152,
+      "exit_price": 17.152,
+      "leverage": 2,
+      "pnl": -0.052315006232597605,
+      "fee": 0.052315006232597605,
+      "entry_time": "2025-07-17T18:07:13.816990",
+      "exit_time": "2025-07-17T18:49:38.914186"
+    },
+    {
+      "position_id": "LTC_long_1752764833",
+      "symbol": "LTC",
+      "side": "long",
+      "amount": 4.807528736765927,
+      "entry_price": 100.84,
+      "exit_price": 100.84,
+      "leverage": 2,
+      "pnl": -0.009615057473531854,
+      "fee": 0.009615057473531854,
+      "entry_time": "2025-07-17T18:07:13.876169",
+      "exit_time": "2025-07-17T18:49:38.938009"
+    }
+  ],
+  "pnl_history": [],
+  "total_pnl": -0.12386012741225892,
+  "total_trades": 4,
+  "winning_trades": 0,
+  "losing_trades": 4,
+  "last_updated": "2025-07-17T18:49:38.938016"
+}

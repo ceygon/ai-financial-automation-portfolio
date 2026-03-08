@@ -1,0 +1,27 @@
+{
+  "initial_balance": 1000,
+  "balance": 10000.0,
+  "positions": [
+    {
+      "id": 1,
+      "symbol": "UBUSDT",
+      "side": "SHORT",
+      "amount": 20.0,
+      "position_size": 20.0,
+      "margin_used": 20.0,
+      "leverage": 1,
+      "entry_price": 0.0499,
+      "entry_time": "2025-09-13T14:48:58.552603",
+      "funding_rate": 0.00414829,
+      "status": "OPEN",
+      "funding_collected": 0,
+      "pnl": 0,
+      "current_price": 0.05239605,
+      "price_change_percent": 5.002104208416832,
+      "current_pnl": -1.0004208416833666,
+      "total_pnl": -1.0004208416833666
+    }
+  ],
+  "trade_history": [],
+  "total_pnl": 0
+}

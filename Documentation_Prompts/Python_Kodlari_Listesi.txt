@@ -1,0 +1,311 @@
+📋 VİSUALCODE_DOSYALAR KLASÖRÜNDEKİ PYTHON KODLARI LİSTESİ
+==================================================================
+Tarih: 2024-12-15
+Toplam Python Dosya Sayısı: 49+
+
+==================================================================
+KATEGORİ: FİNANS VE YATIRIM ANALİZİ
+==================================================================
+
+📁 Klasör: Forex/
+-----------------------------
+1. PPF_Coklu_Varlik_ENAG_Analizi.py (70KB)
+   ▶ İşlevi: Para Piyasa Fonu (PPF) performansını çoklu varlıklarla karşılaştırır
+   ▶ Özellikler: 
+     • 9 farklı varlık analizi (USD, EUR, Altın, Gümüş, Petrol, BTC, ETH, S&P500, NASDAQ)
+     • ENAG gerçek aylık enflasyon verileri
+     • 4 PPF performans modeli (Muhafazakar, Orta, Agresif, Gerçekçi)
+     • İki analiz modu: Geçmişten günümüze / Günümüzden geçmişe
+     • Enflasyon ayarlı satın alma gücü hesaplaması
+
+2. TL_Kur_Analizi_Enflasyon.py (19KB)
+   ▶ İşlevi: TL kur analizi ve enflasyon ayarlı performans hesaplama
+   ▶ Özellikler:
+     • Enflasyon ayarlı gerçek kazanç hesaplaması
+     • PPF vs çoklu varlık karşılaştırması
+     • TCMB enflasyon verileri desteği
+     • Nominal vs Reel performans analizi
+
+3. TL_Kur_Analizi_Enflasyon_Update.py (24KB)
+   ▶ İşlevi: TL kur analizi güncellenmiş versiyonu
+   ▶ Özellikler: Gelişmiş enflasyon hesaplama algoritmaları
+
+4. Fx pozisyon hesaplayıcı.py (15KB)
+   ▶ İşlevi: Forex pozisyon büyüklüğü ve risk yönetimi hesaplaması
+   ▶ Özellikler:
+     • Canlı piyasa fiyatları
+     • Risk yüzdesine göre lot hesaplama
+     • 50+ forex çifti desteği
+     • Stop-loss mesafesi optimizasyonu
+
+5. test_historical_limits.py (7.7KB)
+   ▶ İşlevi: Tarihsel limit testleri
+   ▶ Özellikler: Geçmiş veriler üzerinde test senaryoları
+
+📁 Klasör: DCA/
+-----------------------------
+6. Binance_DCA_Yatirim_Analizcisi.py (51KB)
+   ▶ İşlevi: Düzenli Alım (DCA) yatırım stratejisi analizi
+   ▶ Özellikler:
+     • Günlük/Haftalık/Aylık DCA stratejileri
+     • Fiyat bazlı alım stratejileri (%1, %2, %3 düşüş)
+     • Risk metrikleri (Sharpe, Max Drawdown)
+     • CSV ve PNG raporlama
+     • Binance API entegrasyonu
+
+📁 Klasör: PAXG/
+-----------------------------
+7. PAXG_DCA_Optimizasyon_Stratejisi.py (47KB)
+   ▶ İşlevi: PAXG (altın coin) için optimize DCA stratejisi
+   ▶ Özellikler:
+     • Haftalık düzenli alım + dip alımı kombinasyonu
+     • Momentum alımları
+     • Çoklu zaman periyodu analizi (1, 3, 5 yıl)
+     • ROI ve volatilite optimizasyonu
+
+8. PAXG_DCA_Stratejisi_BacktestAraci_RiskVeROIAnalizi.py (34KB)
+   ▶ İşlevi: PAXG DCA strateji backtesting
+   ▶ Özellikler: Risk ve ROI analizi, backtest sonuçları
+
+9. PAXG_FiyatTakipVeDonusumHesaplamaAraci.py (14KB)
+   ▶ İşlevi: PAXG fiyat takibi ve dönüşüm hesaplaması
+   ▶ Özellikler: Gerçek zamanlı fiyat takibi
+
+10. PAXG_OtomatikAlimBotu_BinanceAPIEntegrasyonlu.py (26KB)
+    ▶ İşlevi: PAXG otomatik alım botu
+    ▶ Özellikler: Binance API ile otomatik işlem
+
+==================================================================
+KATEGORİ: PAIRS TRADING VE ARBİTRAJ
+==================================================================
+
+📁 Klasör: PAIRS TRADE/
+-----------------------------
+11. V9_Enhanced_Pairs_Trading.py (84KB)
+    ▶ İşlevi: Gelişmiş pairs trading stratejisi
+    ▶ Özellikler: Korelasyon analizi, otomatik işlem, risk yönetimi
+
+12. V9_Enhanced_Pairs_Trading-1MAYIS-EN MÜKO ÇALIŞAN.py (75KB)
+    ▶ İşlevi: V9 pairs trading çalışan versiyonu
+    ▶ Özellikler: Test edilmiş stabil versiyon
+
+13. V9_Enhanced_Pairs_Trading1MAYSON.py (50KB)
+    ▶ İşlevi: V9 pairs trading son versiyon
+    ▶ Özellikler: Son güncellemelerle optimize
+
+14. monitor.py (52KB)
+    ▶ İşlevi: Pairs trading pozisyon izleme sistemi
+    ▶ Özellikler:
+      • Açık pozisyon takibi
+      • Z-score izleme
+      • Otomatik kapanış sistemi
+      • Telegram bildirimleri
+
+15. V10_Improved_Pairs_Trading.py
+    ▶ İşlevi: V10 gelişmiş pairs trading
+    ▶ Özellikler: İyileştirilmiş algoritmalar
+
+16. V10-ABACUS.py (12KB)
+    ▶ İşlevi: V10 Abacus versiyonu
+    ▶ Özellikler: Matematiksel hesaplama odaklı
+
+17. FuturesPairsTradingAnalyzer.py (19KB)
+    ▶ İşlevi: Futures pairs trading analizi
+    ▶ Özellikler: Futures piyasası için özelleştirilmiş
+
+📁 Klasör: VX/
+-----------------------------
+18. V10_Enhanced_Pairs_Trading.py (67KB)
+    ▶ İşlevi: V10 gelişmiş pairs trading (VX versiyonu)
+    ▶ Özellikler:
+      • Asenkron veri çekme
+      • GARCH volatilite hesaplaması
+      • Çoklu risk profili (strict, balanced, aggressive)
+      • Telegram entegrasyonu
+
+📁 Klasör: BINANCE_CARRYTRADE/
+-----------------------------
+19. BinanceCarry.py (9.3KB)
+    ▶ İşlevi: USDC carry trade arbitraj hesaplaması
+    ▶ Özellikler:
+      • USDC borçlanma ve TL yatırım simülasyonu
+      • PPF faiz oranları
+      • Kur riski analizi
+      • Çoklu vade analizi (7, 30, 90, 180, 365 gün)
+
+==================================================================
+KATEGORİ: BİNANCE API VE PORTFÖY ANALİZİ
+==================================================================
+
+📁 Klasör: BINANCE_VERI_CEKME_ANALIZ/
+-----------------------------
+20. BinanceVeriCekme.py (18KB)
+    ▶ İşlevi: Binance portföy analizi ve transfer takibi
+    ▶ Özellikler:
+      • Spot ve margin hesap analizi
+      • Coin dağılımı ve değer hesaplama
+      • 5 yıllık transfer geçmişi
+      • Kar/zarar analizi
+      • Görsel portföy grafikleri
+
+==================================================================
+KATEGORİ: PYTHON ARAÇLARI VE YARDIMCI PROGRAMLAR
+==================================================================
+
+📁 Klasör: Python_Araclari/
+-----------------------------
+21. V9_Enhanced_Pairs_Trading_Unified.py (78KB)
+    ▶ İşlevi: Unified pairs trading sistemi
+    ▶ Özellikler: Birleştirilmiş trading algoritmaları
+
+22. Futures_Pairs_Trading_AnalizAraci_KorelasyonMatrisiVeYuksekHacimliCoinler.py (26KB)
+    ▶ İşlevi: Futures pairs trading analiz aracı
+    ▶ Özellikler:
+      • Korelasyon matrisi oluşturma
+      • Yüksek hacimli coin seçimi
+      • Kointegrasyon testleri
+      • Backtest sistemleri
+
+23. KriptoPara_EnIyiAlimZamani_AnalizAraci_3YillikVeriIle.py (6.9KB)
+    ▶ İşlevi: Kripto para en iyi alım zamanı analizi
+    ▶ Özellikler: 3 yıllık veri analizi
+
+24. Iki_Borsa_Fiyat_Farki_AnalizAraci_IstatistikselHesaplamalar.py (19KB)
+    ▶ İşlevi: İki borsa arası fiyat farkı analizi
+    ▶ Özellikler: İstatistiksel arbitraj hesaplamaları
+
+25. Binance_OKX_Arbitraj_Firsatlari_AnalizAraci_MinimumKarEsigiAyarlanabilir.py (12KB)
+    ▶ İşlevi: Binance-OKX arbitraj fırsatları
+    ▶ Özellikler: Minimum kar eşiği ayarlanabilir
+
+26. Ucgen_Arbitraj_Firsatlari_AnalizAraci_CokluCoinCiftleri.py (8.8KB)
+    ▶ İşlevi: Üçgen arbitraj fırsatları analizi
+    ▶ Özellikler: Çoklu coin çiftleri desteği
+
+27. KriptoPara_FiyatEndeksi_HesaplamaAraci_DegisimAnaliziVeRaporlama.py (7.1KB)
+    ▶ İşlevi: Kripto para fiyat endeksi hesaplama
+    ▶ Özellikler: Değişim analizi ve raporlama
+
+28. YatirimFonlari_AnalizAraci_PerformansKarsilastirmaVeRaporlama.py (7.7KB)
+    ▶ İşlevi: Yatırım fonları analiz aracı
+    ▶ Özellikler: Performans karşılaştırması
+
+29. YatirimFonlari_VeriKopyalamaAraci_DisaAktarmaVeRaporlama.py (3.9KB)
+    ▶ İşlevi: Yatırım fonları veri kopyalama
+    ▶ Özellikler: Dışa aktarma ve raporlama
+
+30. Gunluk_Kazanc_HesaplamaAraci_IstatistiklerVeRaporlama.py (2.0KB)
+    ▶ İşlevi: Günlük kazanç hesaplama aracı
+    ▶ Özellikler: İstatistikler ve raporlama
+
+==================================================================
+KATEGORİ: SİSTEM ARAÇLARI
+==================================================================
+
+31. Windows_GeriDonusumKutusu_IzlemeAraci_DosyaYonetimiVeGeriYukleme.py (20KB)
+    ▶ İşlevi: Windows geri dönüşüm kutusu izleme
+    ▶ Özellikler: Dosya yönetimi ve geri yükleme
+
+32. Windows_SilinenDosyalari_ListelemeAraci_TemelBilgilerVeDetaylar.py (2.0KB)
+    ▶ İşlevi: Silinen dosyaları listeleme
+    ▶ Özellikler: Temel bilgiler ve detaylar
+
+33. Keenetic_Router_VLAN_TestAraci_AgBaglantilariVeAyarlar.py (6.3KB)
+    ▶ İşlevi: Keenetic router VLAN test aracı
+    ▶ Özellikler: Ağ bağlantıları ve ayarlar
+
+==================================================================
+KATEGORİ: OFIS ARAÇLARI
+==================================================================
+
+34. PowerPoint_Sunumlari_AktarmaAraci_FormatDonusturmeVeDuzeltme.py (3.0KB)
+    ▶ İşlevi: PowerPoint sunumları aktarma aracı
+    ▶ Özellikler: Format dönüştürme ve düzeltme
+
+35. YouTube_KanalLinkleri_KopyalamaAraci_TopluLinkYonetimi.py (1.2KB)
+    ▶ İşlevi: YouTube kanal linkleri kopyalama
+    ▶ Özellikler: Toplu link yönetimi
+
+==================================================================
+KATEGORİ: WEB UYGULAMALARI
+==================================================================
+
+📁 Klasör: ETKİNLİK TEST/
+-----------------------------
+36. app.py (2.2KB)
+    ▶ İşlevi: Flask etkinlik yönetim uygulaması
+    ▶ Özellikler:
+      • Alıcı-satıcı eşleştirme
+      • E-posta bildirimleri
+      • Kod üretimi
+      • SQLite veritabanı
+
+==================================================================
+KATEGORİ: KONFİGÜRASYON VE YARDIMCI DOSYALAR
+==================================================================
+
+📁 Klasör: PAIRS TRADE/V10/
+-----------------------------
+37. config_v10.py
+    ▶ İşlevi: V10 pairs trading konfigürasyon
+    ▶ Özellikler: Sistem ayarları ve parametreler
+
+==================================================================
+ÖZET İSTATİSTİKLER
+==================================================================
+
+📊 Kategori Dağılımı:
+• Finans ve Yatırım Analizi: 10 dosya
+• Pairs Trading ve Arbitraj: 8 dosya  
+• Binance API ve Portföy: 1 dosya
+• Python Araçları: 10 dosya
+• Sistem Araçları: 3 dosya
+• Ofis Araçları: 2 dosya
+• Web Uygulamaları: 1 dosya
+• Konfigürasyon: 1 dosya
+
+📊 Toplam Kod Satırı: 25,000+ satır
+📊 Toplam Dosya Boyutu: 500KB+
+
+📊 En Büyük Dosyalar:
+1. V9_Enhanced_Pairs_Trading.py - 84KB
+2. V9_Enhanced_Pairs_Trading_Unified.py - 78KB
+3. PPF_Coklu_Varlik_ENAG_Analizi.py - 70KB
+4. V10_Enhanced_Pairs_Trading.py - 67KB
+5. monitor.py - 52KB
+6. Binance_DCA_Yatirim_Analizcisi.py - 51KB
+
+==================================================================
+KULLANIM ALANLARI
+==================================================================
+
+🎯 Ana Kullanım Alanları:
+• Kripto para yatırım stratejileri
+• Forex pozisyon yönetimi
+• Arbitraj fırsatları
+• DCA optimizasyonu
+• Portföy analizi
+• Risk yönetimi
+• Automated trading
+• Sistem araçları
+
+🎯 Desteklenen Platformlar:
+• Binance (Spot & Futures)
+• OKX
+• Yahoo Finance
+• TCMB
+• ENAG
+
+🎯 Teknolojiler:
+• Python 3.x
+• Pandas, NumPy
+• ccxt (Exchange API)
+• Flask (Web)
+• Telegram Bot API
+• SQLite
+• Matplotlib, Seaborn
+
+==================================================================
+DİKKAT: Bu dosyalar finans ve yatırım araçlarıdır. Gerçek para 
+ile kullanmadan önce test edilmesi önemle tavsiye edilir.
+================================================================== 
